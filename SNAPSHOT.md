@@ -1,7 +1,7 @@
 # SNAPSHOT (2026-12-13)
 
 ## Estado
-Tareas 1-23 hechas. Web completa, QR, Lighthouse 100/100/100/100, ENTREGA.md. Pendiente: publicar (lo hace Adam) y datos del local.
+Tareas 1-23 hechas + 3 arreglos (hook, Cuscús, barra compacta). Web completa, QR, Lighthouse 100/100/100/100, ENTREGA.md. Pendiente: publicar (lo hace Adam) y datos del local.
 
 ## Archivos
 - `data/carta.json`: fuente de verdad (24 categorías, 134 productos).
@@ -10,10 +10,10 @@ Tareas 1-23 hechas. Web completa, QR, Lighthouse 100/100/100/100, ENTREGA.md. Pe
 - `tests/carta.spec.js`, `playwright.config.js`: test E2E (servidor en :8123).
 - `.venv/` + `requirements.txt`: PyMuPDF, Pillow.
 - `scripts/validar-carta.mjs`, `scripts/recortes.json`, `scripts/extraer-fotos.py`; `img/` (77 .webp, `cat-*` = foto de categoría).
-- `.claude/settings.json` + `.claude/hooks/*.sh`: PostToolUse (carta.json), PreToolUse (push a main), Stop (tests), SessionStart compact.
+- `.claude/settings.json` + `.claude/hooks/*`: PostToolUse (carta.json), PreToolUse (`pre-bash.sh` → `pre-bash.py`: `git push` en cualquier segmento de la cadena, fuera de comillas), Stop (tests), SessionStart compact.
 - `index.html` (carcasa sin texto de producto), `css/estilos.css`, `css/fonts/*.woff2`, `js/app.js` (un solo archivo: render, buscador, nav activa), `data/secciones.json` (agrupación en 5 secciones).
 - `scripts/servidor.mjs`: servidor estático (puerto 8123).
-- `tests/`: `carta.spec.js` (carga + capturas), `funciones.spec.js` (precios, chips, badges, Agotado, buscador, nav, info, reduced-motion), `imagenes.spec.js`.
+- `tests/`: `carta.spec.js` (carga + capturas + fotos sin romper), `funciones.spec.js` (precios, chips, badges, Agotado, buscador, nav, info, reduced-motion, barra compacta móvil), `imagenes.spec.js`, `hook-pre-bash.spec.js` (20 casos del hook). Total 40 tests.
 - `scripts/qr.js` → `print/qr.svg`, `print/qr.png` (2400 px), `print/tarjeta-mesa.{html,pdf,png}` (A6). `scripts/lighthouse.mjs` (`npm run lighthouse`).
 
 ## Esquema de carta.json

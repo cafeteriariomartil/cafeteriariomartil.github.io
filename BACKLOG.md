@@ -61,7 +61,7 @@ Plan aprobado el 2026-12-13. Cada tarea termina con la skill `verificar`.
 
 ## Decisiones nocturnas
 - Hook Stop (`.claude/hooks/stop-tests.sh`): mientras no exista `index.html` solo avisa y sale con 0; desde que exista, bloquea (exit 2) si falla validar-carta o Playwright.
-- Hook PreToolUse (`.claude/hooks/pre-bash.sh`): solo salta si el comando EMPIEZA por `git push` (a main/master o estando en main) y devuelve `permissionDecision: ask`. Por petición de Adam no detecta `git push` dentro de cadenas con `&&`/`;`. No se ha hecho ni se hará push.
+- Hook PreToolUse (`.claude/hooks/pre-bash.sh` → `pre-bash.py`): pide confirmación (`permissionDecision: ask`) si algún segmento de la cadena (separado por `&&`, `||`, `;`, `|`, `&`, saltos de línea; solo fuera de comillas) es un `git push` a main/master o estando en main. `echo "git push"` o mensajes de commit no saltan. Cubierto por `tests/hook-pre-bash.spec.js` (20 casos). No se ha hecho push.
 - Puerto 8123 (el 8080 lo ocupa otro proceso).
 - `/hooks` no se puede ejecutar de forma autónoma: Adam debe abrir `/hooks` y confirmar que aparecen los 4 hooks (están en `.claude/settings.json`; probados a mano con scripts).
 
@@ -77,12 +77,15 @@ Plan aprobado el 2026-12-13. Cada tarea termina con la skill `verificar`.
 - Despliegue: workflow `.github/workflows/pages.yml` (Pages con GitHub Actions) que publica solo la web y valida el JSON antes. Así no se publican `carta-original/` (53 MB de PDF), `.claude/` ni `print/`. Requiere que Adam ponga Settings → Pages → Source = "GitHub Actions" (ver ENTREGA.md).
 - `carta-original/Menu_Cafeteria_Martil_sin_margenes.pdf` pesa 53 MB: GitHub avisa por encima de 50 MB (el límite duro es 100 MB). El push funciona; si molesta, mover los PDFs a Releases o a Git LFS.
 
-- Revisión del subagente (tarea 23): corregido banner por categoría en vez de miniaturas repetidas, recortes sin rótulos/marcas, búsqueda por categoría/descripción/opciones, hash a sección tras pintar, barra opaca, toques de 44 px, scroll a resultados. No corregido: foto de Cap Salón (baja resolución, única disponible), barra fija ~13 % de pantalla en móvil, duplicado "Solo viernes" en Cuscús (dato del JSON).
+- Revisión del subagente (tarea 23): corregido banner por categoría en vez de miniaturas repetidas, recortes sin rótulos/marcas, búsqueda por categoría/descripción/opciones, hash a sección tras pintar, barra opaca, toques de 44 px, scroll a resultados. Después, a petición de Adam: barra fija compacta en móvil y borrada la descripción duplicada de Cuscús. No corregido: foto de Cap Salón (baja resolución, única disponible).
+
+- Barra fija móvil: al bajar (barra ya pegada arriba) pasa a una sola fila de secciones (~50 px = 6 % de 812 px) con una lupa que abre el buscador; vuelve a su tamaño con scroll ≤4 px (arriba del todo). Transiciones de 180 ms desactivadas por `prefers-reduced-motion`. Si el buscador tiene texto, se queda visible. En escritorio no cambia.
+- `data/carta.json`: Cuscús sin `descripcion` (solo etiqueta "Solo viernes"), por petición de Adam.
 
 ## Bugs / ideas futuras
 - Pedir al local fotos propias de bocadillos, crepes, gofres, cafés, zumos y smoothies para sustituir las fotos de categoría.
 _(vacío)_
 
 >RESUME HERE
-Tareas 1-23 hechas. `ENTREGA.md` escrito (capturas en `entrega/`, pendientes del local, pasos de GitHub Pages). Lighthouse móvil 100/100/100/100, 17 tests Playwright OK.
-Siguiente (cuando Adam vuelva): que abra `/hooks` y confirme los 4 hooks; seguir los pasos de ENTREGA.md para publicar; rellenar TikTok/dirección/horario/alérgenos cuando el local los dé.
+Tareas 1-23 hechas y los 3 arreglos posteriores (hook pre-bash con parser de cadenas, Cuscús sin descripción, barra compacta en móvil). 40 tests Playwright OK; Lighthouse móvil 100/100/100/100. `ENTREGA.md` actualizado.
+Siguiente (cuando Adam vuelva): abrir `/hooks` y confirmar los 4 hooks; seguir los pasos de ENTREGA.md para publicar; rellenar TikTok/dirección/horario/alérgenos cuando el local los dé.

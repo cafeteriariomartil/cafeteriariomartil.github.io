@@ -1142,7 +1142,6 @@
         {
           "nombre": "Cuscús",
           "precio": 10.0,
-          "descripcion": "Solo los viernes.",
           "etiquetas": [
             "Solo viernes"
           ],

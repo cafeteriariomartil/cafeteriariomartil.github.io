@@ -18,3 +18,5 @@
 - QR y tarjeta: `npm run qr` (URL por defecto https://cafeteriariomartil.github.io/). Lighthouse: `npm run lighthouse` (debe dar ≥95 en Performance y Accessibility).
 - Producto con `img` que empieza por `img/cat-` = foto de categoría: se muestra como banner, no como miniatura.
 - Los recortes se ajustan en `scripts/recortes.json`; evitar rótulos y marcas visibles en las fotos.
+- Barra fija: en móvil se compacta al bajar (clase `compacta` en `#barra`, ≤8 % de la altura) y se expande en scroll ≤4 px; no usar `min-height: var(--barra-h)` en ella.
+- Hook pre-bash: editar `.claude/hooks/pre-bash.py` y mantener `tests/hook-pre-bash.spec.js`.

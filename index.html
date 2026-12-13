@@ -38,7 +38,12 @@
   </header>
 
   <div class="barra" id="barra">
-    <nav aria-label="Secciones de la carta"><ul class="pildoras" id="nav-secciones"></ul></nav>
+    <div class="fila">
+      <nav aria-label="Secciones de la carta"><ul class="pildoras" id="nav-secciones"></ul></nav>
+      <button type="button" class="lupa" id="lupa" aria-label="Buscar en la carta" aria-controls="q" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+      </button>
+    </div>
     <form class="buscador" role="search" onsubmit="return false">
       <label class="sr-only" for="q">Buscar en la carta</label>
       <input id="q" type="search" placeholder="Buscar plato o bebida" autocomplete="off" enterkeyhint="search">

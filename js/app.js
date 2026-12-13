@@ -226,13 +226,26 @@
       });
       activar(elegida || (document.querySelector('[data-seccion]:not([hidden])') || {}).id);
     }
+    var q = $('q'), lupa = $('lupa');
+    // compacta al quedar fija y bajar; vuelve a su tamaño al subir arriba del todo
+    function compactar() {
+      if (scrollY <= 4) { barra.classList.remove('compacta'); if (!q.value) barra.classList.remove('buscando'); }
+      else if (barra.getBoundingClientRect().top <= 0) barra.classList.add('compacta');
+    }
+    function buscando(si) {
+      barra.classList.toggle('buscando', si);
+      lupa.setAttribute('aria-expanded', si ? 'true' : 'false');
+    }
+    lupa.addEventListener('click', function () { buscando(true); q.focus(); });
+    q.addEventListener('blur', function () { if (!q.value) buscando(false); });
     var pendiente = false;
     addEventListener('scroll', function () {
       if (pendiente) return;
       pendiente = true;
-      requestAnimationFrame(function () { pendiente = false; actualizar(); });
+      requestAnimationFrame(function () { pendiente = false; compactar(); actualizar(); });
     }, { passive: true });
-    $('q').addEventListener('input', function () { requestAnimationFrame(actualizar); });
+    q.addEventListener('input', function () { requestAnimationFrame(actualizar); });
+    compactar();
     actualizar();
   }
 

@@ -52,19 +52,34 @@ h1,h2,h3,h4,p{margin:0}
 @media (hover:hover){.enlaces a:hover{background:var(--crema)}}
 
 /* Barra fija */
-.barra{position:sticky;top:0;z-index:20;padding:.55rem .9rem .6rem;background:#f4e7c8;border-bottom:1px solid var(--oro);box-shadow:0 4px 10px -6px rgba(58,34,18,.45);min-height:var(--barra-h)}
+.barra{position:sticky;top:0;z-index:20;padding:.55rem .9rem .6rem;background:#f4e7c8;border-bottom:1px solid var(--oro);box-shadow:0 4px 10px -6px rgba(58,34,18,.45);min-height:104px;transition:padding 180ms var(--ease-out)}
+.fila{display:flex;align-items:center;gap:.4rem;min-width:0}
+.fila nav{flex:1;min-width:0}
+.lupa{display:none;flex:none;width:2.5rem;height:2.5rem;align-items:center;justify-content:center;border:1px solid var(--oro);border-radius:50%;background:var(--crema);color:var(--choco);cursor:pointer;transition:transform 160ms var(--ease-out)}
+.lupa:active{transform:scale(.95)}
 .pildoras{display:flex;gap:.45rem;overflow-x:auto;scrollbar-width:none;padding:.1rem 0 .5rem;scroll-snap-type:x proximity}
 .pildoras::-webkit-scrollbar{display:none}
-.pildoras a{flex:none;scroll-snap-align:center;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1rem;border:1px solid var(--oro);border-radius:999px;color:var(--choco);text-decoration:none;font:700 .78rem/1 var(--titulo);letter-spacing:.1em;text-transform:uppercase;transition:background-color 180ms ease,color 180ms ease,transform 160ms var(--ease-out)}
+.pildoras a{flex:none;scroll-snap-align:center;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1rem;border:1px solid var(--oro);border-radius:999px;color:var(--choco);text-decoration:none;font:700 .78rem/1 var(--titulo);letter-spacing:.1em;text-transform:uppercase;transition:background-color 180ms ease,color 180ms ease,transform 160ms var(--ease-out),min-height 180ms var(--ease-out)}
 .pildoras a:active{transform:scale(.97)}
 .pildoras a[aria-current="true"]{background:var(--choco);color:var(--crema);border-color:var(--choco)}
 .buscador input{width:100%;min-height:2.75rem;padding:0 1rem;border:1px solid var(--oro);border-radius:999px;background:var(--crema);color:var(--choco);font:400 1rem var(--texto)}
 .buscador input::placeholder{color:#6b4a1f;opacity:1}
 @media (min-width:760px){
   .barra{display:flex;align-items:center;gap:1rem;min-height:4rem;padding:.5rem 1.5rem}
+  .fila{flex:1}
   .pildoras{flex:1;padding:0;justify-content:center}
   .buscador{width:15rem;flex:none}
   :root{--barra-h:64px}
+}
+
+/* Barra compacta en móvil: al bajar queda solo una fila de secciones (~6 % de la pantalla) */
+@media (max-width:759.98px){
+  .barra.compacta{min-height:0;padding:.3rem .9rem}
+  .barra.compacta .pildoras{padding:0}
+  .barra.compacta .pildoras a{min-height:2.5rem}
+  .barra.compacta .lupa{display:inline-flex}
+  .barra.compacta .buscador{display:none}
+  .barra.compacta.buscando .buscador{display:block;margin-top:.3rem}
 }
 
 /* Carta */

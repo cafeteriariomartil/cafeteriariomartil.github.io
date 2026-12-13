@@ -107,3 +107,36 @@ test('categorías sin foto propia usan un banner y no miniaturas repetidas', asy
   await expect(page.locator('[data-categoria="cafes"] .foto')).toHaveCount(0);
   await expect(page.locator('[data-categoria="copas"] .foto')).toHaveCount(8);
 });
+
+test.describe('barra fija en móvil', () => {
+  test.use({ viewport: { width: 375, height: 812 } });
+  const alto = (page) => page.locator('#barra').evaluate((n) => n.getBoundingClientRect().height);
+
+  for (const movimiento of ['no-preference', 'reduce']) {
+    test(`se compacta al bajar (≤8 % de la pantalla) y se expande arriba del todo (${movimiento})`, async ({ page }) => {
+      await page.emulateMedia({ reducedMotion: movimiento });
+      await page.goto('/');
+      expect(await alto(page)).toBeGreaterThan(812 * 0.08);
+      await page.evaluate(() => { document.documentElement.style.scrollBehavior = 'auto'; scrollTo(0, 3000); });
+      await expect(page.locator('#barra')).toHaveClass(/compacta/);
+      await expect.poll(() => alto(page)).toBeLessThanOrEqual(812 * 0.08);
+      await expect(page.locator('#barra .buscador')).toBeHidden();
+      await expect(page.locator('#nav-secciones a')).toHaveCount(5);
+      await page.evaluate(() => scrollTo(0, 0));
+      await expect(page.locator('#barra')).not.toHaveClass(/compacta/);
+      await expect(page.locator('#barra .buscador')).toBeVisible();
+    });
+  }
+
+  test('en modo compacto la lupa abre el buscador y filtra', async ({ page }) => {
+    await page.goto('/');
+    await page.evaluate(() => { document.documentElement.style.scrollBehavior = 'auto'; scrollTo(0, 3000); });
+    await expect(page.locator('#barra')).toHaveClass(/compacta/);
+    await page.locator('#lupa').click();
+    await expect(page.locator('#q')).toBeFocused();
+    await page.fill('#q', 'pizza');
+    await expect(page.locator('[data-producto]:not([hidden])')).toHaveCount(4);
+    await page.evaluate(() => scrollTo(0, 3000));
+    await expect(page.locator('#q')).toBeVisible();
+  });
+});
