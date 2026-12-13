@@ -17,7 +17,8 @@ git status --short; git diff HEAD --stat | tail -15
 echo; echo "## 5. Tests debilitados"
 base=$(git rev-parse HEAD 2>/dev/null)
 d=$(git diff HEAD -- tests/ )
-if echo "$d" | grep -E '^-[^-].*expect\(' >/dev/null; then echo "AVISO: se eliminaron/cambiaron líneas expect(...) en tests/"; echo "$d" | grep -E '^-[^-].*expect\(' ; fallo=1; fi
+perdidos=$(comm -23 <(echo "$d" | grep -E '^-[^-].*expect\(' | sed -E 's/^-[[:space:]]*//' | sort -u) <(echo "$d" | grep -E '^\+[^+]' | sed -E 's/^\+[[:space:]]*//' | sort -u))
+if [ -n "$perdidos" ]; then echo "AVISO: expect(...) eliminados de tests/:"; echo "$perdidos"; fallo=1; fi
 if echo "$d" | grep -E '^\+.*(test\.skip|\.only\(|test\.fixme|xtest)' >/dev/null; then echo "AVISO: skip/only/fixme añadido"; fallo=1; fi
 [ $fallo -eq 0 ] && echo "ninguno"
 echo; [ $fallo -eq 0 ] && echo "VERIFICAR: OK" || echo "VERIFICAR: FALLOS"
