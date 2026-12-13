@@ -1,7 +1,7 @@
 # SNAPSHOT (2026-12-13)
 
 ## Estado
-Paso 1 (entorno) hecho. Aún no hay web: faltan `index.html`, `css/`, `js/`.
+Tareas 1-12 hechas (entorno, hooks, verificar, fotos). Aún no hay web: faltan `index.html`, `css/`, `js/`.
 
 ## Archivos
 - `data/carta.json`: fuente de verdad (24 categorías, 134 productos).
@@ -9,6 +9,8 @@ Paso 1 (entorno) hecho. Aún no hay web: faltan `index.html`, `css/`, `js/`.
 - `.claude/skills/`: `design-taste-frontend`, `emil-design-eng`, `impeccable` (copiadas de xbuyer-web), `verificar` (vacía, tarea 8).
 - `tests/carta.spec.js`, `playwright.config.js`: test E2E (servidor en :8123).
 - `.venv/` + `requirements.txt`: PyMuPDF, Pillow.
+- `scripts/validar-carta.mjs`, `scripts/recortes.json`, `scripts/extraer-fotos.py`; `img/` (77 .webp, `cat-*` = foto de categoría).
+- `.claude/settings.json` + `.claude/hooks/*.sh`: PostToolUse (carta.json), PreToolUse (push a main), Stop (tests), SessionStart compact.
 - Carpetas vacías: `img/ css/ js/ scripts/ print/ screenshots/ .claude/hooks/`.
 
 ## Esquema de carta.json

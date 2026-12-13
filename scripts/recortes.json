@@ -1,0 +1,782 @@
+{
+ "comentario": "Cajas [x0,y0,x1,y1] en píxeles de la vista de referencia (ref) de cada página (60 dpi del PDF, o 60 dpi A4). Categorías: foto usada cuando el producto no tiene recorte propio. Productos: clave \"id-categoria/Nombre exacto\".",
+ "paginas": {
+  "p2": {
+   "pdf": "Menu_Cafeteria_Martil_sin_margenes.pdf",
+   "pagina": 2,
+   "ref": [
+    905,
+    1357
+   ]
+  },
+  "p4": {
+   "pdf": "Menu_Cafeteria_Martil_sin_margenes.pdf",
+   "pagina": 4,
+   "ref": [
+    904,
+    1357
+   ]
+  },
+  "p5": {
+   "pdf": "Menu_Cafeteria_Martil_sin_margenes.pdf",
+   "pagina": 5,
+   "ref": [
+    904,
+    1357
+   ]
+  },
+  "p6": {
+   "pdf": "Menu_Cafeteria_Martil_sin_margenes.pdf",
+   "pagina": 6,
+   "ref": [
+    904,
+    1357
+   ]
+  },
+  "p7": {
+   "pdf": "Menu_Cafeteria_Martil_sin_margenes.pdf",
+   "pagina": 7,
+   "ref": [
+    904,
+    1357
+   ]
+  },
+  "p8": {
+   "pdf": "Menu_Cafeteria_Martil_sin_margenes.pdf",
+   "pagina": 8,
+   "ref": [
+    946,
+    1342
+   ]
+  },
+  "p9": {
+   "pdf": "Menu_Cafeteria_Martil_sin_margenes.pdf",
+   "pagina": 9,
+   "ref": [
+    905,
+    1357
+   ]
+  },
+  "p10": {
+   "pdf": "Menu_Cafeteria_Martil_sin_margenes.pdf",
+   "pagina": 10,
+   "ref": [
+    904,
+    1357
+   ]
+  },
+  "dulces": {
+   "pdf": "Rio_Martil_Croissants_Dulces_Sin_Bordes.pdf",
+   "pagina": 1,
+   "ref": [
+    497,
+    702
+   ]
+  },
+  "salados": {
+   "pdf": "Rio_Martil_Croissants_Salados_Fotos_Realistas_A4_Sin_Bordes.pdf",
+   "pagina": 1,
+   "ref": [
+    497,
+    702
+   ]
+  }
+ },
+ "categorias": {
+  "desayunos-marroquies": {
+   "pagina": "p7",
+   "caja": [
+    485,
+    280,
+    890,
+    470
+   ]
+  },
+  "desayunos-internacionales": {
+   "pagina": "p4",
+   "caja": [
+    500,
+    420,
+    900,
+    610
+   ]
+  },
+  "bocadillos": {
+   "pagina": "p4",
+   "caja": [
+    500,
+    420,
+    900,
+    610
+   ]
+  },
+  "croissants-salados": {
+   "pagina": "salados",
+   "caja": [
+    18,
+    108,
+    243,
+    210
+   ]
+  },
+  "croissants-dulces": {
+   "pagina": "dulces",
+   "caja": [
+    25,
+    123,
+    243,
+    233
+   ]
+  },
+  "tortillas": {
+   "pagina": "p5",
+   "caja": [
+    452,
+    612,
+    862,
+    897
+   ]
+  },
+  "pastella": {
+   "pagina": "p5",
+   "caja": [
+    452,
+    260,
+    862,
+    590
+   ]
+  },
+  "saludables": {
+   "pagina": "p5",
+   "caja": [
+    450,
+    900,
+    862,
+    1340
+   ]
+  },
+  "crepes": {
+   "pagina": "p8",
+   "caja": [
+    60,
+    165,
+    445,
+    355
+   ]
+  },
+  "gofres": {
+   "pagina": "p8",
+   "caja": [
+    505,
+    170,
+    910,
+    355
+   ]
+  },
+  "pancakes": {
+   "pagina": "p8",
+   "caja": [
+    397,
+    994,
+    560,
+    1085
+   ]
+  },
+  "pasteleria": {
+   "pagina": "p8",
+   "caja": [
+    45,
+    1172,
+    190,
+    1255
+   ]
+  },
+  "cafes": {
+   "pagina": "p6",
+   "caja": [
+    530,
+    215,
+    860,
+    575
+   ]
+  },
+  "tes": {
+   "pagina": "p6",
+   "caja": [
+    530,
+    885,
+    855,
+    1215
+   ]
+  },
+  "zumos": {
+   "pagina": "p10",
+   "caja": [
+    20,
+    320,
+    485,
+    875
+   ]
+  },
+  "smoothies": {
+   "pagina": "p10",
+   "caja": [
+    20,
+    320,
+    485,
+    875
+   ]
+  },
+  "especial-casa": {
+   "pagina": "p10",
+   "caja": [
+    185,
+    990,
+    385,
+    1250
+   ]
+  },
+  "copas": {
+   "pagina": "p2",
+   "caja": [
+    30,
+    270,
+    150,
+    370
+   ]
+  },
+  "milkshakes": {
+   "pagina": "p2",
+   "caja": [
+    430,
+    300,
+    880,
+    510
+   ]
+  },
+  "helados": {
+   "pagina": "p2",
+   "caja": [
+    428,
+    1090,
+    850,
+    1270
+   ]
+  },
+  "hamburguesas-tacos": {
+   "pagina": "p9",
+   "caja": [
+    455,
+    230,
+    905,
+    520
+   ]
+  },
+  "nuggets": {
+   "pagina": "p9",
+   "caja": [
+    700,
+    250,
+    905,
+    470
+   ]
+  },
+  "pizza": {
+   "pagina": "p9",
+   "caja": [
+    445,
+    845,
+    850,
+    1100
+   ]
+  },
+  "cap-salon": {
+   "pagina": "p9",
+   "caja": [
+    435,
+    1105,
+    865,
+    1270
+   ]
+  }
+ },
+ "productos": {
+  "desayunos-marroquies/Desayuno Especial de Casa": {
+   "pagina": "p7",
+   "caja": [
+    520,
+    280,
+    885,
+    470
+   ]
+  },
+  "desayunos-marroquies/Desayuno Bladi": {
+   "pagina": "p7",
+   "caja": [
+    490,
+    455,
+    885,
+    650
+   ]
+  },
+  "desayunos-marroquies/Desayuno Chamali": {
+   "pagina": "p7",
+   "caja": [
+    485,
+    640,
+    885,
+    830
+   ]
+  },
+  "desayunos-marroquies/Desayuno Maghribi": {
+   "pagina": "p7",
+   "caja": [
+    485,
+    820,
+    880,
+    990
+   ]
+  },
+  "desayunos-marroquies/Tajine Baysar": {
+   "pagina": "p7",
+   "caja": [
+    490,
+    975,
+    870,
+    1115
+   ]
+  },
+  "desayunos-marroquies/Desayuno Fasi": {
+   "pagina": "p7",
+   "caja": [
+    485,
+    1090,
+    890,
+    1260
+   ]
+  },
+  "desayunos-internacionales/Desayuno Español": {
+   "pagina": "p4",
+   "caja": [
+    535,
+    270,
+    900,
+    430
+   ]
+  },
+  "desayunos-internacionales/Desayuno Francés": {
+   "pagina": "p4",
+   "caja": [
+    500,
+    420,
+    900,
+    610
+   ]
+  },
+  "desayunos-internacionales/Desayuno Belga": {
+   "pagina": "p4",
+   "caja": [
+    505,
+    590,
+    900,
+    770
+   ]
+  },
+  "desayunos-internacionales/Desayuno Turco": {
+   "pagina": "p4",
+   "caja": [
+    510,
+    750,
+    880,
+    1020
+   ]
+  },
+  "desayunos-internacionales/Desayuno Noruego": {
+   "pagina": "p4",
+   "caja": [
+    485,
+    1010,
+    880,
+    1265
+   ]
+  },
+  "croissants-dulces/Fresa y Crema": {
+   "pagina": "dulces",
+   "caja": [
+    25,
+    123,
+    243,
+    233
+   ]
+  },
+  "croissants-dulces/Chocolate y Avellanas": {
+   "pagina": "dulces",
+   "caja": [
+    256,
+    123,
+    470,
+    233
+   ]
+  },
+  "croissants-dulces/Pistacho": {
+   "pagina": "dulces",
+   "caja": [
+    25,
+    277,
+    243,
+    376
+   ]
+  },
+  "croissants-dulces/Oreo": {
+   "pagina": "dulces",
+   "caja": [
+    256,
+    277,
+    470,
+    376
+   ]
+  },
+  "croissants-dulces/Frutos Rojos y Almendras": {
+   "pagina": "dulces",
+   "caja": [
+    25,
+    419,
+    243,
+    513
+   ]
+  },
+  "croissants-dulces/Arándanos": {
+   "pagina": "dulces",
+   "caja": [
+    256,
+    419,
+    470,
+    513
+   ]
+  },
+  "croissants-dulces/Lotus": {
+   "pagina": "dulces",
+   "caja": [
+    25,
+    554,
+    243,
+    632
+   ]
+  },
+  "croissants-dulces/Kinder": {
+   "pagina": "dulces",
+   "caja": [
+    256,
+    554,
+    470,
+    632
+   ]
+  },
+  "croissants-salados/Atún y Aguacate": {
+   "pagina": "salados",
+   "caja": [
+    18,
+    108,
+    243,
+    210
+   ]
+  },
+  "croissants-salados/Croque Monsieur": {
+   "pagina": "salados",
+   "caja": [
+    255,
+    108,
+    480,
+    210
+   ]
+  },
+  "croissants-salados/Pavo y Queso": {
+   "pagina": "salados",
+   "caja": [
+    18,
+    248,
+    243,
+    350
+   ]
+  },
+  "croissants-salados/Salmón y Huevas de Salmón": {
+   "pagina": "salados",
+   "caja": [
+    255,
+    248,
+    480,
+    350
+   ]
+  },
+  "croissants-salados/Pollo y Mostaza": {
+   "pagina": "salados",
+   "caja": [
+    18,
+    388,
+    243,
+    490
+   ]
+  },
+  "croissants-salados/Pollo BBQ": {
+   "pagina": "salados",
+   "caja": [
+    255,
+    388,
+    480,
+    490
+   ]
+  },
+  "croissants-salados/Pavo y Huevo": {
+   "pagina": "salados",
+   "caja": [
+    18,
+    528,
+    243,
+    622
+   ]
+  },
+  "croissants-salados/Huevo y Queso": {
+   "pagina": "salados",
+   "caja": [
+    255,
+    528,
+    480,
+    622
+   ]
+  },
+  "pancakes/Pancake Nutella": {
+   "pagina": "p8",
+   "caja": [
+    40,
+    994,
+    200,
+    1085
+   ]
+  },
+  "pancakes/Pancake Miel y Almendras": {
+   "pagina": "p8",
+   "caja": [
+    220,
+    994,
+    380,
+    1085
+   ]
+  },
+  "pancakes/Pancake con Helado": {
+   "pagina": "p8",
+   "caja": [
+    397,
+    994,
+    560,
+    1085
+   ]
+  },
+  "pancakes/Pancake Fresa y Plátano": {
+   "pagina": "p8",
+   "caja": [
+    573,
+    994,
+    735,
+    1085
+   ]
+  },
+  "pancakes/Pancakes Clásicos": {
+   "pagina": "p8",
+   "caja": [
+    750,
+    972,
+    905,
+    1085
+   ]
+  },
+  "pasteleria/Cheesecake": {
+   "pagina": "p8",
+   "caja": [
+    45,
+    1172,
+    190,
+    1255
+   ]
+  },
+  "pasteleria/Pasteles a elegir": {
+   "pagina": "p8",
+   "caja": [
+    208,
+    1172,
+    375,
+    1255
+   ]
+  },
+  "pasteleria/Milhojas": {
+   "pagina": "p8",
+   "caja": [
+    405,
+    1172,
+    545,
+    1255
+   ]
+  },
+  "pasteleria/Medio polo": {
+   "pagina": "p8",
+   "caja": [
+    572,
+    1172,
+    725,
+    1255
+   ]
+  },
+  "pasteleria/Bollería": {
+   "pagina": "p8",
+   "caja": [
+    745,
+    1172,
+    905,
+    1255
+   ]
+  },
+  "copas/Copa Mango": {
+   "pagina": "p2",
+   "caja": [
+    30,
+    270,
+    150,
+    370
+   ]
+  },
+  "copas/Copa Menta Chips": {
+   "pagina": "p2",
+   "caja": [
+    30,
+    372,
+    150,
+    465
+   ]
+  },
+  "copas/Copa Brownie": {
+   "pagina": "p2",
+   "caja": [
+    30,
+    468,
+    150,
+    562
+   ]
+  },
+  "copas/Banana Split": {
+   "pagina": "p2",
+   "caja": [
+    30,
+    558,
+    150,
+    660
+   ]
+  },
+  "copas/Copa Tropical": {
+   "pagina": "p2",
+   "caja": [
+    30,
+    655,
+    150,
+    745
+   ]
+  },
+  "copas/Copa Speculoos": {
+   "pagina": "p2",
+   "caja": [
+    30,
+    748,
+    150,
+    840
+   ]
+  },
+  "copas/Copa Dubái": {
+   "pagina": "p2",
+   "caja": [
+    30,
+    843,
+    150,
+    935
+   ]
+  },
+  "copas/Copa Frutos Rojos": {
+   "pagina": "p2",
+   "caja": [
+    30,
+    935,
+    150,
+    1030
+   ]
+  },
+  "especial-casa/Aguacate, banana y pistacho": {
+   "pagina": "p10",
+   "caja": [
+    15,
+    975,
+    205,
+    1250
+   ]
+  },
+  "especial-casa/Aguacate, almendras y miel": {
+   "pagina": "p10",
+   "caja": [
+    205,
+    990,
+    385,
+    1250
+   ]
+  },
+  "especial-casa/Aguacate, mango y anacardos": {
+   "pagina": "p10",
+   "caja": [
+    375,
+    990,
+    540,
+    1250
+   ]
+  },
+  "especial-casa/Zaazaa pequeño": {
+   "pagina": "p10",
+   "caja": [
+    535,
+    975,
+    690,
+    1260
+   ]
+  },
+  "especial-casa/Zaazaa grande": {
+   "pagina": "p10",
+   "caja": [
+    695,
+    960,
+    890,
+    1260
+   ]
+  },
+  "helados/Cookie con helado": {
+   "pagina": "p2",
+   "caja": [
+    432,
+    640,
+    692,
+    1040
+   ]
+  },
+  "helados/La berlina con helado": {
+   "pagina": "p2",
+   "caja": [
+    185,
+    1090,
+    388,
+    1235
+   ]
+  },
+  "nuggets/Cuscús": {
+   "pagina": "p9",
+   "caja": [
+    435,
+    560,
+    905,
+    850
+   ]
+  }
+ }
+}

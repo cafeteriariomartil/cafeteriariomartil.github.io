@@ -7,7 +7,7 @@
 - Precios con formato español: `4,50 €`.
 - `disponible=false` muestra el badge "Agotado".
 - Servidor local: `python3 -m http.server 8123` (o `npm run serve`).
-- Tests: `npm test`. Validar JSON: `npm run validar`.
+- Tests: `npm test`. Validar JSON: `npm run validar`. Fotos: `.venv/bin/python scripts/extraer-fotos.py` (cajas en `scripts/recortes.json`).
 - Python solo en `.venv` (`.venv/bin/python`); dependencias en `requirements.txt`.
 - Skills de diseño en `.claude/skills/` (taste, impeccable, emil-design-eng).
 - Al acabar cada tarea: skill `verificar`, actualizar `BACKLOG.md` (>RESUME HERE) y `SNAPSHOT.md`.

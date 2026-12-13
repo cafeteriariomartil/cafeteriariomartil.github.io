@@ -30,10 +30,10 @@ Plan aprobado el 2026-12-13. Cada tarea termina con la skill `verificar`.
 - [x] 7. Hooks PreToolUse (push a main pide confirmación) y SessionStart `compact`.
 - [x] 8. Skill `verificar` (`SKILL.md` + `check.sh`); comprobar hooks con `/hooks`.
 ### Imágenes
-- [ ] 9. Renderizar páginas de los PDFs a `/screenshots` y localizar fotos.
-- [ ] 10. `scripts/recortes.json` + `scripts/extraer-fotos.py`, primera mitad de categorías; rellenar `img`.
-- [ ] 11. Resto de categorías; foto de categoría donde no haya foto individual.
-- [ ] 12. Optimizar a `.webp` ≤150 KB; test que lo compruebe.
+- [x] 9. Renderizar páginas de los PDFs a `/screenshots` y localizar fotos.
+- [x] 10. `scripts/recortes.json` + `scripts/extraer-fotos.py`, primera mitad de categorías; rellenar `img`.
+- [x] 11. Resto de categorías; foto de categoría donde no haya foto individual.
+- [x] 12. Optimizar a `.webp` ≤150 KB; test que lo compruebe.
 ### Web
 - [ ] 13. Tokens de diseño desde el PDF (pergamino, marrón, dorado, serif en mayúsculas, logo script, ornamentos).
 - [ ] 14. Portada + `info` condicional.
@@ -63,9 +63,14 @@ Elección de la skill de Emil: _(pendiente de estudiar en la tarea 13)_.
 - Puerto 8123 (el 8080 lo ocupa otro proceso).
 - `/hooks` no se puede ejecutar de forma autónoma: Adam debe abrir `/hooks` y confirmar que aparecen los 4 hooks (están en `.claude/settings.json`; probados a mano con scripts).
 
+- Fotos: las páginas del PDF son una sola imagen (~1086 px de ancho), así que cada recorte es de resolución limitada (máx. ~720 px de lado, webp ≤150 KB). `scripts/recortes.json` tiene las cajas; `scripts/extraer-fotos.py` regenera `/img` y los `img` del JSON.
+- Productos sin foto propia (usan la foto de su categoría): bocadillos (usa la del desayuno francés), tortillas, pastella, saludables, crepes, gofres, cafés, tés, zumos, smoothies, hamburguesas-tacos, nuggets (usa las patatas con salsas), pizza, cap-salón, milkshakes, bolas de helado, panes. Anotado también como mejora futura: pedir fotos reales de estos productos.
+- Cafés: la carta impresa tiene 3 óvalos; solo uso el primero (café) para los cafés y el tercero (té) para los tés.
+
 ## Bugs / ideas futuras
+- Pedir al local fotos propias de bocadillos, crepes, gofres, cafés, zumos y smoothies para sustituir las fotos de categoría.
 _(vacío)_
 
 >RESUME HERE
-Paso 1 hecho (tareas 1-4). Siguiente: tarea 5 (`scripts/validar-carta.mjs` + hook PostToolUse), luego 6, 7, 8.
+Tareas 1-12 hechas. Siguiente: tarea 13 (tokens de diseño; leer `.claude/skills/emil-design-eng`, `impeccable`, `design-taste-frontend`).
 Nota: el puerto 8080 lo ocupa otro proceso de Adam; este proyecto usa 8123.
