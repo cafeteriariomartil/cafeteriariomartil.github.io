@@ -25,10 +25,10 @@ Plan aprobado el 2026-12-13. Cada tarea termina con la skill `verificar`.
 - [x] 2. `package.json` (devDeps: Playwright, generador de QR, Lighthouse) + `npx playwright install chromium`.
 - [x] 3. `.venv` con PyMuPDF y Pillow + `requirements.txt`.
 - [x] 4. `CLAUDE.md`, `BACKLOG.md`, `SNAPSHOT.md`; comando de servidor local.
-- [ ] 5. `scripts/validar-carta.mjs` + hook PostToolUse sobre `data/carta.json`.
-- [ ] 6. `tests/carta.spec.js` (consola limpia, 24 categorías, 134 productos, capturas 375/1280 px) + hook Stop.
-- [ ] 7. Hooks PreToolUse (push a main pide confirmación) y SessionStart `compact`.
-- [ ] 8. Skill `verificar` (`SKILL.md` + `check.sh`); comprobar hooks con `/hooks`.
+- [x] 5. `scripts/validar-carta.mjs` + hook PostToolUse sobre `data/carta.json`.
+- [x] 6. `tests/carta.spec.js` (consola limpia, 24 categorías, 134 productos, capturas 375/1280 px) + hook Stop.
+- [x] 7. Hooks PreToolUse (push a main pide confirmación) y SessionStart `compact`.
+- [x] 8. Skill `verificar` (`SKILL.md` + `check.sh`); comprobar hooks con `/hooks`.
 ### Imágenes
 - [ ] 9. Renderizar páginas de los PDFs a `/screenshots` y localizar fotos.
 - [ ] 10. `scripts/recortes.json` + `scripts/extraer-fotos.py`, primera mitad de categorías; rellenar `img`.
@@ -56,6 +56,12 @@ Plan aprobado el 2026-12-13. Cada tarea termina con la skill `verificar`.
 
 ## Diseño
 Elección de la skill de Emil: _(pendiente de estudiar en la tarea 13)_.
+
+## Decisiones nocturnas
+- Hook Stop (`.claude/hooks/stop-tests.sh`): mientras no exista `index.html` solo avisa y sale con 0; desde que exista, bloquea (exit 2) si falla validar-carta o Playwright.
+- Hook PreToolUse: `git push` a main/master (o estando en main) devuelve `permissionDecision: ask`. De noche no se hace push.
+- Puerto 8123 (el 8080 lo ocupa otro proceso).
+- `/hooks` no se puede ejecutar de forma autónoma: Adam debe abrir `/hooks` y confirmar que aparecen los 4 hooks (están en `.claude/settings.json`; probados a mano con scripts).
 
 ## Bugs / ideas futuras
 _(vacío)_
