@@ -14,7 +14,7 @@ Tareas 1-19 hechas. Web funcional (sin QR ni Lighthouse todavía).
 - `index.html` (carcasa sin texto de producto), `css/estilos.css`, `css/fonts/*.woff2`, `js/app.js` (un solo archivo: render, buscador, nav activa), `data/secciones.json` (agrupación en 5 secciones).
 - `scripts/servidor.mjs`: servidor estático (puerto 8123).
 - `tests/`: `carta.spec.js` (carga + capturas), `funciones.spec.js` (precios, chips, badges, Agotado, buscador, nav, info, reduced-motion), `imagenes.spec.js`.
-- Carpetas vacías: `print/`.
+- `scripts/qr.js` → `print/qr.svg`, `print/qr.png` (2400 px), `print/tarjeta-mesa.{html,pdf,png}` (A6). `scripts/lighthouse.mjs` (`npm run lighthouse`).
 
 ## Esquema de carta.json
 `info{nombre, subtitulo, lema, lema_ca, valores, moneda, instagram, tiktok, direccion, telefono, whatsapp, horario}` +

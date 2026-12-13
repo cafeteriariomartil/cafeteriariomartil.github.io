@@ -1,12 +1,14 @@
 {
   "name": "carta-rio-martil",
   "private": true,
+  "type": "commonjs",
   "description": "Carta digital QR de Cafetería Río Martil",
   "scripts": {
     "serve": "node scripts/servidor.mjs 8123",
     "test": "playwright test",
     "validar": "node scripts/validar-carta.mjs",
-    "qr": "node scripts/qr.js"
+    "qr": "node scripts/qr.js",
+    "lighthouse": "node scripts/lighthouse.mjs"
   },
   "devDependencies": {
     "@fontsource/lobster": "^5.3.1",

@@ -42,9 +42,9 @@ Plan aprobado el 2026-12-13. Cada tarea termina con la skill `verificar`.
 - [x] 17. Buscador por nombre.
 - [x] 18. Estructura y leyenda de alérgenos (vacía).
 - [x] 19. Animaciones discretas + `prefers-reduced-motion`.
-- [ ] 20. Lighthouse móvil ≥95 Performance y Accessibility.
+- [x] 20. Lighthouse móvil ≥95 Performance y Accessibility.
 ### QR y despliegue
-- [ ] 21. `scripts/qr.js` (SVG + PNG) y plantilla A6 en `/print`.
+- [x] 21. `scripts/qr.js` (SVG + PNG) y plantilla A6 en `/print`.
 - [ ] 22. Preparar Pages (`.nojekyll`, README) y lista de pasos para Adam.
 - [ ] 23. Segunda opinión de subagente sin contexto (móvil y ordenador).
 
@@ -79,5 +79,5 @@ Plan aprobado el 2026-12-13. Cada tarea termina con la skill `verificar`.
 _(vacío)_
 
 >RESUME HERE
-Tareas 1-19 hechas (web completa: portada, nav, buscador, alérgenos, estilos). Siguiente: tarea 20 (Lighthouse móvil ≥95), 21 (QR), 22 (Pages), 23 (subagente), ENTREGA.md.
+Tareas 1-21 hechas (Lighthouse móvil 97/100/100/100; QR y tarjeta A6 en `print/`). Siguiente: tarea 22 (Pages: .nojekyll, README), 23 (subagente), ENTREGA.md.
 Nota: el puerto 8080 lo ocupa otro proceso de Adam; este proyecto usa 8123.
