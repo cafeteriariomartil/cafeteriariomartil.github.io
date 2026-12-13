@@ -1,0 +1,19 @@
+# SNAPSHOT (2026-12-13)
+
+## Estado
+Paso 1 (entorno) hecho. Aún no hay web: faltan `index.html`, `css/`, `js/`.
+
+## Archivos
+- `data/carta.json`: fuente de verdad (24 categorías, 134 productos).
+- `carta-original/`: 3 PDFs de la carta impresa (la p.3 del menú grande está obsoleta).
+- `.claude/skills/`: `design-taste-frontend`, `emil-design-eng`, `impeccable` (copiadas de xbuyer-web), `verificar` (vacía, tarea 8).
+- `tests/carta.spec.js`, `playwright.config.js`: test E2E (servidor en :8123).
+- `.venv/` + `requirements.txt`: PyMuPDF, Pillow.
+- Carpetas vacías: `img/ css/ js/ scripts/ print/ screenshots/ .claude/hooks/`.
+
+## Esquema de carta.json
+`info{nombre, subtitulo, lema, lema_ca, valores, moneda, instagram, tiktok, direccion, telefono, whatsapp, horario}` +
+`categorias[{id, nombre, subtitulo?, extras?, productos[{nombre, nombre_ca?, precio, descripcion?, desde?, opciones?, etiquetas?, img, alergenos[], disponible}]}]`
+
+## Despliegue
+GitHub Pages, repo `cafeteriariomartil.github.io` en la org `cafeteriariomartil`. URL del QR: https://cafeteriariomartil.github.io/

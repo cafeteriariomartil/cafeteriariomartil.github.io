@@ -1,0 +1,17 @@
+{
+  "name": "carta-rio-martil",
+  "private": true,
+  "description": "Carta digital QR de Cafetería Río Martil",
+  "scripts": {
+    "serve": "python3 -m http.server 8123",
+    "test": "playwright test",
+    "validar": "node scripts/validar-carta.mjs",
+    "qr": "node scripts/qr.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "chrome-launcher": "^1.2.3",
+    "lighthouse": "^13.8.0",
+    "qrcode": "^1.5.4"
+  }
+}

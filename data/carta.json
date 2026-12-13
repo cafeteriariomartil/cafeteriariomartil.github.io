@@ -1,0 +1,1220 @@
+{
+  "info": {
+    "nombre": "Cafetería Río Martil",
+    "subtitulo": "Cafetería · Tetería",
+    "lema": "Auténtico sabor marroquí & europeo",
+    "lema_ca": "Autèntic sabor marroquí & europeu",
+    "valores": "Calidad · Tradición · Pasión",
+    "moneda": "EUR",
+    "instagram": "cafeteria_martil",
+    "tiktok": "Cafeteria Río Martil",
+    "direccion": "",
+    "telefono": "",
+    "whatsapp": "",
+    "horario": ""
+  },
+  "categorias": [
+    {
+      "id": "desayunos-marroquies",
+      "nombre": "Desayunos marroquíes",
+      "subtitulo": "Auténtico sabor tradicional",
+      "extras": [
+        {
+          "nombre": "Añade zumo natural",
+          "precio": 2.0
+        },
+        {
+          "nombre": "Extra huevo",
+          "precio": 1.0
+        }
+      ],
+      "productos": [
+        {
+          "nombre": "Desayuno Especial de Casa",
+          "precio": 5.0,
+          "descripcion": "Tajín de huevos con tomate. Té.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Desayuno Bladi",
+          "precio": 7.0,
+          "descripcion": "Msemen y pan tradicional, huevo, acompañamiento. Café o té.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Desayuno Chamali",
+          "precio": 6.0,
+          "descripcion": "2 huevos al gusto, acompañamientos, agua.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Desayuno Maghribi",
+          "precio": 4.0,
+          "descripcion": "Harcha / msemen / pan / baghrir, acompañamientos, agua. Café o té.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Tajine Baysar",
+          "precio": 5.0,
+          "descripcion": "Puré de habas con aceite de oliva y pan.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Desayuno Fasi",
+          "precio": 7.0,
+          "descripcion": "Khlíe de ternera con huevo y pan. Té o café.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "desayunos-internacionales",
+      "nombre": "Desayunos internacionales",
+      "productos": [
+        {
+          "nombre": "Desayuno Español",
+          "precio": 3.0,
+          "descripcion": "Pan tostado con tomate y aceite.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Desayuno Francés",
+          "precio": 4.0,
+          "descripcion": "Crusán con queso, huevo y pavo, o crusán con queso y pavo.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Desayuno Belga",
+          "precio": 6.0,
+          "descripcion": "Salchichas con cebolla, tomate, pepino, queso y olivas.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Desayuno Turco",
+          "precio": 7.0,
+          "descripcion": "Queso, pavo, aguacate, tomate, aceite de oliva, huevo cocido y salmón ahumado.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Desayuno Noruego",
+          "precio": 7.0,
+          "descripcion": "Salmón ahumado, queso, huevo y mantequilla, pan tostado y aguacate.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "bocadillos",
+      "nombre": "Bocadillos",
+      "productos": [
+        {
+          "nombre": "Bocadillo de atún",
+          "precio": 3.5,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Bocadillo de pavo y queso",
+          "precio": 4.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Bocadillo de queso y huevo",
+          "precio": 4.5,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "croissants-salados",
+      "nombre": "Croissants salados",
+      "subtitulo": "Recién horneados cada día",
+      "productos": [
+        {
+          "nombre": "Atún y Aguacate",
+          "precio": 4.0,
+          "descripcion": "Atún, aguacate, lechuga y mayonesa.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Croque Monsieur",
+          "precio": 4.5,
+          "descripcion": "Pavo cocido, queso fundido y bechamel.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Pavo y Queso",
+          "precio": 4.0,
+          "descripcion": "Pavo cocido, queso fundido, lechuga, tomate y mayonesa.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Salmón y Huevas de Salmón",
+          "precio": 4.5,
+          "descripcion": "Salmón ahumado, queso crema, huevas de salmón y rúcula.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Pollo y Mostaza",
+          "precio": 4.5,
+          "descripcion": "Pollo a la plancha, pepino, lechuga y salsa de mostaza.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Pollo BBQ",
+          "precio": 4.5,
+          "descripcion": "Pollo a la plancha, salsa barbacoa, cebolla caramelizada y queso fundido.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Pavo y Huevo",
+          "precio": 4.5,
+          "descripcion": "Pavo ahumado, huevo revuelto y queso fundido.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Huevo y Queso",
+          "precio": 4.0,
+          "descripcion": "Huevo revuelto y queso fundido.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "croissants-dulces",
+      "nombre": "Croissants dulces",
+      "subtitulo": "Recién horneados cada día",
+      "productos": [
+        {
+          "nombre": "Fresa y Crema",
+          "precio": 4.0,
+          "descripcion": "Fresas frescas con crema pastelera y un toque de mermelada.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Chocolate y Avellanas",
+          "precio": 4.0,
+          "descripcion": "Crema de chocolate con avellanas y avellanas laminadas.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Pistacho",
+          "precio": 4.5,
+          "descripcion": "Crema de pistacho con pistachos picados y un toque de chocolate blanco.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Oreo",
+          "precio": 4.5,
+          "descripcion": "Crema de cookies & cream con trozos de galleta Oreo y chocolate.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Frutos Rojos y Almendras",
+          "precio": 4.0,
+          "descripcion": "Mermelada de frutos rojos con almendras laminadas y glaseado dulce.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Arándanos",
+          "precio": 4.0,
+          "descripcion": "Arándanos frescos con crema pastelera y un toque de azúcar glacé.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Lotus",
+          "precio": 4.5,
+          "descripcion": "Crema de Lotus y galleta Lotus triturada.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Kinder",
+          "precio": 4.5,
+          "descripcion": "Crema de chocolate con leche, chocolate blanco y trocitos de Kinder.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "tortillas",
+      "nombre": "Tortillas",
+      "productos": [
+        {
+          "nombre": "Tortilla francesa",
+          "precio": 3.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Tortilla de atún",
+          "precio": 3.5,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Tortilla de pavo",
+          "precio": 4.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Croque Madame",
+          "precio": 5.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Croque Monsieur",
+          "precio": 5.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "pastella",
+      "nombre": "Pastella y dulces árabes",
+      "productos": [
+        {
+          "nombre": "Pastella marisco / pollo",
+          "precio": 2.5,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Briwat",
+          "precio": 1.5,
+          "desde": true,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Dulces árabes",
+          "precio": 0.8,
+          "desde": true,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Baklawa",
+          "precio": 1.5,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "saludables",
+      "nombre": "Opciones saludables",
+      "productos": [
+        {
+          "nombre": "Yogur con granola y frutas",
+          "precio": 5.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Avena con frutas y miel",
+          "precio": 5.5,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Panqueques de avena y plátano",
+          "precio": 5.5,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Ensalada de frutas",
+          "precio": 4.5,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Wraps de pavo y aguacate",
+          "precio": 6.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Bagel de chocolate y plátano",
+          "precio": 4.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Bagel de salmón ahumado y queso crema y brotes",
+          "precio": 5.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Bagel de queso, pavo y huevo",
+          "precio": 4.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "crepes",
+      "nombre": "Crepes",
+      "productos": [
+        {
+          "nombre": "Crepe Nutella",
+          "precio": 4.0,
+          "descripcion": "Nutella.",
+          "nombre_ca": "Crep Nutella",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Crepe Plátano y Nutella",
+          "precio": 4.5,
+          "descripcion": "Nutella, plátano.",
+          "nombre_ca": "Crep Plàtan i Nutella",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Crepe Fresa y Nutella",
+          "precio": 4.5,
+          "descripcion": "Nutella, fresa.",
+          "nombre_ca": "Crep Maduixa i Nutella",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Crepe Plátano, Fresa y Nutella",
+          "precio": 5.2,
+          "descripcion": "Nutella, plátano, fresa.",
+          "nombre_ca": "Crep Plàtan, Maduixa i Nutella",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Crepe Kinder Bueno",
+          "precio": 5.5,
+          "descripcion": "Kinder Bueno, Nutella.",
+          "nombre_ca": "Crep Kinder Bueno",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Crepe Chocolate",
+          "precio": 4.0,
+          "descripcion": "Chocolate.",
+          "nombre_ca": "Crep Xocolata",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Crepe Dulce de Leche",
+          "precio": 4.5,
+          "descripcion": "Dulce de leche.",
+          "nombre_ca": "Crep Dolç de Llet",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Crepe de Lotus",
+          "precio": 4.5,
+          "descripcion": "Crema Lotus, galletas Lotus.",
+          "nombre_ca": "Crep Lotus",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Crepe Relleno con Helado",
+          "precio": 6.9,
+          "descripcion": "Helado a elegir, chocolate o Nutella.",
+          "nombre_ca": "Crep Farcit amb Gelat",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "gofres",
+      "nombre": "Gofres",
+      "productos": [
+        {
+          "nombre": "Gofre Nutella",
+          "precio": 4.0,
+          "descripcion": "Nutella.",
+          "nombre_ca": "Gofre Nutella",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Gofre Plátano y Nutella",
+          "precio": 4.5,
+          "descripcion": "Nutella, plátano.",
+          "nombre_ca": "Gofre Plàtan i Nutella",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Gofre Fresa y Nutella",
+          "precio": 4.5,
+          "descripcion": "Nutella, fresa.",
+          "nombre_ca": "Gofre Maduixa i Nutella",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Gofre Plátano y Fresa",
+          "precio": 4.9,
+          "descripcion": "Plátano, fresa, Nutella.",
+          "nombre_ca": "Gofre Plàtan i Maduixa",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Gofre con Helado",
+          "precio": 6.9,
+          "descripcion": "Helado a elegir, chocolate o Nutella.",
+          "nombre_ca": "Gofre amb Gelat",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Gofre Nata y Chocolate",
+          "precio": 4.9,
+          "descripcion": "Nata, chocolate.",
+          "nombre_ca": "Gofre Nata i Xocolata",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "pancakes",
+      "nombre": "Pancakes",
+      "productos": [
+        {
+          "nombre": "Pancake Nutella",
+          "precio": 4.8,
+          "descripcion": "Nutella.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Pancake Miel y Almendras",
+          "precio": 5.8,
+          "descripcion": "Miel, almendras.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Pancake con Helado",
+          "precio": 6.9,
+          "descripcion": "Helado a elegir, chocolate o Nutella.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Pancake Fresa y Plátano",
+          "precio": 5.8,
+          "descripcion": "Fresa, plátano.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Pancakes Clásicos",
+          "precio": 4.5,
+          "descripcion": "Sirope de arce.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "pasteleria",
+      "nombre": "Pastelería",
+      "productos": [
+        {
+          "nombre": "Cheesecake",
+          "precio": 4.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Pasteles a elegir",
+          "precio": 3.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Milhojas",
+          "precio": 1.8,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Medio polo",
+          "precio": 1.8,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Bollería",
+          "precio": 1.2,
+          "desde": true,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "cafes",
+      "nombre": "Cafés",
+      "productos": [
+        {
+          "nombre": "Espresso",
+          "precio": 1.4,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Doble espresso",
+          "precio": 1.8,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Americano",
+          "precio": 1.5,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Cortado",
+          "precio": 1.5,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Café con leche",
+          "precio": 1.6,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Cappuccino",
+          "precio": 2.5,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Latte macchiato",
+          "precio": 2.8,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Café bombón",
+          "precio": 2.5,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Affogato",
+          "precio": 3.5,
+          "descripcion": "Espresso + helado.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Café frappé",
+          "precio": 2.8,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Café con leche vegetal o sin lactosa",
+          "precio": 1.8,
+          "descripcion": "Avena / soja / sin lactosa.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "tes",
+      "nombre": "Tés e infusiones",
+      "productos": [
+        {
+          "nombre": "Té moruno",
+          "precio": 1.5,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Té americano",
+          "precio": 1.8,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Infusiones a elegir",
+          "precio": 1.8,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Matcha latte",
+          "precio": 3.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "zumos",
+      "nombre": "Zumos",
+      "subtitulo": "Preparados al momento",
+      "productos": [
+        {
+          "nombre": "Zumo de naranja natural",
+          "precio": 3.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Aguacate",
+          "precio": 4.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Frambuesa",
+          "precio": 4.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Mango",
+          "precio": 4.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Papaya",
+          "precio": 4.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Piña",
+          "precio": 4.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Leche y almendras",
+          "precio": 4.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Panaché",
+          "precio": 4.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Fresa y plátano",
+          "precio": 4.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Fresa",
+          "precio": 4.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Plátano y manzana",
+          "precio": 4.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "smoothies",
+      "nombre": "Smoothies",
+      "productos": [
+        {
+          "nombre": "Smoothie de plátano y fresa",
+          "precio": 5.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Smoothie de mango y coco",
+          "precio": 5.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Smoothie de aguacate, miel y almendras",
+          "precio": 5.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Smoothie de dátil y leche",
+          "precio": 5.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "especial-casa",
+      "nombre": "Especial de la casa",
+      "productos": [
+        {
+          "nombre": "Aguacate, banana y pistacho",
+          "precio": 5.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Aguacate, almendras y miel",
+          "precio": 5.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Aguacate, mango y anacardos",
+          "precio": 5.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Zaazaa pequeño",
+          "precio": 5.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Zaazaa grande",
+          "precio": 7.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "copas",
+      "nombre": "Copas especiales",
+      "subtitulo": "Sabor que enamora",
+      "productos": [
+        {
+          "nombre": "Copa Mango",
+          "precio": 5.9,
+          "descripcion": "Helado de mango con trozos de mango natural y sirope.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Copa Menta Chips",
+          "precio": 5.9,
+          "descripcion": "Helado de menta con chips de chocolate y sirope.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Copa Brownie",
+          "precio": 5.9,
+          "descripcion": "Helado de chocolate con brownie y sirope de chocolate.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Banana Split",
+          "precio": 6.5,
+          "descripcion": "Helado de vainilla, chocolate y fresa con plátano, nata y sirope.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Copa Tropical",
+          "precio": 5.9,
+          "descripcion": "Helado tropical con frutas variadas y sirope.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Copa Speculoos",
+          "precio": 5.5,
+          "descripcion": "Helado de vainilla con galleta speculoos y sirope de caramelo.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Copa Dubái",
+          "precio": 6.5,
+          "descripcion": "Helado de pistacho con crema de pistacho y crujiente de kadaif.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Copa Frutos Rojos",
+          "precio": 6.5,
+          "descripcion": "Helado de yogur con frutos rojos y sirope.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "milkshakes",
+      "nombre": "Milkshakes premium",
+      "productos": [
+        {
+          "nombre": "Milkshake",
+          "precio": 4.9,
+          "opciones": [
+            "Chocolate belga",
+            "Dulce de leche",
+            "Oreo",
+            "Fresa",
+            "Coco con dulce de leche",
+            "Frutos rojos",
+            "Vainilla",
+            "Frappé de cappuccino"
+          ],
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "helados",
+      "nombre": "Helados",
+      "productos": [
+        {
+          "nombre": "Cookie con helado",
+          "precio": 4.5,
+          "descripcion": "Cookie tibia con helado de vainilla, trozos de chocolate, palomitas caramelizadas y sirope de chocolate.",
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "La berlina con helado",
+          "precio": 4.5,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Bola de helado",
+          "precio": 2.0,
+          "opciones": [
+            "Vainilla",
+            "Chocolate",
+            "Fresa",
+            "Pistacho",
+            "Mango",
+            "Stracciatella",
+            "Caramelo",
+            "Yogur",
+            "Menta chips",
+            "Coco"
+          ],
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "hamburguesas-tacos",
+      "nombre": "Hamburguesas y tacos",
+      "productos": [
+        {
+          "nombre": "Hamburguesa de pollo",
+          "precio": 7.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Hamburguesa de ternera",
+          "precio": 7.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Taco de pollo",
+          "precio": 7.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Taco de ternera",
+          "precio": 7.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Taco mixto",
+          "precio": 8.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "nuggets",
+      "nombre": "Nuggets y más",
+      "productos": [
+        {
+          "nombre": "Nuggets de pollo",
+          "precio": 7.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Fingers de pollo",
+          "precio": 7.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Cuscús",
+          "precio": 10.0,
+          "descripcion": "Solo los viernes.",
+          "etiquetas": [
+            "Solo viernes"
+          ],
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Panini de atún",
+          "precio": 4.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Panini de pollo / carne picada",
+          "precio": 5.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "pizza",
+      "nombre": "Pizza",
+      "productos": [
+        {
+          "nombre": "Pizza margarita",
+          "precio": 5.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Pizza de atún",
+          "precio": 7.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Pizza carne picada",
+          "precio": 9.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        },
+        {
+          "nombre": "Pizza marisco",
+          "precio": 10.0,
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "id": "cap-salon",
+      "nombre": "Cap Salón",
+      "productos": [
+        {
+          "nombre": "Cap Salón",
+          "precio": 8.0,
+          "etiquetas": [
+            "Novedad"
+          ],
+          "disponible": true,
+          "img": "",
+          "alergenos": []
+        }
+      ]
+    }
+  ]
+}
