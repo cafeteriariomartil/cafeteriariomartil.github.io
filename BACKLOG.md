@@ -45,7 +45,7 @@ Plan aprobado el 2026-12-13. Cada tarea termina con la skill `verificar`.
 - [x] 20. Lighthouse móvil ≥95 Performance y Accessibility.
 ### QR y despliegue
 - [x] 21. `scripts/qr.js` (SVG + PNG) y plantilla A6 en `/print`.
-- [ ] 22. Preparar Pages (`.nojekyll`, README) y lista de pasos para Adam.
+- [x] 22. Preparar Pages (`.nojekyll`, README) y lista de pasos para Adam.
 - [ ] 23. Segunda opinión de subagente sin contexto (móvil y ordenador).
 
 ## Pendiente de pedir / decidir
@@ -74,10 +74,13 @@ Plan aprobado el 2026-12-13. Cada tarea termina con la skill `verificar`.
 - Las secciones se definen en `data/secciones.json`; categorías no listadas caen en una sección "Más".
 - Transcripción: en la carta impresa pone "Crép Nutella", "Gofre Plàtan i Nutella", etc.; el JSON tiene `nombre_ca` sin algunos acentos catalanes (p. ej. "Crep Nutella"). No lo toqué (carta.json es fuente de verdad): revisar con el local.
 
+- Despliegue: workflow `.github/workflows/pages.yml` (Pages con GitHub Actions) que publica solo la web y valida el JSON antes. Así no se publican `carta-original/` (53 MB de PDF), `.claude/` ni `print/`. Requiere que Adam ponga Settings → Pages → Source = "GitHub Actions" (ver ENTREGA.md).
+- `carta-original/Menu_Cafeteria_Martil_sin_margenes.pdf` pesa 53 MB: GitHub avisa por encima de 50 MB (el límite duro es 100 MB). El push funciona; si molesta, mover los PDFs a Releases o a Git LFS.
+
 ## Bugs / ideas futuras
 - Pedir al local fotos propias de bocadillos, crepes, gofres, cafés, zumos y smoothies para sustituir las fotos de categoría.
 _(vacío)_
 
 >RESUME HERE
-Tareas 1-21 hechas (Lighthouse móvil 97/100/100/100; QR y tarjeta A6 en `print/`). Siguiente: tarea 22 (Pages: .nojekyll, README), 23 (subagente), ENTREGA.md.
+Tareas 1-21 hechas (Lighthouse móvil 97/100/100/100; QR y tarjeta A6 en `print/`). Tarea 22 hecha. Siguiente: 23 (subagente sin contexto revisa móvil y escritorio), ENTREGA.md.
 Nota: el puerto 8080 lo ocupa otro proceso de Adam; este proyecto usa 8123.
