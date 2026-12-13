@@ -35,13 +35,13 @@ Plan aprobado el 2026-12-13. Cada tarea termina con la skill `verificar`.
 - [x] 11. Resto de categorías; foto de categoría donde no haya foto individual.
 - [x] 12. Optimizar a `.webp` ≤150 KB; test que lo compruebe.
 ### Web
-- [ ] 13. Tokens de diseño desde el PDF (pergamino, marrón, dorado, serif en mayúsculas, logo script, ornamentos).
-- [ ] 14. Portada + `info` condicional.
-- [ ] 15. Render de categorías y productos (`desde`, `opciones`, `extras`, `etiquetas`, Agotado, `nombre_ca`, precio `4,50 €`).
-- [ ] 16. Navegación fija de 5 secciones, scroll suave, sección activa.
-- [ ] 17. Buscador por nombre.
-- [ ] 18. Estructura y leyenda de alérgenos (vacía).
-- [ ] 19. Animaciones discretas + `prefers-reduced-motion`.
+- [x] 13. Tokens de diseño desde el PDF (pergamino, marrón, dorado, serif en mayúsculas, logo script, ornamentos).
+- [x] 14. Portada + `info` condicional.
+- [x] 15. Render de categorías y productos (`desde`, `opciones`, `extras`, `etiquetas`, Agotado, `nombre_ca`, precio `4,50 €`).
+- [x] 16. Navegación fija de 5 secciones, scroll suave, sección activa.
+- [x] 17. Buscador por nombre.
+- [x] 18. Estructura y leyenda de alérgenos (vacía).
+- [x] 19. Animaciones discretas + `prefers-reduced-motion`.
 - [ ] 20. Lighthouse móvil ≥95 Performance y Accessibility.
 ### QR y despliegue
 - [ ] 21. `scripts/qr.js` (SVG + PNG) y plantilla A6 en `/print`.
@@ -55,7 +55,9 @@ Plan aprobado el 2026-12-13. Cada tarea termina con la skill `verificar`.
 - [ ] Scroll Craft: no encontrado en el Mac; Adam pasará las URLs si lo quiere usar.
 
 ## Diseño
-Elección de la skill de Emil: _(pendiente de estudiar en la tarea 13)_.
+- Solo existe una skill de Emil en el Mac (`emil-design-eng`); es la que uso. Razones: (1) curvas `ease-out` propias y animaciones solo en lo que no se repite mil veces (botones `:active` con `scale(.97)`, cambio de color de la píldora activa); (2) nada de animar al buscar ni al hacer scroll (uso frecuente); (3) `prefers-reduced-motion`. Del criterio de Impeccable uso el modo "Operate/Read": restricción y legibilidad por encima del efecto. No ejecuté el binario `impeccable` (descarga código al primer uso).
+- Taste: pergamino/chocolate/dorado tomados del PDF impreso; tipografías locales (Playfair Display 700 títulos, Lora texto, Lobster para el logo en script) para no depender de Google Fonts (rendimiento y privacidad).
+- Sin animación de aparición al hacer scroll: rompía las capturas full page y no aporta en una carta que se consulta rápido.
 
 ## Decisiones nocturnas
 - Hook Stop (`.claude/hooks/stop-tests.sh`): mientras no exista `index.html` solo avisa y sale con 0; desde que exista, bloquea (exit 2) si falla validar-carta o Playwright.
@@ -67,10 +69,15 @@ Elección de la skill de Emil: _(pendiente de estudiar en la tarea 13)_.
 - Productos sin foto propia (usan la foto de su categoría): bocadillos (usa la del desayuno francés), tortillas, pastella, saludables, crepes, gofres, cafés, tés, zumos, smoothies, hamburguesas-tacos, nuggets (usa las patatas con salsas), pizza, cap-salón, milkshakes, bolas de helado, panes. Anotado también como mejora futura: pedir fotos reales de estos productos.
 - Cafés: la carta impresa tiene 3 óvalos; solo uso el primero (café) para los cafés y el tercero (té) para los tés.
 
+- Servidor local: `scripts/servidor.mjs` (Node, sin dependencias) en vez de `python -m http.server`, que con la cola de 5 conexiones daba `ERR_SOCKET_NOT_CONNECTED` intermitente en los tests.
+- `info.tiktok` puesto a `""` en carta.json (decisión de Adam).
+- Las secciones se definen en `data/secciones.json`; categorías no listadas caen en una sección "Más".
+- Transcripción: en la carta impresa pone "Crép Nutella", "Gofre Plàtan i Nutella", etc.; el JSON tiene `nombre_ca` sin algunos acentos catalanes (p. ej. "Crep Nutella"). No lo toqué (carta.json es fuente de verdad): revisar con el local.
+
 ## Bugs / ideas futuras
 - Pedir al local fotos propias de bocadillos, crepes, gofres, cafés, zumos y smoothies para sustituir las fotos de categoría.
 _(vacío)_
 
 >RESUME HERE
-Tareas 1-12 hechas. Siguiente: tarea 13 (tokens de diseño; leer `.claude/skills/emil-design-eng`, `impeccable`, `design-taste-frontend`).
+Tareas 1-19 hechas (web completa: portada, nav, buscador, alérgenos, estilos). Siguiente: tarea 20 (Lighthouse móvil ≥95), 21 (QR), 22 (Pages), 23 (subagente), ENTREGA.md.
 Nota: el puerto 8080 lo ocupa otro proceso de Adam; este proyecto usa 8123.

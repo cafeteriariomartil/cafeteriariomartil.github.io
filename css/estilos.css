@@ -1,0 +1,112 @@
+/* Carta digital Río Martil — pergamino, chocolate y dorado envejecido */
+@font-face{font-family:"Playfair Display";font-weight:700;font-style:normal;font-display:swap;src:url(fonts/playfair-display-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Lora";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/lora-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Lora";font-weight:400;font-style:italic;font-display:swap;src:url(fonts/lora-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"Lora";font-weight:600;font-style:normal;font-display:swap;src:url(fonts/lora-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Lobster";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/lobster-latin-400-normal.woff2) format("woff2")}
+
+:root{
+  --pergamino:#f4e7c8; --pergamino-2:#ecd9ac; --crema:#fbf3de;
+  --choco:#3a2212; --choco-2:#5a3a20; --oro:#b8893a; --oro-txt:#7a5618; --oxido:#8a2b1b;
+  --titulo:"Playfair Display",Georgia,"Times New Roman",serif;
+  --texto:"Lora",Georgia,"Times New Roman",serif;
+  --script:"Lobster","Brush Script MT",cursive;
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --barra-h:104px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--choco);color:var(--choco);font:400 1rem/1.5 var(--texto)}
+img{display:block;max-width:100%}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4,p{margin:0}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.saltar{position:absolute;left:8px;top:-60px;z-index:50;background:var(--crema);color:var(--choco);padding:.6rem 1rem;border-radius:6px}
+.saltar:focus{top:8px}
+:focus-visible{outline:3px solid var(--oro-txt);outline-offset:2px}
+
+.hoja{position:relative;max-width:960px;margin:0 auto;min-height:100vh;
+  background:
+    radial-gradient(120% 60% at 50% 0,rgba(255,250,235,.7),transparent 70%),
+    radial-gradient(90% 40% at 0 100%,rgba(184,137,58,.12),transparent 70%),
+    var(--pergamino);
+  box-shadow:0 0 0 1px var(--oro),0 0 40px rgba(0,0,0,.5)}
+.hoja::before{content:"";position:absolute;inset:7px;border:1px solid var(--oro);pointer-events:none;border-radius:2px;opacity:.8}
+
+/* Portada */
+.portada{padding:2.2rem 1.25rem 1.4rem;text-align:center}
+.medallon{width:min(78vw,300px);aspect-ratio:1;margin:0 auto;border-radius:50%;display:grid;place-content:center;gap:.1rem;
+  background:radial-gradient(circle,var(--crema),var(--pergamino));
+  border:5px solid var(--choco);box-shadow:inset 0 0 0 3px var(--pergamino),inset 0 0 0 4px var(--oro),0 6px 18px rgba(58,34,18,.25)}
+.logo{font:400 clamp(2.5rem,12.5vw,3.6rem)/.9 var(--script);color:var(--choco);transform:rotate(-4deg);margin:.15rem 0}
+.tipo{font:700 .78rem/1.2 var(--titulo);letter-spacing:.16em;text-transform:uppercase;margin-top:.5rem}
+.flor{width:150px;height:15px;margin:0 auto;color:var(--oro)}
+.lemas{min-height:5.2rem;margin-top:1.2rem}
+.lema{font-style:italic;font-size:1.15rem}
+.lema-ca{font-style:italic;font-size:1rem;color:var(--choco-2)}
+.valores{margin-top:.35rem;font-size:.92rem;letter-spacing:.04em}
+.enlaces{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem .6rem;margin-top:1rem;min-height:2.75rem}
+.enlaces a,.enlaces span{display:inline-flex;align-items:center;gap:.4rem;min-height:2.75rem;padding:0 1rem;border:1px solid var(--oro);border-radius:999px;color:var(--choco);text-decoration:none;background:rgba(251,243,222,.6);font-size:.95rem}
+.enlaces a{transition:transform 160ms var(--ease-out),background-color 160ms ease}
+.enlaces a:active{transform:scale(.97)}
+@media (hover:hover){.enlaces a:hover{background:var(--crema)}}
+
+/* Barra fija */
+.barra{position:sticky;top:0;z-index:20;padding:.55rem .9rem .6rem;background:rgba(244,231,200,.97);border-bottom:1px solid var(--oro);box-shadow:0 4px 10px -6px rgba(58,34,18,.45);min-height:var(--barra-h)}
+.pildoras{display:flex;gap:.45rem;overflow-x:auto;scrollbar-width:none;padding:.1rem 0 .5rem;scroll-snap-type:x proximity}
+.pildoras::-webkit-scrollbar{display:none}
+.pildoras a{flex:none;scroll-snap-align:center;display:inline-flex;align-items:center;min-height:2.5rem;padding:0 1rem;border:1px solid var(--oro);border-radius:999px;color:var(--choco);text-decoration:none;font:700 .78rem/1 var(--titulo);letter-spacing:.1em;text-transform:uppercase;transition:background-color 180ms ease,color 180ms ease,transform 160ms var(--ease-out)}
+.pildoras a:active{transform:scale(.97)}
+.pildoras a[aria-current="true"]{background:var(--choco);color:var(--crema);border-color:var(--choco)}
+.buscador input{width:100%;min-height:2.5rem;padding:0 1rem;border:1px solid var(--oro);border-radius:999px;background:var(--crema);color:var(--choco);font:400 1rem var(--texto)}
+.buscador input::placeholder{color:#6b4a1f;opacity:1}
+@media (min-width:760px){
+  .barra{display:flex;align-items:center;gap:1rem;min-height:4rem;padding:.5rem 1.5rem}
+  .pildoras{flex:1;padding:0;justify-content:center}
+  .buscador{width:15rem;flex:none}
+  :root{--barra-h:64px}
+}
+
+/* Carta */
+#carta{padding:0 1.1rem 2rem;min-height:100vh;outline:none}
+.seccion{scroll-margin-top:calc(var(--barra-h) + 8px);padding-top:2rem}
+.seccion-cab{text-align:center;margin-bottom:1.2rem}
+.seccion-titulo{font:700 clamp(1.7rem,7.5vw,2.6rem)/1.1 var(--titulo);letter-spacing:.04em;text-transform:uppercase}
+.seccion-cab .flor{margin-top:.5rem;width:190px;height:19px}
+.categoria{margin-top:1.8rem}
+.cat-titulo{display:table;margin:0 auto;padding:.5rem 1.4rem;background:var(--choco);color:var(--crema);border:1px solid var(--oro);box-shadow:0 0 0 3px var(--choco),0 0 0 4px var(--oro);font:700 .95rem/1.2 var(--titulo);letter-spacing:.12em;text-transform:uppercase;text-align:center}
+.cat-sub{margin-top:.8rem;text-align:center;font-style:italic;color:var(--oro-txt)}
+.productos{margin-top:.8rem;display:grid;gap:.15rem 1.5rem}
+@media (min-width:760px){.productos{grid-template-columns:1fr 1fr}}
+.producto{display:grid;grid-template-columns:5.5rem 1fr auto;gap:.2rem .85rem;align-items:start;padding:.85rem 0;border-bottom:1px dotted var(--oro)}
+.foto{width:5.5rem;height:5.5rem;object-fit:cover;border-radius:10px;border:1px solid var(--oro);background:var(--pergamino-2);box-shadow:0 2px 6px rgba(58,34,18,.2)}
+.cuerpo{min-width:0}
+.nombre{font:700 1.02rem/1.25 var(--titulo)}
+.nombre-ca{font-style:italic;color:var(--choco-2);font-size:.95rem;line-height:1.3}
+.desc{font-size:.9rem;color:var(--choco-2);margin-top:.15rem;line-height:1.35}
+.precio{font:700 1.05rem/1.25 var(--titulo);white-space:nowrap;text-align:right;color:var(--choco)}
+.precio .desde{display:block;font:italic 400 .75rem/1.1 var(--texto);color:var(--oro-txt)}
+.badge{display:inline-block;vertical-align:.12em;margin-left:.35rem;padding:.12rem .5rem;border-radius:999px;background:var(--choco);color:var(--crema);font:600 .68rem/1.3 var(--texto);letter-spacing:.06em;text-transform:uppercase}
+.badge.agotado{background:var(--oxido)}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.45rem}
+.chips li{padding:.12rem .6rem;border:1px solid var(--oro-txt);border-radius:999px;background:rgba(251,243,222,.55);font-size:.8rem;line-height:1.4}
+.alergenos{display:flex;flex-wrap:wrap;gap:.25rem;margin-top:.4rem}
+.alergenos li{padding:0 .45rem;border:1px solid var(--choco-2);border-radius:4px;font-size:.7rem}
+.producto.es-agotado .foto{filter:grayscale(.85);opacity:.7}
+.producto.es-agotado .nombre,.producto.es-agotado .precio{opacity:.65}
+.cat-extras{margin-top:.8rem;text-align:center;font-style:italic;font-size:.95rem;color:var(--choco-2)}
+.aviso{padding:2rem 1rem;text-align:center;font-style:italic}
+
+/* Pie */
+.pie{padding:1.5rem 1.25rem 2.4rem;text-align:center}
+.pie .flor{width:190px;height:19px}
+.leyenda{max-width:36rem;margin:1.1rem auto 0;text-align:left}
+.leyenda summary{cursor:pointer;display:table;margin:0 auto;padding:.5rem 1.2rem;min-height:2.5rem;border:1px solid var(--oro);border-radius:999px;font:700 .8rem/1.5 var(--titulo);letter-spacing:.1em;text-transform:uppercase}
+.leyenda p{margin-top:.8rem;font-size:.92rem}
+.leyenda ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(9rem,1fr));gap:.3rem .8rem;margin-top:.7rem;font-size:.88rem}
+.pie-lema{margin-top:1.2rem;font-style:italic;color:var(--oro-txt)}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+}

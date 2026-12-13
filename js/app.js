@@ -1,0 +1,246 @@
+/* Carta digital Río Martil. Todo el contenido sale de data/carta.json y data/secciones.json. */
+(function () {
+  'use strict';
+
+  var ALERGENOS = {
+    gluten: 'Gluten', crustaceos: 'Crustáceos', huevos: 'Huevos', pescado: 'Pescado',
+    cacahuetes: 'Cacahuetes', soja: 'Soja', lacteos: 'Lácteos', 'frutos-de-cascara': 'Frutos de cáscara',
+    apio: 'Apio', mostaza: 'Mostaza', sesamo: 'Sésamo', sulfitos: 'Sulfitos', altramuces: 'Altramuces', moluscos: 'Moluscos'
+  };
+
+  var $ = function (id) { return document.getElementById(id); };
+  function el(tag, cls, texto) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (texto != null) n.textContent = texto;
+    return n;
+  }
+  function floron() {
+    var s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    s.setAttribute('class', 'flor');
+    s.setAttribute('aria-hidden', 'true');
+    var u = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+    u.setAttribute('href', '#floron');
+    s.appendChild(u);
+    return s;
+  }
+  var moneda = new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR' });
+  var normalizar = function (s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim(); };
+
+  /* ---------- Portada e info ---------- */
+  function urlRed(valor, base) {
+    valor = (valor || '').trim();
+    if (!valor) return '';
+    if (/^https?:\/\//i.test(valor)) return valor;
+    return base + valor.replace(/^@/, '');
+  }
+
+  function pintarInfo(info) {
+    var lemas = $('lemas');
+    if (info.lema) lemas.appendChild(el('p', 'lema', info.lema));
+    if (info.lema_ca) { var ca = el('p', 'lema-ca', info.lema_ca); ca.lang = 'ca'; lemas.appendChild(ca); }
+    if (info.valores) lemas.appendChild(el('p', 'valores', info.valores));
+    if (!lemas.children.length) lemas.style.minHeight = '0';
+
+    var enlaces = $('enlaces');
+    function enlace(texto, href) {
+      var li = el('li'), a = el('a', null, texto);
+      a.href = href;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      li.appendChild(a);
+      enlaces.appendChild(li);
+    }
+    var ig = urlRed(info.instagram, 'https://instagram.com/');
+    if (ig) enlace('Instagram @' + info.instagram.replace(/^@/, '').replace(/^https?:\/\/(www\.)?instagram\.com\//i, '').replace(/\/$/, ''), ig);
+    var tk = urlRed(info.tiktok, 'https://www.tiktok.com/@');
+    if (tk) enlace('TikTok', tk);
+    var wa = (info.whatsapp || '').replace(/\D/g, '');
+    if (wa) enlace('WhatsApp', 'https://wa.me/' + wa);
+    if (info.telefono) enlace('Llamar ' + info.telefono, 'tel:' + info.telefono.replace(/[^\d+]/g, ''));
+    if (info.direccion) {
+      var d = el('li'); d.appendChild(el('span', null, info.direccion)); enlaces.appendChild(d);
+    }
+    if (info.horario) {
+      var h = el('li'); h.appendChild(el('span', null, info.horario)); enlaces.appendChild(h);
+    }
+    if (!enlaces.children.length) enlaces.style.minHeight = '0';
+
+    if (info.valores) $('pie-lema').textContent = info.valores;
+  }
+
+  /* ---------- Carta ---------- */
+  function pintarProducto(p) {
+    var li = el('li', 'producto' + (p.disponible === false ? ' es-agotado' : ''));
+    li.setAttribute('data-producto', '');
+    li.setAttribute('data-buscar', normalizar(p.nombre + ' ' + (p.nombre_ca || '')));
+
+    var img = el('img', 'foto');
+    img.alt = '';
+    img.width = 88; img.height = 88;
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    if (p.img) img.src = p.img; else img.style.visibility = 'hidden';
+    li.appendChild(img);
+
+    var cuerpo = el('div', 'cuerpo');
+    var nombre = el('h4', 'nombre', p.nombre);
+    (p.etiquetas || []).forEach(function (e) { nombre.appendChild(el('span', 'badge', e)); });
+    if (p.disponible === false) nombre.appendChild(el('span', 'badge agotado', 'Agotado'));
+    cuerpo.appendChild(nombre);
+    if (p.nombre_ca) { var ca = el('p', 'nombre-ca', p.nombre_ca); ca.lang = 'ca'; cuerpo.appendChild(ca); }
+    if (p.descripcion) cuerpo.appendChild(el('p', 'desc', p.descripcion));
+    if (p.opciones && p.opciones.length) {
+      var chips = el('ul', 'chips');
+      chips.setAttribute('aria-label', 'Opciones');
+      p.opciones.forEach(function (o) { chips.appendChild(el('li', null, o)); });
+      cuerpo.appendChild(chips);
+    }
+    if (p.alergenos && p.alergenos.length) {
+      var al = el('ul', 'alergenos');
+      al.setAttribute('aria-label', 'Alérgenos');
+      p.alergenos.forEach(function (a) { al.appendChild(el('li', null, ALERGENOS[a] || a)); });
+      cuerpo.appendChild(al);
+    }
+    li.appendChild(cuerpo);
+
+    var precio = el('p', 'precio');
+    if (p.desde) precio.appendChild(el('span', 'desde', 'desde'));
+    precio.appendChild(document.createTextNode(moneda.format(p.precio)));
+    li.appendChild(precio);
+    return li;
+  }
+
+  function pintarCategoria(c) {
+    var s = el('section', 'categoria');
+    s.setAttribute('data-categoria', c.id);
+    var h = el('h3', 'cat-titulo', c.nombre);
+    s.appendChild(h);
+    if (c.subtitulo) s.appendChild(el('p', 'cat-sub', c.subtitulo));
+    var ul = el('ul', 'productos');
+    c.productos.forEach(function (p) { ul.appendChild(pintarProducto(p)); });
+    s.appendChild(ul);
+    if (c.extras && c.extras.length) {
+      s.appendChild(el('p', 'cat-extras', c.extras.map(function (x) { return x.nombre + ' +' + moneda.format(x.precio); }).join(' · ')));
+    }
+    return s;
+  }
+
+  function pintarCarta(carta, secciones) {
+    var main = $('carta');
+    var porId = {};
+    carta.categorias.forEach(function (c) { porId[c.id] = c; });
+    var usadas = {};
+    var lista = secciones.slice();
+    var pildoras = $('nav-secciones');
+
+    lista.forEach(function (sec) {
+      var cats = sec.categorias.map(function (id) { usadas[id] = true; return porId[id]; }).filter(Boolean);
+      if (!cats.length) return;
+      sec.__cats = cats;
+    });
+    var huerfanas = carta.categorias.filter(function (c) { return !usadas[c.id]; });
+    if (huerfanas.length) lista.push({ id: 'otros', nombre: 'Más', corto: 'Más', __cats: huerfanas });
+
+    lista.forEach(function (sec) {
+      if (!sec.__cats) return;
+      var s = el('section', 'seccion');
+      s.id = sec.id;
+      s.setAttribute('data-seccion', sec.id);
+      var cab = el('div', 'seccion-cab');
+      var h2 = el('h2', 'seccion-titulo', sec.nombre);
+      cab.appendChild(h2);
+      cab.appendChild(floron());
+      s.appendChild(cab);
+      sec.__cats.forEach(function (c) { s.appendChild(pintarCategoria(c)); });
+      main.insertBefore(s, $('sin-resultados'));
+
+      var li = el('li'), a = el('a', null, sec.corto || sec.nombre);
+      a.href = '#' + sec.id;
+      a.setAttribute('data-nav', sec.id);
+      li.appendChild(a);
+      pildoras.appendChild(li);
+    });
+  }
+
+  /* ---------- Buscador ---------- */
+  function iniciarBuscador() {
+    var q = $('q'), vacio = $('sin-resultados');
+    q.addEventListener('input', function () {
+      var t = normalizar(q.value);
+      var total = 0;
+      document.querySelectorAll('[data-producto]').forEach(function (p) {
+        var ok = !t || p.getAttribute('data-buscar').indexOf(t) !== -1;
+        p.hidden = !ok;
+        if (ok) total++;
+      });
+      document.querySelectorAll('[data-categoria]').forEach(function (c) {
+        c.hidden = !c.querySelector('[data-producto]:not([hidden])');
+      });
+      document.querySelectorAll('[data-seccion]').forEach(function (s) {
+        s.hidden = !s.querySelector('[data-categoria]:not([hidden])');
+      });
+      vacio.hidden = total > 0;
+    });
+  }
+
+  /* ---------- Navegación: altura de barra y sección activa ---------- */
+  function iniciarNavegacion() {
+    var barra = $('barra'), pildoras = $('nav-secciones');
+    function medir() { document.documentElement.style.setProperty('--barra-h', barra.offsetHeight + 'px'); }
+    medir();
+    if ('ResizeObserver' in window) new ResizeObserver(medir).observe(barra);
+
+    var enlaces = {};
+    pildoras.querySelectorAll('a').forEach(function (a) { enlaces[a.getAttribute('data-nav')] = a; });
+    var activa = null;
+    function activar(id) {
+      if (id === activa || !enlaces[id]) return;
+      activa = id;
+      Object.keys(enlaces).forEach(function (k) {
+        if (k === id) enlaces[k].setAttribute('aria-current', 'true'); else enlaces[k].removeAttribute('aria-current');
+      });
+      var a = enlaces[id];
+      pildoras.scrollTo({ left: a.offsetLeft - (pildoras.clientWidth - a.offsetWidth) / 2, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    }
+    function actualizar() {
+      var linea = barra.offsetHeight + 40, elegida = null;
+      document.querySelectorAll('[data-seccion]:not([hidden])').forEach(function (s) {
+        if (s.getBoundingClientRect().top <= linea) elegida = s.id;
+      });
+      activar(elegida || (document.querySelector('[data-seccion]:not([hidden])') || {}).id);
+    }
+    var pendiente = false;
+    addEventListener('scroll', function () {
+      if (pendiente) return;
+      pendiente = true;
+      requestAnimationFrame(function () { pendiente = false; actualizar(); });
+    }, { passive: true });
+    $('q').addEventListener('input', function () { requestAnimationFrame(actualizar); });
+    actualizar();
+  }
+
+  /* ---------- Leyenda de alérgenos ---------- */
+  function pintarLeyenda() {
+    $('leyenda-nota').textContent = 'Si tienes alguna alergia o intolerancia, avisa al personal antes de pedir.';
+    var ul = $('leyenda-lista');
+    Object.keys(ALERGENOS).forEach(function (k) { ul.appendChild(el('li', null, ALERGENOS[k])); });
+  }
+
+  /* ---------- Arranque ---------- */
+  Promise.all([
+    fetch('data/carta.json').then(function (r) { if (!r.ok) throw new Error('carta.json ' + r.status); return r.json(); }),
+    fetch('data/secciones.json').then(function (r) { return r.ok ? r.json() : { secciones: [] }; })
+  ]).then(function (res) {
+    var carta = res[0], secciones = res[1].secciones || [];
+    pintarInfo(carta.info || {});
+    pintarCarta(carta, secciones);
+    pintarLeyenda();
+    iniciarBuscador();
+    iniciarNavegacion();
+  }).catch(function () {
+    var p = el('p', 'aviso', 'No se pudo cargar la carta. Inténtalo de nuevo en unos segundos.');
+    p.setAttribute('role', 'alert');
+    $('carta').appendChild(p);
+  });
+})();

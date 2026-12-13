@@ -1,0 +1,14 @@
+{
+  "secciones": [
+    { "id": "desayunos", "nombre": "Desayunos y croissants", "corto": "Desayunos",
+      "categorias": ["desayunos-marroquies", "desayunos-internacionales", "bocadillos", "croissants-salados", "croissants-dulces", "tortillas", "saludables"] },
+    { "id": "dulces", "nombre": "Dulces", "corto": "Dulces",
+      "categorias": ["pastella", "crepes", "gofres", "pancakes", "pasteleria"] },
+    { "id": "bebidas", "nombre": "Bebidas", "corto": "Bebidas",
+      "categorias": ["cafes", "tes", "zumos", "smoothies", "especial-casa"] },
+    { "id": "helados", "nombre": "Helados y batidos", "corto": "Helados",
+      "categorias": ["helados", "copas", "milkshakes"] },
+    { "id": "comidas", "nombre": "Comidas", "corto": "Comidas",
+      "categorias": ["hamburguesas-tacos", "nuggets", "pizza", "cap-salon"] }
+  ]
+}

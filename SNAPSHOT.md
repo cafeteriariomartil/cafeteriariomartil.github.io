@@ -1,7 +1,7 @@
 # SNAPSHOT (2026-12-13)
 
 ## Estado
-Tareas 1-12 hechas (entorno, hooks, verificar, fotos). Aún no hay web: faltan `index.html`, `css/`, `js/`.
+Tareas 1-19 hechas. Web funcional (sin QR ni Lighthouse todavía).
 
 ## Archivos
 - `data/carta.json`: fuente de verdad (24 categorías, 134 productos).
@@ -11,7 +11,10 @@ Tareas 1-12 hechas (entorno, hooks, verificar, fotos). Aún no hay web: faltan `
 - `.venv/` + `requirements.txt`: PyMuPDF, Pillow.
 - `scripts/validar-carta.mjs`, `scripts/recortes.json`, `scripts/extraer-fotos.py`; `img/` (77 .webp, `cat-*` = foto de categoría).
 - `.claude/settings.json` + `.claude/hooks/*.sh`: PostToolUse (carta.json), PreToolUse (push a main), Stop (tests), SessionStart compact.
-- Carpetas vacías: `img/ css/ js/ scripts/ print/ screenshots/ .claude/hooks/`.
+- `index.html` (carcasa sin texto de producto), `css/estilos.css`, `css/fonts/*.woff2`, `js/app.js` (un solo archivo: render, buscador, nav activa), `data/secciones.json` (agrupación en 5 secciones).
+- `scripts/servidor.mjs`: servidor estático (puerto 8123).
+- `tests/`: `carta.spec.js` (carga + capturas), `funciones.spec.js` (precios, chips, badges, Agotado, buscador, nav, info, reduced-motion), `imagenes.spec.js`.
+- Carpetas vacías: `print/`.
 
 ## Esquema de carta.json
 `info{nombre, subtitulo, lema, lema_ca, valores, moneda, instagram, tiktok, direccion, telefono, whatsapp, horario}` +

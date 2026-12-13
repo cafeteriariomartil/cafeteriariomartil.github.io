@@ -4,7 +4,7 @@ module.exports = defineConfig({
   reporter: 'list',
   use: { baseURL: 'http://localhost:8123' },
   webServer: {
-    command: 'python3 -m http.server 8123',
+    command: 'node scripts/servidor.mjs 8123',
     url: 'http://localhost:8123/',
     reuseExistingServer: true,
   },
