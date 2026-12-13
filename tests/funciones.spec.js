@@ -87,3 +87,23 @@ test('sin desbordamiento horizontal en móvil', async ({ page }) => {
   await page.goto('/');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
+
+test('buscador encuentra por categoría y por descripción', async ({ page }) => {
+  await page.goto('/');
+  await page.fill('#q', 'croissant');
+  await expect(page.locator('[data-producto]:not([hidden])')).toHaveCount(16);
+  await page.fill('#q', 'tajin');
+  await expect(page.locator('[data-producto]:not([hidden])').first()).toContainText('Desayuno Especial de Casa');
+});
+
+test('enlace directo a una sección hace scroll tras pintar', async ({ page }) => {
+  await page.goto('/#bebidas');
+  await expect(page.locator('#bebidas .seccion-titulo')).toBeInViewport({ timeout: 5000 });
+});
+
+test('categorías sin foto propia usan un banner y no miniaturas repetidas', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('[data-categoria="cafes"] .banner')).toHaveCount(1);
+  await expect(page.locator('[data-categoria="cafes"] .foto')).toHaveCount(0);
+  await expect(page.locator('[data-categoria="copas"] .foto')).toHaveCount(8);
+});

@@ -12,7 +12,10 @@ for (const [nombre, width, height] of [['movil', 375, 812], ['escritorio', 1280,
     await page.goto('/');
     await expect(page.locator('[data-categoria]')).toHaveCount(carta.categorias.length);
     await expect(page.locator('[data-producto]')).toHaveCount(total);
-    await page.waitForLoadState('networkidle');
+    // forzar la carga de las fotos (lazy) para comprobar que ninguna está rota y para la captura completa
+    await page.evaluate(() => Promise.all([...document.images].map((i) => { i.loading = 'eager'; return i.decode().catch(() => null); })));
+    const rotas = await page.evaluate(() => [...document.images].filter((i) => !i.complete || i.naturalWidth === 0).map((i) => i.src));
+    expect(rotas).toEqual([]);
     await page.screenshot({ path: `screenshots/${nombre}-${width}.png`, fullPage: true });
     expect(errores).toEqual([]);
   });

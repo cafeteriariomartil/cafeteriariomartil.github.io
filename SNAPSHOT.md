@@ -1,7 +1,7 @@
 # SNAPSHOT (2026-12-13)
 
 ## Estado
-Tareas 1-19 hechas. Web funcional (sin QR ni Lighthouse todavía).
+Tareas 1-23 hechas. Web completa, QR, Lighthouse 100/100/100/100, ENTREGA.md. Pendiente: publicar (lo hace Adam) y datos del local.
 
 ## Archivos
 - `data/carta.json`: fuente de verdad (24 categorías, 134 productos).
@@ -22,3 +22,7 @@ Tareas 1-19 hechas. Web funcional (sin QR ni Lighthouse todavía).
 
 ## Despliegue
 GitHub Pages, repo `cafeteriariomartil.github.io` en la org `cafeteriariomartil`. URL del QR: https://cafeteriariomartil.github.io/
+
+## Otros
+- `entrega/`: capturas para ENTREGA.md. `ENTREGA.md`: resumen, pendientes y pasos de Pages. `.github/workflows/pages.yml`: despliegue (solo index.html, css, js, data, img).
+- Categorías sin foto propia: `img` apunta a `img/cat-<id>.webp` y la web las muestra como banner único (no miniaturas).

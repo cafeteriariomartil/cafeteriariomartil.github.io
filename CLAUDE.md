@@ -16,3 +16,5 @@
 - Animaciones solo en lo poco frecuente, con `ease-out` y respetando `prefers-reduced-motion`.
 - Nunca usar `python -m http.server` en tests: usar `scripts/servidor.mjs`.
 - QR y tarjeta: `npm run qr` (URL por defecto https://cafeteriariomartil.github.io/). Lighthouse: `npm run lighthouse` (debe dar ≥95 en Performance y Accessibility).
+- Producto con `img` que empieza por `img/cat-` = foto de categoría: se muestra como banner, no como miniatura.
+- Los recortes se ajustan en `scripts/recortes.json`; evitar rótulos y marcas visibles en las fotos.

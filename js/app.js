@@ -70,18 +70,22 @@
   }
 
   /* ---------- Carta ---------- */
-  function pintarProducto(p) {
-    var li = el('li', 'producto' + (p.disponible === false ? ' es-agotado' : ''));
-    li.setAttribute('data-producto', '');
-    li.setAttribute('data-buscar', normalizar(p.nombre + ' ' + (p.nombre_ca || '')));
+  function esFoto(p) { return !!p.img && p.img.indexOf('img/cat-') !== 0; }
 
-    var img = el('img', 'foto');
-    img.alt = '';
-    img.width = 88; img.height = 88;
-    img.loading = 'lazy';
-    img.decoding = 'async';
-    if (p.img) img.src = p.img; else img.style.visibility = 'hidden';
-    li.appendChild(img);
+  function pintarProducto(p, c) {
+    var li = el('li', 'producto' + (p.disponible === false ? ' es-agotado' : '') + (esFoto(p) ? '' : ' sin-foto'));
+    li.setAttribute('data-producto', '');
+    li.setAttribute('data-buscar', normalizar([p.nombre, p.nombre_ca, p.descripcion, c.nombre, (p.opciones || []).join(' ')].join(' ')));
+
+    if (esFoto(p)) {
+      var img = el('img', 'foto');
+      img.alt = '';
+      img.width = 88; img.height = 88;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.src = p.img;
+      li.appendChild(img);
+    }
 
     var cuerpo = el('div', 'cuerpo');
     var nombre = el('h4', 'nombre', p.nombre);
@@ -117,8 +121,18 @@
     var h = el('h3', 'cat-titulo', c.nombre);
     s.appendChild(h);
     if (c.subtitulo) s.appendChild(el('p', 'cat-sub', c.subtitulo));
+    var generica = c.productos.filter(function (p) { return p.img && !esFoto(p); })[0];
+    if (generica) {
+      var b = el('img', 'banner');
+      b.alt = '';
+      b.width = 640; b.height = 360;
+      b.loading = 'lazy';
+      b.decoding = 'async';
+      b.src = generica.img;
+      s.appendChild(b);
+    }
     var ul = el('ul', 'productos');
-    c.productos.forEach(function (p) { ul.appendChild(pintarProducto(p)); });
+    c.productos.forEach(function (p) { ul.appendChild(pintarProducto(p, c)); });
     s.appendChild(ul);
     if (c.extras && c.extras.length) {
       s.appendChild(el('p', 'cat-extras', c.extras.map(function (x) { return x.nombre + ' +' + moneda.format(x.precio); }).join(' · ')));
@@ -181,6 +195,8 @@
         s.hidden = !s.querySelector('[data-categoria]:not([hidden])');
       });
       vacio.hidden = total > 0;
+      var main = $('carta'), tope = $('barra').offsetHeight;
+      if (t && main.getBoundingClientRect().top < tope) window.scrollTo({ top: main.getBoundingClientRect().top + scrollY - tope, behavior: 'auto' });
     });
   }
 
@@ -238,6 +254,10 @@
     pintarLeyenda();
     iniciarBuscador();
     iniciarNavegacion();
+    if (location.hash.length > 1) {
+      var destino = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (destino) destino.scrollIntoView();
+    }
   }).catch(function () {
     var p = el('p', 'aviso', 'No se pudo cargar la carta. Inténtalo de nuevo en unos segundos.');
     p.setAttribute('role', 'alert');

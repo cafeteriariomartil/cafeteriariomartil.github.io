@@ -46,7 +46,7 @@ Plan aprobado el 2026-12-13. Cada tarea termina con la skill `verificar`.
 ### QR y despliegue
 - [x] 21. `scripts/qr.js` (SVG + PNG) y plantilla A6 en `/print`.
 - [x] 22. Preparar Pages (`.nojekyll`, README) y lista de pasos para Adam.
-- [ ] 23. Segunda opinión de subagente sin contexto (móvil y ordenador).
+- [x] 23. Segunda opinión de subagente sin contexto (móvil y ordenador).
 
 ## Pendiente de pedir / decidir
 - [ ] Alérgenos: pedir al local la lista por producto (los campos `alergenos` están vacíos).
@@ -77,10 +77,12 @@ Plan aprobado el 2026-12-13. Cada tarea termina con la skill `verificar`.
 - Despliegue: workflow `.github/workflows/pages.yml` (Pages con GitHub Actions) que publica solo la web y valida el JSON antes. Así no se publican `carta-original/` (53 MB de PDF), `.claude/` ni `print/`. Requiere que Adam ponga Settings → Pages → Source = "GitHub Actions" (ver ENTREGA.md).
 - `carta-original/Menu_Cafeteria_Martil_sin_margenes.pdf` pesa 53 MB: GitHub avisa por encima de 50 MB (el límite duro es 100 MB). El push funciona; si molesta, mover los PDFs a Releases o a Git LFS.
 
+- Revisión del subagente (tarea 23): corregido banner por categoría en vez de miniaturas repetidas, recortes sin rótulos/marcas, búsqueda por categoría/descripción/opciones, hash a sección tras pintar, barra opaca, toques de 44 px, scroll a resultados. No corregido: foto de Cap Salón (baja resolución, única disponible), barra fija ~13 % de pantalla en móvil, duplicado "Solo viernes" en Cuscús (dato del JSON).
+
 ## Bugs / ideas futuras
 - Pedir al local fotos propias de bocadillos, crepes, gofres, cafés, zumos y smoothies para sustituir las fotos de categoría.
 _(vacío)_
 
 >RESUME HERE
-Tareas 1-21 hechas (Lighthouse móvil 97/100/100/100; QR y tarjeta A6 en `print/`). Tarea 22 hecha. Siguiente: 23 (subagente sin contexto revisa móvil y escritorio), ENTREGA.md.
-Nota: el puerto 8080 lo ocupa otro proceso de Adam; este proyecto usa 8123.
+Tareas 1-23 hechas. `ENTREGA.md` escrito (capturas en `entrega/`, pendientes del local, pasos de GitHub Pages). Lighthouse móvil 100/100/100/100, 17 tests Playwright OK.
+Siguiente (cuando Adam vuelva): que abra `/hooks` y confirme los 4 hooks; seguir los pasos de ENTREGA.md para publicar; rellenar TikTok/dirección/horario/alérgenos cuando el local los dé.
