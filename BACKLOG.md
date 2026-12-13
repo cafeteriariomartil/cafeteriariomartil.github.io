@@ -61,7 +61,7 @@ Plan aprobado el 2026-12-13. Cada tarea termina con la skill `verificar`.
 
 ## Decisiones nocturnas
 - Hook Stop (`.claude/hooks/stop-tests.sh`): mientras no exista `index.html` solo avisa y sale con 0; desde que exista, bloquea (exit 2) si falla validar-carta o Playwright.
-- Hook PreToolUse: `git push` a main/master (o estando en main) devuelve `permissionDecision: ask`. De noche no se hace push.
+- Hook PreToolUse (`.claude/hooks/pre-bash.sh`): solo salta si el comando EMPIEZA por `git push` (a main/master o estando en main) y devuelve `permissionDecision: ask`. Por petición de Adam no detecta `git push` dentro de cadenas con `&&`/`;`. No se ha hecho ni se hará push.
 - Puerto 8123 (el 8080 lo ocupa otro proceso).
 - `/hooks` no se puede ejecutar de forma autónoma: Adam debe abrir `/hooks` y confirmar que aparecen los 4 hooks (están en `.claude/settings.json`; probados a mano con scripts).
 
