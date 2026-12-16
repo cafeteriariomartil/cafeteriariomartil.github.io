@@ -18,7 +18,7 @@ Tareas 1-27 hechas. Web publicada en GitHub Pages (con `noindex`) con las 9 foto
 - Fotos por huecos: `data/huecos-foto.json` (14 principales + 53 de producto; `foto_actual` real/PDF/vacía; fuente de verdad de qué lleva foto). `scripts/recortes.json` = cajas por id de hueco. `extraer-fotos.py` recorta los PDF y sincroniza `img` de `carta.json`. Originales en `fotos-local/` (ignorado por git; `identificacion.csv`, `revisar.html`). Masters editados en `~/Fotos-clientes/rio-martil/` (skill `editar-fotos`). `scripts/lighthouse.mjs` (`npm run lighthouse`).
 
 ## Esquema de carta.json
-`info{nombre, subtitulo, lema, lema_ca, valores, moneda, instagram, tiktok, direccion, telefono, whatsapp, horario}` +
+`info{nombre, subtitulo, lema, lema_ca, valores, moneda, instagram, tiktok, direccion, maps?, telefono, whatsapp, horario}` +
 `categorias[{id, nombre, subtitulo?, extras?, productos[{nombre, nombre_ca?, precio, descripcion?, desde?, opciones?, etiquetas?, img, alergenos[], disponible}]}]`
 
 ## Despliegue

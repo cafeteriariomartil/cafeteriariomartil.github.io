@@ -8,8 +8,9 @@
     "moneda": "EUR",
     "instagram": "cafeteria_martil",
     "tiktok": "",
-    "direccion": "",
-    "telefono": "",
+    "direccion": "Plaça Constitució, 5, 08191 Rubí, Barcelona",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Cafeter%C3%ADa+R%C3%ADo+Martil%2C+Pla%C3%A7a+Constituci%C3%B3+5%2C+08191+Rub%C3%AD",
+    "telefono": "617 05 60 41",
     "whatsapp": "",
     "horario": ""
   },

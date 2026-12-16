@@ -147,5 +147,12 @@ _(vacío)_
 - Test sustituido (tests/funciones.spec.js, «fotos solo en los huecos…»): antes comprobaba que solo crepes y helados tenían `.banner.vertical` y `height=640` (`expect(verticales.sort()).toEqual(['crepes','helados'])` y el `toHaveAttribute('height','640')`). Ahora comprueba que todo `.banner` y `.foto` se muestra con la proporción de su recorte (`img_ratio`, tolerancia 0,05, imágenes cargadas). Cubre lo mismo (las verticales siguen 3:4) y más: todas las categorías y productos con foto, banners y miniaturas, no solo dos categorías; `img_vertical` ya no existe. `verificar` tolera solo esas dos líneas exactas (`.claude/skills/verificar/sustituciones.txt`); el resto de expects eliminados sigue marcando FALLOS.
 - Nota: son 23 huecos con foto real (no 24 como decía el resumen anterior).
 
+## Datos del local 2026-12-16
+- Hecho: `info.direccion` "Plaça Constitució, 5, 08191 Rubí, Barcelona" con enlace a Google Maps (nuevo campo opcional `info.maps`, validado como URL https; si está vacío la dirección sale como texto) e `info.telefono` "617 05 60 41" (enlace `tel:+34617056041`; la web añade +34 si el número no lleva prefijo). Comprobado a 375 y 320 px: sin desbordes.
+- Pendiente: `info.whatsapp` vacío hasta que Adam confirme que ese número tiene WhatsApp.
+- Pendiente: `info.tiktok` vacío. El enlace que se tiene es una página de búsqueda de TikTok, no el perfil: pedir el @ a los dueños.
+- Pendiente: `info.horario` vacío.
+- Test: el de «Instagram visible, TikTok y datos vacíos ocultos» ahora mockea una carta con los datos vacíos (mismos expects) y hay un test nuevo para teléfono y dirección reales.
+
 >RESUME HERE
-23 de 67 huecos con foto real encuadrados por caja de comida; /qr hecha; 48 tests y Lighthouse 100/100 (SEO 63 por noindex). Siguiente: push a main (pendiente de confirmación de Adam) y comprobar /qr, /qr/ y las fotos en producción; decidir las 3 fotos sin asignar y el hueco 68; quitar `noindex` en la entrega final.
+Dirección y teléfono publicados en la cabecera. Siguiente: confirmar WhatsApp, pedir el @ de TikTok y el horario a los dueños; decidir las 3 fotos sin asignar y el hueco 68; quitar `noindex` en la entrega final.

@@ -29,10 +29,23 @@ test('disponible=false muestra Agotado', async ({ page }) => {
 });
 
 test('portada: Instagram visible, TikTok y datos vacíos ocultos', async ({ page }) => {
+  const vacia = JSON.parse(JSON.stringify(carta));
+  Object.assign(vacia.info, { tiktok: '', direccion: '', maps: '', telefono: '', whatsapp: '', horario: '' });
+  await page.route('**/data/carta.json', (r) => r.fulfill({ json: vacia }));
   await page.goto('/');
   await expect(page.locator('#enlaces a[href="https://instagram.com/cafeteria_martil"]')).toBeVisible();
   await expect(page.locator('#enlaces a[href*="tiktok"]')).toHaveCount(0);
   await expect(page.locator('#enlaces li')).toHaveCount(1);
+});
+
+test('portada: teléfono y dirección reales (enlace tel: y Maps), sin WhatsApp/TikTok/horario', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('#enlaces a[href="tel:+34617056041"]')).toHaveText('Llamar 617 05 60 41');
+  const dir = page.locator('#enlaces a', { hasText: 'Plaça Constitució, 5, 08191 Rubí, Barcelona' });
+  await expect(dir).toHaveAttribute('href', carta.info.maps);
+  await expect(dir).toHaveAttribute('href', /google\.com\/maps\/search\/\?api=1&query=Cafeter%C3%ADa\+R%C3%ADo\+Martil/);
+  await expect(page.locator('#enlaces a[href*="wa.me"], #enlaces a[href*="tiktok"]')).toHaveCount(0);
+  expect(carta.info.whatsapp + carta.info.tiktok + carta.info.horario).toBe('');
 });
 
 test('portada: con datos en info aparecen WhatsApp, dirección y horario', async ({ page }) => {

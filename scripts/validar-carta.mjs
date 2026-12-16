@@ -21,6 +21,7 @@ try {
 
 const INFO_TXT = ['nombre', 'subtitulo', 'lema', 'lema_ca', 'valores', 'moneda', 'instagram', 'tiktok', 'direccion', 'telefono', 'whatsapp', 'horario'];
 if (typeof d.info !== 'object' || d.info === null) err('info', 'falta el objeto info');
+else if ('maps' in d.info && (typeof d.info.maps !== 'string' || (d.info.maps !== '' && !/^https:\/\//.test(d.info.maps)))) err('info.maps', 'debe ser "" o una URL https');
 else for (const k of INFO_TXT) if (typeof d.info[k] !== 'string') err(`info.${k}`, 'debe ser texto (puede ser "")');
 
 if (!Array.isArray(d.categorias) || d.categorias.length === 0) err('categorias', 'debe ser un array no vacío');

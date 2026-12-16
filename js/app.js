@@ -57,9 +57,14 @@
     if (tk) enlace('TikTok', tk);
     var wa = (info.whatsapp || '').replace(/\D/g, '');
     if (wa) enlace('WhatsApp', 'https://wa.me/' + wa);
-    if (info.telefono) enlace('Llamar ' + info.telefono, 'tel:' + info.telefono.replace(/[^\d+]/g, ''));
+    if (info.telefono) {
+      var tel = info.telefono.replace(/[^\d+]/g, '');
+      if (tel.charAt(0) !== '+') tel = '+34' + tel; // móvil/fijo español sin prefijo
+      enlace('Llamar ' + info.telefono, 'tel:' + tel);
+    }
     if (info.direccion) {
-      var d = el('li'); d.appendChild(el('span', null, info.direccion)); enlaces.appendChild(d);
+      if (/^https:\/\//.test(info.maps || '')) enlace(info.direccion, info.maps);
+      else { var d = el('li'); d.appendChild(el('span', null, info.direccion)); enlaces.appendChild(d); }
     }
     if (info.horario) {
       var h = el('li'); h.appendChild(el('span', null, info.horario)); enlaces.appendChild(h);
