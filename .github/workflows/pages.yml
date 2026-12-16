@@ -25,9 +25,24 @@ jobs:
         run: node scripts/validar-carta.mjs
       - name: Preparar solo los archivos de la web
         run: |
-          mkdir _site
-          cp -r index.html css js data img qr _site/
+          # Solo lo que usa la web: index.html, css/ (con fuentes), js/, img/ (incluye favicon.svg),
+          # data/carta.json y data/secciones.json (lo único que carga js/app.js) y qr/ (página /qr + descargas).
+          mkdir -p _site/data
+          cp -r index.html css js img qr _site/
+          cp data/carta.json data/secciones.json _site/data/
           touch _site/.nojekyll
+      - name: Comprobar que no se publica nada de más
+        run: |
+          for x in scripts tests print carta-original config fotos-local entrega .github .claude node_modules BACKLOG.md CLAUDE.md ENTREGA.md SNAPSHOT.md README.md package.json; do
+            [ ! -e "_site/$x" ] || { echo "No debe publicarse: $x"; exit 1; }
+          done
+          for x in data/huecos-foto.json data/foco-fotos.json; do
+            [ ! -e "_site/$x" ] || { echo "No debe publicarse: $x"; exit 1; }
+          done
+          for x in index.html img/favicon.svg data/carta.json data/secciones.json qr/index.html qr/qr-rio-martil.png qr/qr-rio-martil.svg qr/tarjeta-mesa-A6.pdf qr/hoja-A4-imprenta.pdf; do
+            [ -e "_site/$x" ] || { echo "Falta en el sitio: $x"; exit 1; }
+          done
+          find _site -type f | sort | sed 's|^_site/||' | grep -vE '^(img|css)/' ; echo "($(find _site/img -type f | wc -l) imágenes)"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -166,5 +166,7 @@ _(vacío)_
 - Decisión pendiente de Adam: cambiar Settings → Pages → Source a «GitHub Actions» (o `gh api -X PUT repos/cafeteriariomartil/cafeteriariomartil.github.io/pages -f build_type=workflow`). No se ha tocado.
 - ENTREGA.md: dominio propio documentado para el caso actual (rama: Settings crea un commit con `CNAME` en `main` → `git pull` antes del siguiente push) y para el caso Actions (no hace falta `CNAME`).
 
+- Hecho 2026-12-16: Pages pasado a GitHub Actions (`gh api -X PUT …/pages -f build_type=workflow` → `build_type: "workflow"`). Workflow `Publicar carta` ajustado: publica solo `index.html css js img qr` + `data/carta.json` + `data/secciones.json` (lo único que carga `js/app.js`; favicon en `img/`); un paso nuevo falla si se cuela `scripts/ tests/ print/ carta-original/ config/ fotos-local/ entrega/` o los `.md`, o si falta algo necesario. ENTREGA.md: ahora aplica el caso Actions (sin `CNAME` ni `git pull`); el de rama queda como nota.
+
 >RESUME HERE
-Pendiente: decidir si Pages pasa a GitHub Actions (ahora publica el repo entero desde `main`). Luego: confirmar WhatsApp, pedir el @ de TikTok y el horario a los dueños; decidir las 3 fotos sin asignar y el hueco 68; quitar `noindex` en la entrega final.
+Pendiente: push del workflow y comprobar producción (carta con imágenes, /qr y 4 descargas 200; carta-original, scripts/qr.js y tests/qr.spec.js 404). Luego: confirmar WhatsApp, pedir el @ de TikTok y el horario a los dueños; decidir las 3 fotos sin asignar y el hueco 68; quitar `noindex` en la entrega final.

@@ -22,7 +22,7 @@ Tareas 1-27 hechas. Web publicada en GitHub Pages (con `noindex`) con las 9 foto
 `categorias[{id, nombre, subtitulo?, extras?, productos[{nombre, nombre_ca?, precio, descripcion?, desde?, opciones?, etiquetas?, img, alergenos[], disponible}]}]`
 
 ## Despliegue
-GitHub Pages, repo `cafeteriariomartil.github.io` en la org `cafeteriariomartil`. URL del QR: https://cafeteriariomartil.github.io/
+GitHub Pages con GitHub Actions (`build_type=workflow`, solo se publica la web: index.html, css, js, img, qr, data/carta.json y secciones.json),  repo `cafeteriariomartil.github.io` en la org `cafeteriariomartil`. URL del QR: https://cafeteriariomartil.github.io/
 
 ## Otros
 - `entrega/`: capturas para ENTREGA.md. `ENTREGA.md`: resumen, pendientes y pasos de Pages. `.github/workflows/pages.yml`: despliegue (solo index.html, css, js, data, img).
