@@ -91,7 +91,7 @@ _(vacío)_
 - [x] 25. Editar las 9 de alta con la skill `editar-fotos` (preset comida, 4:3). 6 a la primera ronda (variante A); pollo-y-mostaza, milhojas y croque-monsieur salían azuladas (gray-world con mesa de madera) y se arreglaron con `balance_blancos: 0`. Ninguna descartada. Master en `~/Fotos-clientes/rio-martil/editadas/`, ajustes en `~/Fotos-clientes/rio-martil/ajustes.json`.
 - [x] 26. `img` de carta.json con las 9 fotos reales + `scripts/fotos-reales.json` (que `extraer-fotos.py` respeta). Fotos de categoría `cat-*` de gofres, tortillas, croissants-salados, croissants-dulces, desayunos-marroquies y pasteleria sustituidas por la foto real.
 - [x] 27. QR con corrección H, `tarjeta-mesa-A6.pdf`, `hoja-A4-imprenta.pdf` (4×A6, 3 mm sangrado, marcas de corte; ver nota abajo), `scripts/leer-qr.js` (jsQR): decodifica la URL exacta en PNG, SVG, PDF A6 y los 4 QR de la hoja.
-- [ ] 28. Push a main y comprobación en producción: pendiente de confirmación de Adam.
+- [x] 28. Push a main (74b1cbd) y comprobación en producción con Playwright a 375 px: las 9 fotos nuevas cargan, 0 imágenes rotas, 0 errores de consola, `noindex` presente.
 
 ## Decisiones 2026-12-16
 - `index.html` NO tenía `<meta name="robots" content="noindex">` aunque se pidió «mantenerlo»; lo añadí. Consecuencia: Lighthouse SEO baja a 63 (`is-crawlable`); Performance 100, Accesibilidad 100. Quitar el meta en la entrega final (tarea pendiente).
@@ -126,5 +126,5 @@ _(vacío)_
 - **cap-salon** (1/1): Cap Salón
 
 >RESUME HERE
-Fotos reales (9), QR de imprenta y ENTREGA.md hechos, commit local listo. Falta: confirmación de Adam para el push a main, comprobar https://cafeteriariomartil.github.io/ con Playwright a 375 px, y que Adam revise `fotos-local/revisar.html` (13 media + 8 baja) para meter más fotos reales.
-Después: quitar `noindex` en la entrega final; rellenar TikTok/dirección/horario/alérgenos cuando el local los dé.
+Tareas 1-28 hechas: 9 fotos reales, QR de imprenta y ENTREGA.md publicados en https://cafeteriariomartil.github.io/ (commit 74b1cbd, verificado en producción a 375 px).
+Siguiente: Adam revisa `fotos-local/revisar.html` (13 media + 8 baja) y confirma «foto → producto» para meter más fotos reales; quitar `noindex` en la entrega final; rellenar TikTok/dirección/horario/alérgenos cuando el local los dé; decidir cómo imprimir la hoja 4-up (no cabe en A4, ver ENTREGA.md).

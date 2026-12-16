@@ -1,7 +1,7 @@
 # SNAPSHOT (2026-12-16)
 
 ## Estado
-Tareas 1-27 hechas. Web publicada en GitHub Pages (con `noindex`; falta subir el commit de 2026-12-16 con 9 fotos reales y QR de imprenta, pendiente de confirmación de Adam). Lighthouse móvil: Performance 100, Accesibilidad 100 (SEO 63 por el `noindex`, a propósito). Pendiente: confirmar fotos dudosas en `fotos-local/revisar.html` y datos del local.
+Tareas 1-27 hechas. Web publicada en GitHub Pages (con `noindex`) con las 9 fotos reales y el QR de imprenta (commit 74b1cbd, verificado en producción). Lighthouse móvil: Performance 100, Accesibilidad 100 (SEO 63 por el `noindex`, a propósito). Pendiente: confirmar fotos dudosas en `fotos-local/revisar.html` y datos del local.
 
 ## Archivos
 - `data/carta.json`: fuente de verdad (24 categorías, 134 productos).
