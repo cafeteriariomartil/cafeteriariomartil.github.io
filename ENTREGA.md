@@ -45,7 +45,10 @@ Después haz commit y push (la web publica `/qr` con los archivos nuevos) y vuel
 2. En el panel DNS del registrador:
    - **Subdominio** (`carta.tudominio.es`): un registro `CNAME` de `carta` a `cafeteriariomartil.github.io`.
    - **Dominio raíz** (`tudominio.es`): cuatro registros `A` a `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (y, si quieres IPv6, cuatro `AAAA` a `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`). Si quieres también `www`, añade un `CNAME` de `www` a `cafeteriariomartil.github.io`.
-3. En el repo: Settings → Pages → **Custom domain** → escribe el dominio → Save. GitHub comprueba el DNS (puede tardar de minutos a unas horas). Como el despliegue es por GitHub Actions, **no hace falta un archivo `CNAME` en el repo**: vale con el ajuste de Settings (un archivo `CNAME` se ignora con este tipo de despliegue).
+3. En el repo: Settings → Pages → **Custom domain** → escribe el dominio → Save. GitHub comprueba el DNS (puede tardar de minutos a unas horas).
+   - **Caso que aplica ahora** (comprobado el 2026-12-16 con `gh api repos/cafeteriariomartil/cafeteriariomartil.github.io/pages`: `build_type: "legacy"`, fuente `main` `/`): Pages publica **desde la rama `main`**. Al guardar el dominio, GitHub **crea un commit en `main` con un archivo `CNAME` en la raíz**. Ese archivo debe quedarse en el repo (si lo borras, se pierde el dominio).
+   - **Haz `git pull` justo después de guardar el dominio** (y antes de tu siguiente commit o push) para traer el commit del `CNAME`; si no, el siguiente `git push` será rechazado o, con un forzado, pisaría ese commit.
+   - Si algún día se cambia Settings → Pages → Source a **GitHub Actions** (`build_type: "workflow"`): entonces no se crea ningún `CNAME` ni hace falta; basta el ajuste Custom domain y no hay commit que traer.
 4. Cuando termine la comprobación, marca **Enforce HTTPS** (el certificado lo emite GitHub gratis).
 5. Edita `config/url.json` con la URL nueva, ejecuta `npm run qr` y `npm run qr:comprobar`, haz commit y push.
 6. Comprueba la carta y `/qr` en el dominio nuevo, y reimprime las tarjetas.
@@ -61,7 +64,7 @@ Después haz commit y push (la web publica `/qr` con los archivos nuevos) y vuel
    git push -u origin main
    ```
    (El hook de este proyecto pedirá tu confirmación al hacer push a `main`.)
-4. En el repo: Settings → Pages → Build and deployment → Source: **GitHub Actions**.
+4. En el repo: Settings → Pages → Build and deployment → Source: **GitHub Actions**. (Aviso, 2026-12-16: en el repo real Pages está en «Deploy from a branch» (`legacy`, `main` `/`) y por eso publica también `scripts/`, `tests/`, `print/`, `carta-original/`, etc., no solo la web; el workflow `Publicar carta` solo sube `index.html css js data img qr`. Pendiente de decidir si se pasa a GitHub Actions.)
 5. Pestaña Actions: espera a que termine "Publicar carta" (valida `carta.json` y publica solo la web).
 6. Abre https://cafeteriariomartil.github.io/ en el móvil y comprueba. Después imprime `print/tarjeta-mesa-A6.pdf` y prueba el QR con otro móvil.
 7. Si `carta-original/Menu_Cafeteria_Martil_sin_margenes.pdf` (53 MB) da aviso al hacer push: es solo un aviso (el límite duro es 100 MB). Si prefieres no subirlo, avísame y lo sacamos del repo.

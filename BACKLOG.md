@@ -161,5 +161,10 @@ _(vacío)_
 - Hecho: ENTREGA.md documenta el comando y los pasos para conectar un dominio propio (CNAME/A en el DNS, Custom domain en Settings → Pages, HTTPS) y el aviso de que github.io redirige al dominio.
 - Sin imprimir nada todavía.
 
+## Pages: despliegue desde rama 2026-12-16
+- Comprobado con `gh api …/pages`: `build_type: "legacy"`, fuente `main` `/` (no GitHub Actions como decía ENTREGA.md). Además corre el workflow `Publicar carta`. El sitio en producción sirve hoy todo el repo (200 en `scripts/qr.js`, `tests/qr.spec.js`, `print/*`, `data/huecos-foto.json`, `config/url.json`, `carta-original/…pdf` de 53 MB); `.md` y `.github/` dan 404. El repo ya es público, así que no es una fuga nueva, pero no es lo que el workflow pretendía.
+- Decisión pendiente de Adam: cambiar Settings → Pages → Source a «GitHub Actions» (o `gh api -X PUT repos/cafeteriariomartil/cafeteriariomartil.github.io/pages -f build_type=workflow`). No se ha tocado.
+- ENTREGA.md: dominio propio documentado para el caso actual (rama: Settings crea un commit con `CNAME` en `main` → `git pull` antes del siguiente push) y para el caso Actions (no hace falta `CNAME`).
+
 >RESUME HERE
-Pendiente de push: QR sin URL en la tarjeta y URL en `config/url.json`. Después: confirmar WhatsApp, pedir el @ de TikTok y el horario a los dueños; decidir las 3 fotos sin asignar y el hueco 68; quitar `noindex` en la entrega final.
+Pendiente: decidir si Pages pasa a GitHub Actions (ahora publica el repo entero desde `main`). Luego: confirmar WhatsApp, pedir el @ de TikTok y el horario a los dueños; decidir las 3 fotos sin asignar y el hueco 68; quitar `noindex` en la entrega final.
