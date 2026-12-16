@@ -16,11 +16,11 @@
 - Animaciones solo en lo poco frecuente, con `ease-out` y respetando `prefers-reduced-motion`.
 - Nunca usar `python -m http.server` en tests: usar `scripts/servidor.mjs`.
 - QR y tarjeta: `npm run qr` (URL por defecto https://cafeteriariomartil.github.io/). Lighthouse: `npm run lighthouse` (debe dar ≥95 en Performance y Accessibility).
-- Producto con `img` que empieza por `img/cat-` = foto de categoría: se muestra como banner, no como miniatura.
-- Los recortes se ajustan en `scripts/recortes.json`; evitar rótulos y marcas visibles en las fotos.
+- Fotos solo en los huecos de `data/huecos-foto.json` (14 principales + 53 de producto = 67; la carta impresa no tiene 68): la categoría con hueco principal lleva `img` (+ `img_extra`) y se muestra como banner; solo los 53 productos con hueco propio llevan `img` (miniatura). El resto de productos no lleva `img`: sin placeholder ni recorte.
+- Los recortes se ajustan en `scripts/recortes.json` (por id de hueco); evitar rótulos y marcas visibles en las fotos.
 - Barra fija: en móvil se compacta al bajar (clase `compacta` en `#barra`, ≤8 % de la altura) y se expande en scroll ≤4 px; no usar `min-height: var(--barra-h)` en ella.
 - Hook pre-bash: editar `.claude/hooks/pre-bash.py` y mantener `tests/hook-pre-bash.spec.js`.
-- Fotos reales del local: `scripts/fotos-reales.json` manda sobre `recortes.json` (`extraer-fotos.py` no las pisa). Originales en `fotos-local/` (no se versiona ni se toca). Edición con skill `editar-fotos` (preset comida, 4:3); blancos azulados con mesa de madera → `balance_blancos: 0` en `ajustes.json`.
-- Solo se usan fotos con confianza ALTA en `fotos-local/identificacion.csv`; las media/baja esperan a que Adam las confirme en `fotos-local/revisar.html`.
+- Fotos reales del local: un hueco con `foto_actual: "real"` en `data/huecos-foto.json` no se toca (`extraer-fotos.py` solo recorta los de `PDF` y sincroniza `carta.json` desde ese archivo; no editar a mano `img` en `carta.json`). Originales en `fotos-local/` (no se versiona ni se toca). Edición con skill `editar-fotos` (preset comida, 4:3); blancos azulados con mesa de madera → `balance_blancos: 0` en `ajustes.json`.
+- Solo se usan fotos con confianza ALTA en `fotos-local/identificacion.csv`; `fotos-local/revisar.html` (formulario por huecos) es donde Adam asigna cada foto a un hueco.
 - Imprenta: `npm run qr` genera `print/qr-rio-martil.{svg,png}`, `tarjeta-mesa-A6.pdf` y `hoja-A4-imprenta.pdf`. Comprobar con `node scripts/leer-qr.js <png...>` (jsQR). El QR no baja de 3 × 3 cm.
 - `index.html` lleva `<meta name="robots" content="noindex">` hasta la entrega final (Lighthouse SEO baja a 63 por eso; Performance y Accessibility deben seguir ≥95).

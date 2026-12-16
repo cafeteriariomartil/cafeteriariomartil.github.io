@@ -70,7 +70,7 @@
   }
 
   /* ---------- Carta ---------- */
-  function esFoto(p) { return !!p.img && p.img.indexOf('img/cat-') !== 0; }
+  function esFoto(p) { return !!p.img; }
 
   function pintarProducto(p, c) {
     var li = el('li', 'producto' + (p.disponible === false ? ' es-agotado' : '') + (esFoto(p) ? '' : ' sin-foto'));
@@ -121,16 +121,15 @@
     var h = el('h3', 'cat-titulo', c.nombre);
     s.appendChild(h);
     if (c.subtitulo) s.appendChild(el('p', 'cat-sub', c.subtitulo));
-    var generica = c.productos.filter(function (p) { return p.img && !esFoto(p); })[0];
-    if (generica) {
+    [c.img].concat(c.img_extra || []).filter(Boolean).forEach(function (src) {
       var b = el('img', 'banner');
       b.alt = '';
       b.width = 640; b.height = 360;
       b.loading = 'lazy';
       b.decoding = 'async';
-      b.src = generica.img;
+      b.src = src;
       s.appendChild(b);
-    }
+    });
     var ul = el('ul', 'productos');
     c.productos.forEach(function (p) { ul.appendChild(pintarProducto(p, c)); });
     s.appendChild(ul);

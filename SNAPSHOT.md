@@ -9,13 +9,13 @@ Tareas 1-27 hechas. Web publicada en GitHub Pages (con `noindex`) con las 9 foto
 - `.claude/skills/`: `design-taste-frontend`, `emil-design-eng`, `impeccable` (copiadas de xbuyer-web), `verificar` (vacía, tarea 8).
 - `tests/carta.spec.js`, `playwright.config.js`: test E2E (servidor en :8123).
 - `.venv/` + `requirements.txt`: PyMuPDF, Pillow.
-- `scripts/validar-carta.mjs`, `scripts/recortes.json`, `scripts/extraer-fotos.py`; `img/` (79 .webp: 9 fotos reales del local + recortes del PDF; `cat-*` = foto de categoría).
+- `scripts/validar-carta.mjs`, `scripts/recortes.json`, `scripts/extraer-fotos.py`; `img/` (67 .webp, una por hueco: 9 reales del local + recortes del PDF; `cat-*` = foto principal de categoría).
 - `.claude/settings.json` + `.claude/hooks/*`: PostToolUse (carta.json), PreToolUse (`pre-bash.sh` → `pre-bash.py`: `git push` en cualquier segmento de la cadena, fuera de comillas), Stop (tests), SessionStart compact.
 - `index.html` (carcasa sin texto de producto), `css/estilos.css`, `css/fonts/*.woff2`, `js/app.js` (un solo archivo: render, buscador, nav activa), `data/secciones.json` (agrupación en 5 secciones).
 - `scripts/servidor.mjs`: servidor estático (puerto 8123).
 - `tests/`: `carta.spec.js` (carga + capturas + fotos sin romper), `funciones.spec.js` (precios, chips, badges, Agotado, buscador, nav, info, reduced-motion, barra compacta móvil), `imagenes.spec.js`, `hook-pre-bash.spec.js` (20 casos del hook). Total 40 tests.
 - `scripts/qr.js` (`npm run qr`) → `print/qr-rio-martil.{svg,png}` (ECC H, 2400 px), `print/tarjeta-mesa-A6.{html,pdf,png}`, `print/hoja-A4-imprenta.{html,pdf,png}` (4×A6, sangrado 3 mm, marcas; hoja de 240×326 mm). `scripts/leer-qr.js` comprueba con jsQR que el QR decodifica la URL exacta.
-- Fotos reales: `scripts/fotos-reales.json` (producto→img y categoría→img; `extraer-fotos.py` no las pisa). Originales en `fotos-local/` (ignorado por git; `identificacion.csv`, `revisar.html`). Masters editados en `~/Fotos-clientes/rio-martil/` (skill `editar-fotos`). `scripts/lighthouse.mjs` (`npm run lighthouse`).
+- Fotos por huecos: `data/huecos-foto.json` (14 principales + 53 de producto; `foto_actual` real/PDF/vacía; fuente de verdad de qué lleva foto). `scripts/recortes.json` = cajas por id de hueco. `extraer-fotos.py` recorta los PDF y sincroniza `img` de `carta.json`. Originales en `fotos-local/` (ignorado por git; `identificacion.csv`, `revisar.html`). Masters editados en `~/Fotos-clientes/rio-martil/` (skill `editar-fotos`). `scripts/lighthouse.mjs` (`npm run lighthouse`).
 
 ## Esquema de carta.json
 `info{nombre, subtitulo, lema, lema_ca, valores, moneda, instagram, tiktok, direccion, telefono, whatsapp, horario}` +

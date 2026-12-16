@@ -101,11 +101,21 @@ test('enlace directo a una sección hace scroll tras pintar', async ({ page }) =
   await expect(page.locator('#bebidas .seccion-titulo')).toBeInViewport({ timeout: 5000 });
 });
 
-test('categorías sin foto propia usan un banner y no miniaturas repetidas', async ({ page }) => {
+test('fotos solo en los huecos: banner por categoría con foto principal y miniatura solo en productos con foto propia', async ({ page }) => {
+  const carta = require('../data/carta.json');
   await page.goto('/');
-  await expect(page.locator('[data-categoria="cafes"] .banner')).toHaveCount(1);
+  await expect(page.locator('[data-categoria="cafes"] .banner')).toHaveCount(2); // dos óvalos de la carta impresa
   await expect(page.locator('[data-categoria="cafes"] .foto')).toHaveCount(0);
+  await expect(page.locator('[data-categoria="copas"] .banner')).toHaveCount(0);
   await expect(page.locator('[data-categoria="copas"] .foto')).toHaveCount(8);
+  // productos sin foto: sin miniatura, sin placeholder
+  await expect(page.locator('[data-categoria="bocadillos"] img')).toHaveCount(0);
+  await expect(page.locator('[data-categoria="crepes"] .foto')).toHaveCount(0);
+  await expect(page.locator('[data-categoria="crepes"] .banner')).toHaveCount(1);
+  const conFoto = carta.categorias.flatMap((c) => c.productos).filter((p) => p.img).length;
+  const banners = carta.categorias.reduce((n, c) => n + (c.img ? 1 : 0) + (c.img_extra || []).length, 0);
+  await expect(page.locator('.producto .foto')).toHaveCount(conFoto);
+  await expect(page.locator('.banner')).toHaveCount(banners);
 });
 
 test.describe('barra fija en móvil', () => {

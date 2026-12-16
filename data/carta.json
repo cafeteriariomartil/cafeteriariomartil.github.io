@@ -133,21 +133,18 @@
           "nombre": "Bocadillo de atún",
           "precio": 3.5,
           "disponible": true,
-          "img": "img/cat-bocadillos.webp",
           "alergenos": []
         },
         {
           "nombre": "Bocadillo de pavo y queso",
           "precio": 4.0,
           "disponible": true,
-          "img": "img/cat-bocadillos.webp",
           "alergenos": []
         },
         {
           "nombre": "Bocadillo de queso y huevo",
           "precio": 4.5,
           "disponible": true,
-          "img": "img/cat-bocadillos.webp",
           "alergenos": []
         }
       ]
@@ -297,40 +294,36 @@
     {
       "id": "tortillas",
       "nombre": "Tortillas",
+      "img": "img/cat-tortillas.webp",
       "productos": [
         {
           "nombre": "Tortilla francesa",
           "precio": 3.0,
           "disponible": true,
-          "img": "img/cat-tortillas.webp",
           "alergenos": []
         },
         {
           "nombre": "Tortilla de atún",
           "precio": 3.5,
           "disponible": true,
-          "img": "img/cat-tortillas.webp",
           "alergenos": []
         },
         {
           "nombre": "Tortilla de pavo",
           "precio": 4.0,
           "disponible": true,
-          "img": "img/cat-tortillas.webp",
           "alergenos": []
         },
         {
           "nombre": "Croque Madame",
           "precio": 5.0,
           "disponible": true,
-          "img": "img/cat-tortillas.webp",
           "alergenos": []
         },
         {
           "nombre": "Croque Monsieur",
           "precio": 5.0,
           "disponible": true,
-          "img": "img/tortillas-croque-monsieur.webp",
           "alergenos": []
         }
       ]
@@ -338,12 +331,12 @@
     {
       "id": "pastella",
       "nombre": "Pastella y dulces árabes",
+      "img": "img/cat-pastella.webp",
       "productos": [
         {
           "nombre": "Pastella marisco / pollo",
           "precio": 2.5,
           "disponible": true,
-          "img": "img/cat-pastella.webp",
           "alergenos": []
         },
         {
@@ -351,7 +344,6 @@
           "precio": 1.5,
           "desde": true,
           "disponible": true,
-          "img": "img/cat-pastella.webp",
           "alergenos": []
         },
         {
@@ -359,14 +351,12 @@
           "precio": 0.8,
           "desde": true,
           "disponible": true,
-          "img": "img/cat-pastella.webp",
           "alergenos": []
         },
         {
           "nombre": "Baklawa",
           "precio": 1.5,
           "disponible": true,
-          "img": "img/cat-pastella.webp",
           "alergenos": []
         }
       ]
@@ -374,61 +364,54 @@
     {
       "id": "saludables",
       "nombre": "Opciones saludables",
+      "img": "img/cat-saludables.webp",
       "productos": [
         {
           "nombre": "Yogur con granola y frutas",
           "precio": 5.0,
           "disponible": true,
-          "img": "img/cat-saludables.webp",
           "alergenos": []
         },
         {
           "nombre": "Avena con frutas y miel",
           "precio": 5.5,
           "disponible": true,
-          "img": "img/cat-saludables.webp",
           "alergenos": []
         },
         {
           "nombre": "Panqueques de avena y plátano",
           "precio": 5.5,
           "disponible": true,
-          "img": "img/cat-saludables.webp",
           "alergenos": []
         },
         {
           "nombre": "Ensalada de frutas",
           "precio": 4.5,
           "disponible": true,
-          "img": "img/cat-saludables.webp",
           "alergenos": []
         },
         {
           "nombre": "Wraps de pavo y aguacate",
           "precio": 6.0,
           "disponible": true,
-          "img": "img/cat-saludables.webp",
           "alergenos": []
         },
         {
           "nombre": "Bagel de chocolate y plátano",
           "precio": 4.0,
           "disponible": true,
-          "img": "img/cat-saludables.webp",
           "alergenos": []
         },
         {
           "nombre": "Bagel de salmón ahumado y queso crema y brotes",
           "precio": 5.0,
           "disponible": true,
-          "img": "img/cat-saludables.webp",
           "alergenos": []
         },
         {
           "nombre": "Bagel de queso, pavo y huevo",
           "precio": 4.0,
           "disponible": true,
-          "img": "img/cat-saludables.webp",
           "alergenos": []
         }
       ]
@@ -436,6 +419,7 @@
     {
       "id": "crepes",
       "nombre": "Crepes",
+      "img": "img/cat-crepes.webp",
       "productos": [
         {
           "nombre": "Crepe Nutella",
@@ -443,7 +427,6 @@
           "descripcion": "Nutella.",
           "nombre_ca": "Crep Nutella",
           "disponible": true,
-          "img": "img/cat-crepes.webp",
           "alergenos": []
         },
         {
@@ -452,7 +435,6 @@
           "descripcion": "Nutella, plátano.",
           "nombre_ca": "Crep Plàtan i Nutella",
           "disponible": true,
-          "img": "img/cat-crepes.webp",
           "alergenos": []
         },
         {
@@ -461,7 +443,6 @@
           "descripcion": "Nutella, fresa.",
           "nombre_ca": "Crep Maduixa i Nutella",
           "disponible": true,
-          "img": "img/cat-crepes.webp",
           "alergenos": []
         },
         {
@@ -470,7 +451,6 @@
           "descripcion": "Nutella, plátano, fresa.",
           "nombre_ca": "Crep Plàtan, Maduixa i Nutella",
           "disponible": true,
-          "img": "img/cat-crepes.webp",
           "alergenos": []
         },
         {
@@ -479,7 +459,6 @@
           "descripcion": "Kinder Bueno, Nutella.",
           "nombre_ca": "Crep Kinder Bueno",
           "disponible": true,
-          "img": "img/cat-crepes.webp",
           "alergenos": []
         },
         {
@@ -488,7 +467,6 @@
           "descripcion": "Chocolate.",
           "nombre_ca": "Crep Xocolata",
           "disponible": true,
-          "img": "img/cat-crepes.webp",
           "alergenos": []
         },
         {
@@ -497,7 +475,6 @@
           "descripcion": "Dulce de leche.",
           "nombre_ca": "Crep Dolç de Llet",
           "disponible": true,
-          "img": "img/cat-crepes.webp",
           "alergenos": []
         },
         {
@@ -506,7 +483,6 @@
           "descripcion": "Crema Lotus, galletas Lotus.",
           "nombre_ca": "Crep Lotus",
           "disponible": true,
-          "img": "img/cat-crepes.webp",
           "alergenos": []
         },
         {
@@ -515,7 +491,6 @@
           "descripcion": "Helado a elegir, chocolate o Nutella.",
           "nombre_ca": "Crep Farcit amb Gelat",
           "disponible": true,
-          "img": "img/cat-crepes.webp",
           "alergenos": []
         }
       ]
@@ -523,6 +498,7 @@
     {
       "id": "gofres",
       "nombre": "Gofres",
+      "img": "img/cat-gofres.webp",
       "productos": [
         {
           "nombre": "Gofre Nutella",
@@ -530,7 +506,6 @@
           "descripcion": "Nutella.",
           "nombre_ca": "Gofre Nutella",
           "disponible": true,
-          "img": "img/cat-gofres.webp",
           "alergenos": []
         },
         {
@@ -539,7 +514,6 @@
           "descripcion": "Nutella, plátano.",
           "nombre_ca": "Gofre Plàtan i Nutella",
           "disponible": true,
-          "img": "img/cat-gofres.webp",
           "alergenos": []
         },
         {
@@ -548,7 +522,6 @@
           "descripcion": "Nutella, fresa.",
           "nombre_ca": "Gofre Maduixa i Nutella",
           "disponible": true,
-          "img": "img/cat-gofres.webp",
           "alergenos": []
         },
         {
@@ -557,7 +530,6 @@
           "descripcion": "Plátano, fresa, Nutella.",
           "nombre_ca": "Gofre Plàtan i Maduixa",
           "disponible": true,
-          "img": "img/gofres-gofre-platano-y-fresa.webp",
           "alergenos": []
         },
         {
@@ -566,7 +538,6 @@
           "descripcion": "Helado a elegir, chocolate o Nutella.",
           "nombre_ca": "Gofre amb Gelat",
           "disponible": true,
-          "img": "img/cat-gofres.webp",
           "alergenos": []
         },
         {
@@ -575,7 +546,6 @@
           "descripcion": "Nata, chocolate.",
           "nombre_ca": "Gofre Nata i Xocolata",
           "disponible": true,
-          "img": "img/cat-gofres.webp",
           "alergenos": []
         }
       ]
@@ -671,61 +641,57 @@
     {
       "id": "cafes",
       "nombre": "Cafés",
+      "img": "img/cat-cafes.webp",
+      "img_extra": [
+        "img/cat-cafes-2.webp"
+      ],
       "productos": [
         {
           "nombre": "Espresso",
           "precio": 1.4,
           "disponible": true,
-          "img": "img/cat-cafes.webp",
           "alergenos": []
         },
         {
           "nombre": "Doble espresso",
           "precio": 1.8,
           "disponible": true,
-          "img": "img/cat-cafes.webp",
           "alergenos": []
         },
         {
           "nombre": "Americano",
           "precio": 1.5,
           "disponible": true,
-          "img": "img/cat-cafes.webp",
           "alergenos": []
         },
         {
           "nombre": "Cortado",
           "precio": 1.5,
           "disponible": true,
-          "img": "img/cat-cafes.webp",
           "alergenos": []
         },
         {
           "nombre": "Café con leche",
           "precio": 1.6,
           "disponible": true,
-          "img": "img/cat-cafes.webp",
           "alergenos": []
         },
         {
           "nombre": "Cappuccino",
           "precio": 2.5,
           "disponible": true,
-          "img": "img/cat-cafes.webp",
           "alergenos": []
         },
         {
           "nombre": "Latte macchiato",
           "precio": 2.8,
           "disponible": true,
-          "img": "img/cat-cafes.webp",
           "alergenos": []
         },
         {
           "nombre": "Café bombón",
           "precio": 2.5,
           "disponible": true,
-          "img": "img/cat-cafes.webp",
           "alergenos": []
         },
         {
@@ -733,14 +699,12 @@
           "precio": 3.5,
           "descripcion": "Espresso + helado.",
           "disponible": true,
-          "img": "img/cat-cafes.webp",
           "alergenos": []
         },
         {
           "nombre": "Café frappé",
           "precio": 2.8,
           "disponible": true,
-          "img": "img/cat-cafes.webp",
           "alergenos": []
         },
         {
@@ -748,7 +712,6 @@
           "precio": 1.8,
           "descripcion": "Avena / soja / sin lactosa.",
           "disponible": true,
-          "img": "img/cat-cafes.webp",
           "alergenos": []
         }
       ]
@@ -756,33 +719,30 @@
     {
       "id": "tes",
       "nombre": "Tés e infusiones",
+      "img": "img/cat-tes.webp",
       "productos": [
         {
           "nombre": "Té moruno",
           "precio": 1.5,
           "disponible": true,
-          "img": "img/cat-tes.webp",
           "alergenos": []
         },
         {
           "nombre": "Té americano",
           "precio": 1.8,
           "disponible": true,
-          "img": "img/cat-tes.webp",
           "alergenos": []
         },
         {
           "nombre": "Infusiones a elegir",
           "precio": 1.8,
           "disponible": true,
-          "img": "img/cat-tes.webp",
           "alergenos": []
         },
         {
           "nombre": "Matcha latte",
           "precio": 3.0,
           "disponible": true,
-          "img": "img/cat-tes.webp",
           "alergenos": []
         }
       ]
@@ -791,82 +751,72 @@
       "id": "zumos",
       "nombre": "Zumos",
       "subtitulo": "Preparados al momento",
+      "img": "img/cat-zumos-smoothies.webp",
       "productos": [
         {
           "nombre": "Zumo de naranja natural",
           "precio": 3.0,
           "disponible": true,
-          "img": "img/cat-zumos.webp",
           "alergenos": []
         },
         {
           "nombre": "Aguacate",
           "precio": 4.0,
           "disponible": true,
-          "img": "img/cat-zumos.webp",
           "alergenos": []
         },
         {
           "nombre": "Frambuesa",
           "precio": 4.0,
           "disponible": true,
-          "img": "img/cat-zumos.webp",
           "alergenos": []
         },
         {
           "nombre": "Mango",
           "precio": 4.0,
           "disponible": true,
-          "img": "img/cat-zumos.webp",
           "alergenos": []
         },
         {
           "nombre": "Papaya",
           "precio": 4.0,
           "disponible": true,
-          "img": "img/cat-zumos.webp",
           "alergenos": []
         },
         {
           "nombre": "Piña",
           "precio": 4.0,
           "disponible": true,
-          "img": "img/cat-zumos.webp",
           "alergenos": []
         },
         {
           "nombre": "Leche y almendras",
           "precio": 4.0,
           "disponible": true,
-          "img": "img/cat-zumos.webp",
           "alergenos": []
         },
         {
           "nombre": "Panaché",
           "precio": 4.0,
           "disponible": true,
-          "img": "img/cat-zumos.webp",
           "alergenos": []
         },
         {
           "nombre": "Fresa y plátano",
           "precio": 4.0,
           "disponible": true,
-          "img": "img/cat-zumos.webp",
           "alergenos": []
         },
         {
           "nombre": "Fresa",
           "precio": 4.0,
           "disponible": true,
-          "img": "img/cat-zumos.webp",
           "alergenos": []
         },
         {
           "nombre": "Plátano y manzana",
           "precio": 4.0,
           "disponible": true,
-          "img": "img/cat-zumos.webp",
           "alergenos": []
         }
       ]
@@ -874,33 +824,30 @@
     {
       "id": "smoothies",
       "nombre": "Smoothies",
+      "img": "img/cat-zumos-smoothies.webp",
       "productos": [
         {
           "nombre": "Smoothie de plátano y fresa",
           "precio": 5.0,
           "disponible": true,
-          "img": "img/cat-smoothies.webp",
           "alergenos": []
         },
         {
           "nombre": "Smoothie de mango y coco",
           "precio": 5.0,
           "disponible": true,
-          "img": "img/cat-smoothies.webp",
           "alergenos": []
         },
         {
           "nombre": "Smoothie de aguacate, miel y almendras",
           "precio": 5.0,
           "disponible": true,
-          "img": "img/cat-smoothies.webp",
           "alergenos": []
         },
         {
           "nombre": "Smoothie de dátil y leche",
           "precio": 5.0,
           "disponible": true,
-          "img": "img/cat-smoothies.webp",
           "alergenos": []
         }
       ]
@@ -1020,6 +967,7 @@
     {
       "id": "milkshakes",
       "nombre": "Milkshakes premium",
+      "img": "img/cat-milkshakes.webp",
       "productos": [
         {
           "nombre": "Milkshake",
@@ -1035,7 +983,6 @@
             "Frappé de cappuccino"
           ],
           "disponible": true,
-          "img": "img/cat-milkshakes.webp",
           "alergenos": []
         }
       ]
@@ -1043,6 +990,7 @@
     {
       "id": "helados",
       "nombre": "Helados",
+      "img": "img/cat-helados-bolas.webp",
       "productos": [
         {
           "nombre": "Cookie con helado",
@@ -1075,7 +1023,6 @@
             "Coco"
           ],
           "disponible": true,
-          "img": "img/helados-bola-de-helado.webp",
           "alergenos": []
         }
       ]
@@ -1083,40 +1030,36 @@
     {
       "id": "hamburguesas-tacos",
       "nombre": "Hamburguesas y tacos",
+      "img": "img/cat-hamburguesas-tacos.webp",
       "productos": [
         {
           "nombre": "Hamburguesa de pollo",
           "precio": 7.0,
           "disponible": true,
-          "img": "img/cat-hamburguesas-tacos.webp",
           "alergenos": []
         },
         {
           "nombre": "Hamburguesa de ternera",
           "precio": 7.0,
           "disponible": true,
-          "img": "img/cat-hamburguesas-tacos.webp",
           "alergenos": []
         },
         {
           "nombre": "Taco de pollo",
           "precio": 7.0,
           "disponible": true,
-          "img": "img/cat-hamburguesas-tacos.webp",
           "alergenos": []
         },
         {
           "nombre": "Taco de ternera",
           "precio": 7.0,
           "disponible": true,
-          "img": "img/cat-hamburguesas-tacos.webp",
           "alergenos": []
         },
         {
           "nombre": "Taco mixto",
           "precio": 8.0,
           "disponible": true,
-          "img": "img/cat-hamburguesas-tacos.webp",
           "alergenos": []
         }
       ]
@@ -1129,14 +1072,12 @@
           "nombre": "Nuggets de pollo",
           "precio": 7.0,
           "disponible": true,
-          "img": "img/cat-nuggets.webp",
           "alergenos": []
         },
         {
           "nombre": "Fingers de pollo",
           "precio": 7.0,
           "disponible": true,
-          "img": "img/cat-nuggets.webp",
           "alergenos": []
         },
         {
@@ -1153,14 +1094,12 @@
           "nombre": "Panini de atún",
           "precio": 4.0,
           "disponible": true,
-          "img": "img/cat-nuggets.webp",
           "alergenos": []
         },
         {
           "nombre": "Panini de pollo / carne picada",
           "precio": 5.0,
           "disponible": true,
-          "img": "img/cat-nuggets.webp",
           "alergenos": []
         }
       ]
@@ -1168,33 +1107,30 @@
     {
       "id": "pizza",
       "nombre": "Pizza",
+      "img": "img/cat-pizza.webp",
       "productos": [
         {
           "nombre": "Pizza margarita",
           "precio": 5.0,
           "disponible": true,
-          "img": "img/cat-pizza.webp",
           "alergenos": []
         },
         {
           "nombre": "Pizza de atún",
           "precio": 7.0,
           "disponible": true,
-          "img": "img/cat-pizza.webp",
           "alergenos": []
         },
         {
           "nombre": "Pizza carne picada",
           "precio": 9.0,
           "disponible": true,
-          "img": "img/cat-pizza.webp",
           "alergenos": []
         },
         {
           "nombre": "Pizza marisco",
           "precio": 10.0,
           "disponible": true,
-          "img": "img/cat-pizza.webp",
           "alergenos": []
         }
       ]
@@ -1202,6 +1138,7 @@
     {
       "id": "cap-salon",
       "nombre": "Cap Salón",
+      "img": "img/cat-cap-salon.webp",
       "productos": [
         {
           "nombre": "Cap Salón",
@@ -1210,7 +1147,6 @@
             "Novedad"
           ],
           "disponible": true,
-          "img": "img/cat-cap-salon.webp",
           "alergenos": []
         }
       ]

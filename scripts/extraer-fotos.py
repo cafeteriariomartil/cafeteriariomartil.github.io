@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""Recorta las fotos de la carta impresa a /img (.webp) y rellena `img` en data/carta.json.
+"""Recorta a /img (.webp) las fotos de la carta impresa para los huecos de data/huecos-foto.json
+y sincroniza `img` de data/carta.json con ese archivo.
 
 Uso: .venv/bin/python scripts/extraer-fotos.py
-Lee scripts/recortes.json (coordenadas). Si cambia la carta, edita ese archivo y repite.
-Productos sin recorte propio usan la foto de su categoría.
+- Los huecos con foto_actual "real" (foto del local) no se tocan.
+- Las cajas de recorte están en scripts/recortes.json, por id de hueco.
+- Solo las categorías con hueco principal llevan `img` (y `img_extra` si tienen más de uno);
+  solo los productos con hueco propio llevan `img`. El resto no lleva foto.
 """
 import io, json, re, unicodedata
 from pathlib import Path
@@ -42,6 +45,7 @@ def guardar_webp(im, ruta):
 
 def main():
     cfg = json.loads((RAIZ / "scripts/recortes.json").read_text())
+    huecos = json.loads((RAIZ / "data/huecos-foto.json").read_text())["huecos"]
     carta_ruta = RAIZ / "data/carta.json"
     carta = json.loads(carta_ruta.read_text())
     (RAIZ / "img").mkdir(exist_ok=True)
@@ -57,29 +61,55 @@ def main():
         fx, fy = im.width / pg["ref"][0], im.height / pg["ref"][1]
         x0, y0, x1, y1 = ref["caja"]
         guardar_webp(im.crop((round(x0 * fx), round(y0 * fy), round(x1 * fx), round(y1 * fy))), RAIZ / destino)
-        return destino
 
-    reales = json.loads((RAIZ / "scripts/fotos-reales.json").read_text())  # fotos del local: no se pisan con las del PDF
-    hechas = {}
+    for h in huecos:
+        if h["foto_actual"] == "real":
+            assert (RAIZ / h["img"]).exists(), f"falta la foto real {h['img']}"
+        elif h["foto_actual"] == "PDF":
+            recorte(cfg["huecos"][h["id"]], h["img"])
+
+    por_cat, por_prod = {}, {}
+    for h in huecos:
+        if h["tipo"] == "principal":
+            for c in [h["categoria"], *h.get("categorias_extra", [])]:
+                por_cat.setdefault(c, []).append(h["img"])
+        elif h["foto_actual"] != "vacía":
+            por_prod[(h["categoria"], h["producto"])] = h["img"]
+
+    nuevas = []
     for c in carta["categorias"]:
-        ref_cat = cfg["categorias"].get(c["id"])
-        if ref_cat and c["id"] in reales["categorias"]:
-            hechas[("cat", c["id"])] = f"img/cat-{c['id']}.webp"
-        if ref_cat and ("cat", c["id"]) not in hechas:
-            hechas[("cat", c["id"])] = recorte(ref_cat, f"img/cat-{c['id']}.webp")
+        d = {}
+        for k, v in c.items():
+            if k in ("img", "img_extra"):
+                continue
+            d[k] = v
+            if k == "subtitulo" or (k == "nombre" and "subtitulo" not in c):
+                fotos = por_cat.get(c["id"], [])
+                if fotos:
+                    d["img"] = fotos[0]
+                if len(fotos) > 1:
+                    d["img_extra"] = fotos[1:]
+        prods = []
         for p in c["productos"]:
-            ref = cfg["productos"].get(f"{c['id']}/{p['nombre']}")
-            if f"{c['id']}/{p['nombre']}" in reales["productos"]:
-                p["img"] = reales["productos"][f"{c['id']}/{p['nombre']}"]
-            elif ref:
-                p["img"] = recorte(ref, f"img/{c['id']}-{slug(p['nombre'])}.webp")
-            elif ref_cat:
-                p["img"] = hechas[("cat", c["id"])]
-            else:
-                p["img"] = ""
-                print(f"SIN FOTO: {c['id']}/{p['nombre']}")
+            q = {}
+            for k, v in p.items():
+                if k == "img":
+                    continue
+                if k == "alergenos" and (c["id"], p["nombre"]) in por_prod:
+                    q["img"] = por_prod[(c["id"], p["nombre"])]
+                q[k] = v
+            prods.append(q)
+        d["productos"] = prods
+        nuevas.append(d)
+    carta["categorias"] = nuevas
     carta_ruta.write_text(json.dumps(carta, ensure_ascii=False, indent=2) + "\n")
-    print(f"{sum(1 for c in carta['categorias'] for p in c['productos'] if p['img'])} productos con foto")
+
+    usadas = {h["img"] for h in huecos if h["foto_actual"] != "vacía"}
+    for f in sorted((RAIZ / "img").glob("*.webp")):
+        if f"img/{f.name}" not in usadas:
+            f.unlink()
+            print("borrada sin uso:", f.name)
+    print(f"{sum(1 for h in huecos if h['tipo']=='principal')} huecos principales, {sum(1 for h in huecos if h['tipo']=='producto')} de producto; reales: {sum(1 for h in huecos if h['foto_actual']=='real')}")
 
 
 if __name__ == "__main__":

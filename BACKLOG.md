@@ -99,7 +99,7 @@ _(vacío)_
 - `fotos-local/` añadido a `.gitignore` (30 fotos originales, el repo es público).
 - Fotos dudosas (media/baja) sin usar hasta que Adam confirme en `fotos-local/revisar.html`.
 
-## Productos sin foto real (pedir al local; hoy usan el recorte del PDF o el banner de categoría)
+## (Obsoleto desde el cambio a huecos) Productos sin foto real — ver `data/huecos-foto.json`
 - **desayunos-marroquies** (4/6): Desayuno Especial de Casa, Desayuno Bladi, Tajine Baysar, Desayuno Fasi
 - **desayunos-internacionales** (5/5): Desayuno Español, Desayuno Francés, Desayuno Belga, Desayuno Turco, Desayuno Noruego
 - **bocadillos** (3/3): Bocadillo de atún, Bocadillo de pavo y queso, Bocadillo de queso y huevo
@@ -125,6 +125,15 @@ _(vacío)_
 - **pizza** (4/4): Pizza margarita, Pizza de atún, Pizza carne picada, Pizza marisco
 - **cap-salon** (1/1): Cap Salón
 
+## Cambio de enfoque 2026-12-16: fotos por huecos
+- [x] 29. Huecos de foto contados desde los PDFs (`data/huecos-foto.json`): **14 principales + 53 de producto = 67, no 68**. Diferencia de 1 con lo pedido: no inventé un hueco. Principales: milkshakes, pastella, tortillas, saludables, cafés ×2 (dos óvalos), tés, crepes, gofres, zumos+smoothies (misma foto), hamburguesas-tacos, pizza, cap salón, bolas de helado (rejilla de 10; la cuento como 1). Productos: marroquíes 6, internacionales 5, croissants dulces 8, salados 8, pancakes 5, pastelería 5, copas 8, cookie con helado, la berlina, especial de casa 5, cuscús = 53. Posibles causas de la diferencia (a decidir con Adam): la rejilla de bolas (1 foto o varias), el cuscús (producto o foto de «Nuggets & más»), o un hueco que Adam cuente y yo no vea. Páginas sin fotos: portada (p.1); p.3 (obsoleta, croissants viejos) ignorada.
+- [x] 30. `carta.json`: foto principal en `img` de la categoría (`img_extra` en cafés), solo 53 productos con `img`; el resto sin campo `img`. Render (banners por categoría, miniatura solo si hay `img`), `validar-carta.mjs` (esquema + coherencia con huecos + existencia de ficheros) y tests (43) adaptados. `scripts/fotos-reales.json` eliminado (fusionado en los huecos). `extraer-fotos.py` ahora parte de los huecos y borra imágenes sin hueco.
+- [x] 31. Las 9 fotos publicadas recolocadas: 7 en hueco de producto (Lotus, Huevo y Queso, Pavo y Huevo, Pollo y Mostaza, Chamali, Maghribi, Milhojas) y 2 en hueco principal (gofres ← Gofre Plátano y Fresa; tortillas ← Croque Monsieur). Esos dos productos ya no llevan miniatura (tienen banner de categoría).
+- [x] 32. `fotos-local/revisar.html` rehecho por huecos (30 fotos, 2–3 candidatos + desplegable de 67 + «No usar», aviso de hueco repetido, contador y lista de vacíos, «Copiar resultado» → `{archivo: hueco_id | "no-usar"}`).
+- Cambia el comportamiento visible: bocadillos, tortillas (salvo banner), saludables, crepes, cafés, zumos… dejan de mostrar la foto de categoría en cada producto; las categorías sin hueco (marroquíes, internacionales, bocadillos, croissants, pancakes, pastelería, copas, especial de casa, nuggets) no llevan banner.
+- Tests tocados a propósito (el aviso de `verificar` por expects eliminados es esto): `cafes .banner` pasa de 1 a 2 (dos óvalos) y `rutas.has('') === false` se sustituye por comprobar que solo hay `img` en los huecos (más tests nuevos). Ningún test debilitado.
+- No hecho (pedido: sin push): subir estos cambios a `main`.
+
 >RESUME HERE
-Tareas 1-28 hechas: 9 fotos reales, QR de imprenta y ENTREGA.md publicados en https://cafeteriariomartil.github.io/ (commit 74b1cbd, verificado en producción a 375 px).
-Siguiente: Adam revisa `fotos-local/revisar.html` (13 media + 8 baja) y confirma «foto → producto» para meter más fotos reales; quitar `noindex` en la entrega final; rellenar TikTok/dirección/horario/alérgenos cuando el local los dé; decidir cómo imprimir la hoja 4-up (no cabe en A4, ver ENTREGA.md).
+Cambio a huecos hecho en local (sin push): `data/huecos-foto.json` (67 huecos), carta/render/validador/tests adaptados, `fotos-local/revisar.html` por huecos.
+Siguiente: Adam asigna fotos en `revisar.html` y pega el JSON; aplicar (copiar/editar las fotos a su hueco, `foto_actual: real`) y push a main con su confirmación. Decidir cuál es el hueco 68. Quitar `noindex` en la entrega final.

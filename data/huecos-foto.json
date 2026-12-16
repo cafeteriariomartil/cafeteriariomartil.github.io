@@ -1,0 +1,659 @@
+{
+ "comentario": "68 huecos pedidos; en los PDFs salen 14 principales + 53 de producto = 67 (ver BACKLOG.md). foto_actual: real (foto del local), PDF (recorte de la carta impresa) o vacía. extraer-fotos.py sincroniza carta.json desde este archivo.",
+ "huecos": [
+  {
+   "id": "principal-milkshakes",
+   "tipo": "principal",
+   "categoria": "milkshakes",
+   "ubicacion_pdf": "Banner de los 8 milkshakes (p. 2)",
+   "foto_actual": "PDF",
+   "img": "img/cat-milkshakes.webp"
+  },
+  {
+   "id": "principal-pastella",
+   "tipo": "principal",
+   "categoria": "pastella",
+   "ubicacion_pdf": "Bandeja de pastelas, briwats y dulces árabes (p. 5)",
+   "foto_actual": "PDF",
+   "img": "img/cat-pastella.webp"
+  },
+  {
+   "id": "principal-tortillas",
+   "tipo": "principal",
+   "categoria": "tortillas",
+   "ubicacion_pdf": "Plato con tortilla francesa y ensalada (p. 5)",
+   "foto_actual": "real",
+   "img": "img/cat-tortillas.webp",
+   "origen_real": "646e96d1-877a-436e-9101-0dbf41c77239.JPG"
+  },
+  {
+   "id": "principal-saludables",
+   "tipo": "principal",
+   "categoria": "saludables",
+   "ubicacion_pdf": "Msemen, zumos y bagels (p. 5)",
+   "foto_actual": "PDF",
+   "img": "img/cat-saludables.webp"
+  },
+  {
+   "id": "principal-cafes-1",
+   "tipo": "principal",
+   "categoria": "cafes",
+   "ubicacion_pdf": "Óvalo 1: latte en vaso (p. 6)",
+   "foto_actual": "PDF",
+   "img": "img/cat-cafes.webp"
+  },
+  {
+   "id": "principal-cafes-2",
+   "tipo": "principal",
+   "categoria": "cafes",
+   "ubicacion_pdf": "Óvalo 2: café con nata (p. 6)",
+   "foto_actual": "PDF",
+   "img": "img/cat-cafes-2.webp"
+  },
+  {
+   "id": "principal-tes",
+   "tipo": "principal",
+   "categoria": "tes",
+   "ubicacion_pdf": "Óvalo 3: té con menta (p. 6)",
+   "foto_actual": "PDF",
+   "img": "img/cat-tes.webp"
+  },
+  {
+   "id": "principal-crepes",
+   "tipo": "principal",
+   "categoria": "crepes",
+   "ubicacion_pdf": "Plato de crepes con fresa y plátano (p. 8)",
+   "foto_actual": "PDF",
+   "img": "img/cat-crepes.webp"
+  },
+  {
+   "id": "principal-gofres",
+   "tipo": "principal",
+   "categoria": "gofres",
+   "ubicacion_pdf": "Plato de gofres con helado (p. 8)",
+   "foto_actual": "real",
+   "img": "img/cat-gofres.webp",
+   "origen_real": "98469064-59fc-467f-8ed0-167b52f2b99d.JPG"
+  },
+  {
+   "id": "principal-zumos-smoothies",
+   "tipo": "principal",
+   "categoria": "zumos",
+   "categorias_extra": [
+    "smoothies"
+   ],
+   "ubicacion_pdf": "Bandeja de zumos y smoothies con hielo (p. 10)",
+   "foto_actual": "PDF",
+   "img": "img/cat-zumos-smoothies.webp"
+  },
+  {
+   "id": "principal-hamburguesas-tacos",
+   "tipo": "principal",
+   "categoria": "hamburguesas-tacos",
+   "ubicacion_pdf": "Hamburguesa con patatas y salsas (p. 9)",
+   "foto_actual": "PDF",
+   "img": "img/cat-hamburguesas-tacos.webp"
+  },
+  {
+   "id": "principal-pizza",
+   "tipo": "principal",
+   "categoria": "pizza",
+   "ubicacion_pdf": "Pizza sobre tabla (p. 9)",
+   "foto_actual": "PDF",
+   "img": "img/cat-pizza.webp"
+  },
+  {
+   "id": "principal-cap-salon",
+   "tipo": "principal",
+   "categoria": "cap-salon",
+   "ubicacion_pdf": "Bandeja negra de Cap Salón (p. 9)",
+   "foto_actual": "PDF",
+   "img": "img/cat-cap-salon.webp"
+  },
+  {
+   "id": "principal-helados-bolas",
+   "tipo": "principal",
+   "categoria": "helados",
+   "ubicacion_pdf": "Rejilla de 10 bolas de helado (p. 2)",
+   "foto_actual": "PDF",
+   "img": "img/cat-helados-bolas.webp"
+  },
+  {
+   "id": "producto-desayunos-marroquies-desayuno-especial-de-casa",
+   "tipo": "producto",
+   "categoria": "desayunos-marroquies",
+   "producto": "Desayuno Especial de Casa",
+   "producto_id": "desayunos-marroquies-desayuno-especial-de-casa",
+   "ubicacion_pdf": "Foto junto a «Desayuno Especial de Casa»",
+   "foto_actual": "PDF",
+   "img": "img/desayunos-marroquies-desayuno-especial-de-casa.webp"
+  },
+  {
+   "id": "producto-desayunos-marroquies-desayuno-bladi",
+   "tipo": "producto",
+   "categoria": "desayunos-marroquies",
+   "producto": "Desayuno Bladi",
+   "producto_id": "desayunos-marroquies-desayuno-bladi",
+   "ubicacion_pdf": "Foto junto a «Desayuno Bladi»",
+   "foto_actual": "PDF",
+   "img": "img/desayunos-marroquies-desayuno-bladi.webp"
+  },
+  {
+   "id": "producto-desayunos-marroquies-desayuno-chamali",
+   "tipo": "producto",
+   "categoria": "desayunos-marroquies",
+   "producto": "Desayuno Chamali",
+   "producto_id": "desayunos-marroquies-desayuno-chamali",
+   "ubicacion_pdf": "Foto junto a «Desayuno Chamali»",
+   "foto_actual": "real",
+   "img": "img/desayunos-marroquies-desayuno-chamali.webp",
+   "origen_real": "4c31a8de-9c49-4647-9024-dc449febbb95.JPG"
+  },
+  {
+   "id": "producto-desayunos-marroquies-desayuno-maghribi",
+   "tipo": "producto",
+   "categoria": "desayunos-marroquies",
+   "producto": "Desayuno Maghribi",
+   "producto_id": "desayunos-marroquies-desayuno-maghribi",
+   "ubicacion_pdf": "Foto junto a «Desayuno Maghribi»",
+   "foto_actual": "real",
+   "img": "img/desayunos-marroquies-desayuno-maghribi.webp",
+   "origen_real": "3dcc4b51-7602-436c-afbc-0fad30d2249e.JPG"
+  },
+  {
+   "id": "producto-desayunos-marroquies-tajine-baysar",
+   "tipo": "producto",
+   "categoria": "desayunos-marroquies",
+   "producto": "Tajine Baysar",
+   "producto_id": "desayunos-marroquies-tajine-baysar",
+   "ubicacion_pdf": "Foto junto a «Tajine Baysar»",
+   "foto_actual": "PDF",
+   "img": "img/desayunos-marroquies-tajine-baysar.webp"
+  },
+  {
+   "id": "producto-desayunos-marroquies-desayuno-fasi",
+   "tipo": "producto",
+   "categoria": "desayunos-marroquies",
+   "producto": "Desayuno Fasi",
+   "producto_id": "desayunos-marroquies-desayuno-fasi",
+   "ubicacion_pdf": "Foto junto a «Desayuno Fasi»",
+   "foto_actual": "PDF",
+   "img": "img/desayunos-marroquies-desayuno-fasi.webp"
+  },
+  {
+   "id": "producto-desayunos-internacionales-desayuno-espanol",
+   "tipo": "producto",
+   "categoria": "desayunos-internacionales",
+   "producto": "Desayuno Español",
+   "producto_id": "desayunos-internacionales-desayuno-espanol",
+   "ubicacion_pdf": "Foto junto a «Desayuno Español»",
+   "foto_actual": "PDF",
+   "img": "img/desayunos-internacionales-desayuno-espanol.webp"
+  },
+  {
+   "id": "producto-desayunos-internacionales-desayuno-frances",
+   "tipo": "producto",
+   "categoria": "desayunos-internacionales",
+   "producto": "Desayuno Francés",
+   "producto_id": "desayunos-internacionales-desayuno-frances",
+   "ubicacion_pdf": "Foto junto a «Desayuno Francés»",
+   "foto_actual": "PDF",
+   "img": "img/desayunos-internacionales-desayuno-frances.webp"
+  },
+  {
+   "id": "producto-desayunos-internacionales-desayuno-belga",
+   "tipo": "producto",
+   "categoria": "desayunos-internacionales",
+   "producto": "Desayuno Belga",
+   "producto_id": "desayunos-internacionales-desayuno-belga",
+   "ubicacion_pdf": "Foto junto a «Desayuno Belga»",
+   "foto_actual": "PDF",
+   "img": "img/desayunos-internacionales-desayuno-belga.webp"
+  },
+  {
+   "id": "producto-desayunos-internacionales-desayuno-turco",
+   "tipo": "producto",
+   "categoria": "desayunos-internacionales",
+   "producto": "Desayuno Turco",
+   "producto_id": "desayunos-internacionales-desayuno-turco",
+   "ubicacion_pdf": "Foto junto a «Desayuno Turco»",
+   "foto_actual": "PDF",
+   "img": "img/desayunos-internacionales-desayuno-turco.webp"
+  },
+  {
+   "id": "producto-desayunos-internacionales-desayuno-noruego",
+   "tipo": "producto",
+   "categoria": "desayunos-internacionales",
+   "producto": "Desayuno Noruego",
+   "producto_id": "desayunos-internacionales-desayuno-noruego",
+   "ubicacion_pdf": "Foto junto a «Desayuno Noruego»",
+   "foto_actual": "PDF",
+   "img": "img/desayunos-internacionales-desayuno-noruego.webp"
+  },
+  {
+   "id": "producto-croissants-dulces-fresa-y-crema",
+   "tipo": "producto",
+   "categoria": "croissants-dulces",
+   "producto": "Fresa y Crema",
+   "producto_id": "croissants-dulces-fresa-y-crema",
+   "ubicacion_pdf": "Foto junto a «Fresa y Crema»",
+   "foto_actual": "PDF",
+   "img": "img/croissants-dulces-fresa-y-crema.webp"
+  },
+  {
+   "id": "producto-croissants-dulces-chocolate-y-avellanas",
+   "tipo": "producto",
+   "categoria": "croissants-dulces",
+   "producto": "Chocolate y Avellanas",
+   "producto_id": "croissants-dulces-chocolate-y-avellanas",
+   "ubicacion_pdf": "Foto junto a «Chocolate y Avellanas»",
+   "foto_actual": "PDF",
+   "img": "img/croissants-dulces-chocolate-y-avellanas.webp"
+  },
+  {
+   "id": "producto-croissants-dulces-pistacho",
+   "tipo": "producto",
+   "categoria": "croissants-dulces",
+   "producto": "Pistacho",
+   "producto_id": "croissants-dulces-pistacho",
+   "ubicacion_pdf": "Foto junto a «Pistacho»",
+   "foto_actual": "PDF",
+   "img": "img/croissants-dulces-pistacho.webp"
+  },
+  {
+   "id": "producto-croissants-dulces-oreo",
+   "tipo": "producto",
+   "categoria": "croissants-dulces",
+   "producto": "Oreo",
+   "producto_id": "croissants-dulces-oreo",
+   "ubicacion_pdf": "Foto junto a «Oreo»",
+   "foto_actual": "PDF",
+   "img": "img/croissants-dulces-oreo.webp"
+  },
+  {
+   "id": "producto-croissants-dulces-frutos-rojos-y-almendras",
+   "tipo": "producto",
+   "categoria": "croissants-dulces",
+   "producto": "Frutos Rojos y Almendras",
+   "producto_id": "croissants-dulces-frutos-rojos-y-almendras",
+   "ubicacion_pdf": "Foto junto a «Frutos Rojos y Almendras»",
+   "foto_actual": "PDF",
+   "img": "img/croissants-dulces-frutos-rojos-y-almendras.webp"
+  },
+  {
+   "id": "producto-croissants-dulces-arandanos",
+   "tipo": "producto",
+   "categoria": "croissants-dulces",
+   "producto": "Arándanos",
+   "producto_id": "croissants-dulces-arandanos",
+   "ubicacion_pdf": "Foto junto a «Arándanos»",
+   "foto_actual": "PDF",
+   "img": "img/croissants-dulces-arandanos.webp"
+  },
+  {
+   "id": "producto-croissants-dulces-lotus",
+   "tipo": "producto",
+   "categoria": "croissants-dulces",
+   "producto": "Lotus",
+   "producto_id": "croissants-dulces-lotus",
+   "ubicacion_pdf": "Foto junto a «Lotus»",
+   "foto_actual": "real",
+   "img": "img/croissants-dulces-lotus.webp",
+   "origen_real": "33ecbc5c-9534-427c-92f9-86ecc682fe33.JPG"
+  },
+  {
+   "id": "producto-croissants-dulces-kinder",
+   "tipo": "producto",
+   "categoria": "croissants-dulces",
+   "producto": "Kinder",
+   "producto_id": "croissants-dulces-kinder",
+   "ubicacion_pdf": "Foto junto a «Kinder»",
+   "foto_actual": "PDF",
+   "img": "img/croissants-dulces-kinder.webp"
+  },
+  {
+   "id": "producto-croissants-salados-atun-y-aguacate",
+   "tipo": "producto",
+   "categoria": "croissants-salados",
+   "producto": "Atún y Aguacate",
+   "producto_id": "croissants-salados-atun-y-aguacate",
+   "ubicacion_pdf": "Foto junto a «Atún y Aguacate»",
+   "foto_actual": "PDF",
+   "img": "img/croissants-salados-atun-y-aguacate.webp"
+  },
+  {
+   "id": "producto-croissants-salados-croque-monsieur",
+   "tipo": "producto",
+   "categoria": "croissants-salados",
+   "producto": "Croque Monsieur",
+   "producto_id": "croissants-salados-croque-monsieur",
+   "ubicacion_pdf": "Foto junto a «Croque Monsieur»",
+   "foto_actual": "PDF",
+   "img": "img/croissants-salados-croque-monsieur.webp"
+  },
+  {
+   "id": "producto-croissants-salados-pavo-y-queso",
+   "tipo": "producto",
+   "categoria": "croissants-salados",
+   "producto": "Pavo y Queso",
+   "producto_id": "croissants-salados-pavo-y-queso",
+   "ubicacion_pdf": "Foto junto a «Pavo y Queso»",
+   "foto_actual": "PDF",
+   "img": "img/croissants-salados-pavo-y-queso.webp"
+  },
+  {
+   "id": "producto-croissants-salados-salmon-y-huevas-de-salmon",
+   "tipo": "producto",
+   "categoria": "croissants-salados",
+   "producto": "Salmón y Huevas de Salmón",
+   "producto_id": "croissants-salados-salmon-y-huevas-de-salmon",
+   "ubicacion_pdf": "Foto junto a «Salmón y Huevas de Salmón»",
+   "foto_actual": "PDF",
+   "img": "img/croissants-salados-salmon-y-huevas-de-salmon.webp"
+  },
+  {
+   "id": "producto-croissants-salados-pollo-y-mostaza",
+   "tipo": "producto",
+   "categoria": "croissants-salados",
+   "producto": "Pollo y Mostaza",
+   "producto_id": "croissants-salados-pollo-y-mostaza",
+   "ubicacion_pdf": "Foto junto a «Pollo y Mostaza»",
+   "foto_actual": "real",
+   "img": "img/croissants-salados-pollo-y-mostaza.webp",
+   "origen_real": "5cc34795-74d7-4d8d-a9c2-79f9472d8915.JPG"
+  },
+  {
+   "id": "producto-croissants-salados-pollo-bbq",
+   "tipo": "producto",
+   "categoria": "croissants-salados",
+   "producto": "Pollo BBQ",
+   "producto_id": "croissants-salados-pollo-bbq",
+   "ubicacion_pdf": "Foto junto a «Pollo BBQ»",
+   "foto_actual": "PDF",
+   "img": "img/croissants-salados-pollo-bbq.webp"
+  },
+  {
+   "id": "producto-croissants-salados-pavo-y-huevo",
+   "tipo": "producto",
+   "categoria": "croissants-salados",
+   "producto": "Pavo y Huevo",
+   "producto_id": "croissants-salados-pavo-y-huevo",
+   "ubicacion_pdf": "Foto junto a «Pavo y Huevo»",
+   "foto_actual": "real",
+   "img": "img/croissants-salados-pavo-y-huevo.webp",
+   "origen_real": "f9bd4053-84ca-4494-a21d-40aa65eda86b.JPG"
+  },
+  {
+   "id": "producto-croissants-salados-huevo-y-queso",
+   "tipo": "producto",
+   "categoria": "croissants-salados",
+   "producto": "Huevo y Queso",
+   "producto_id": "croissants-salados-huevo-y-queso",
+   "ubicacion_pdf": "Foto junto a «Huevo y Queso»",
+   "foto_actual": "real",
+   "img": "img/croissants-salados-huevo-y-queso.webp",
+   "origen_real": "3e9eac98-3db7-4cd4-9494-afdfc2276c76.JPG"
+  },
+  {
+   "id": "producto-pancakes-pancake-nutella",
+   "tipo": "producto",
+   "categoria": "pancakes",
+   "producto": "Pancake Nutella",
+   "producto_id": "pancakes-pancake-nutella",
+   "ubicacion_pdf": "Foto junto a «Pancake Nutella»",
+   "foto_actual": "PDF",
+   "img": "img/pancakes-pancake-nutella.webp"
+  },
+  {
+   "id": "producto-pancakes-pancake-miel-y-almendras",
+   "tipo": "producto",
+   "categoria": "pancakes",
+   "producto": "Pancake Miel y Almendras",
+   "producto_id": "pancakes-pancake-miel-y-almendras",
+   "ubicacion_pdf": "Foto junto a «Pancake Miel y Almendras»",
+   "foto_actual": "PDF",
+   "img": "img/pancakes-pancake-miel-y-almendras.webp"
+  },
+  {
+   "id": "producto-pancakes-pancake-con-helado",
+   "tipo": "producto",
+   "categoria": "pancakes",
+   "producto": "Pancake con Helado",
+   "producto_id": "pancakes-pancake-con-helado",
+   "ubicacion_pdf": "Foto junto a «Pancake con Helado»",
+   "foto_actual": "PDF",
+   "img": "img/pancakes-pancake-con-helado.webp"
+  },
+  {
+   "id": "producto-pancakes-pancake-fresa-y-platano",
+   "tipo": "producto",
+   "categoria": "pancakes",
+   "producto": "Pancake Fresa y Plátano",
+   "producto_id": "pancakes-pancake-fresa-y-platano",
+   "ubicacion_pdf": "Foto junto a «Pancake Fresa y Plátano»",
+   "foto_actual": "PDF",
+   "img": "img/pancakes-pancake-fresa-y-platano.webp"
+  },
+  {
+   "id": "producto-pancakes-pancakes-clasicos",
+   "tipo": "producto",
+   "categoria": "pancakes",
+   "producto": "Pancakes Clásicos",
+   "producto_id": "pancakes-pancakes-clasicos",
+   "ubicacion_pdf": "Foto junto a «Pancakes Clásicos»",
+   "foto_actual": "PDF",
+   "img": "img/pancakes-pancakes-clasicos.webp"
+  },
+  {
+   "id": "producto-pasteleria-cheesecake",
+   "tipo": "producto",
+   "categoria": "pasteleria",
+   "producto": "Cheesecake",
+   "producto_id": "pasteleria-cheesecake",
+   "ubicacion_pdf": "Foto junto a «Cheesecake»",
+   "foto_actual": "PDF",
+   "img": "img/pasteleria-cheesecake.webp"
+  },
+  {
+   "id": "producto-pasteleria-pasteles-a-elegir",
+   "tipo": "producto",
+   "categoria": "pasteleria",
+   "producto": "Pasteles a elegir",
+   "producto_id": "pasteleria-pasteles-a-elegir",
+   "ubicacion_pdf": "Foto junto a «Pasteles a elegir»",
+   "foto_actual": "PDF",
+   "img": "img/pasteleria-pasteles-a-elegir.webp"
+  },
+  {
+   "id": "producto-pasteleria-milhojas",
+   "tipo": "producto",
+   "categoria": "pasteleria",
+   "producto": "Milhojas",
+   "producto_id": "pasteleria-milhojas",
+   "ubicacion_pdf": "Foto junto a «Milhojas»",
+   "foto_actual": "real",
+   "img": "img/pasteleria-milhojas.webp",
+   "origen_real": "0cb5c7a2-054a-450b-bc1e-4e7dc58f48c6.JPG"
+  },
+  {
+   "id": "producto-pasteleria-medio-polo",
+   "tipo": "producto",
+   "categoria": "pasteleria",
+   "producto": "Medio polo",
+   "producto_id": "pasteleria-medio-polo",
+   "ubicacion_pdf": "Foto junto a «Medio polo»",
+   "foto_actual": "PDF",
+   "img": "img/pasteleria-medio-polo.webp"
+  },
+  {
+   "id": "producto-pasteleria-bolleria",
+   "tipo": "producto",
+   "categoria": "pasteleria",
+   "producto": "Bollería",
+   "producto_id": "pasteleria-bolleria",
+   "ubicacion_pdf": "Foto junto a «Bollería»",
+   "foto_actual": "PDF",
+   "img": "img/pasteleria-bolleria.webp"
+  },
+  {
+   "id": "producto-copas-copa-mango",
+   "tipo": "producto",
+   "categoria": "copas",
+   "producto": "Copa Mango",
+   "producto_id": "copas-copa-mango",
+   "ubicacion_pdf": "Foto junto a «Copa Mango»",
+   "foto_actual": "PDF",
+   "img": "img/copas-copa-mango.webp"
+  },
+  {
+   "id": "producto-copas-copa-menta-chips",
+   "tipo": "producto",
+   "categoria": "copas",
+   "producto": "Copa Menta Chips",
+   "producto_id": "copas-copa-menta-chips",
+   "ubicacion_pdf": "Foto junto a «Copa Menta Chips»",
+   "foto_actual": "PDF",
+   "img": "img/copas-copa-menta-chips.webp"
+  },
+  {
+   "id": "producto-copas-copa-brownie",
+   "tipo": "producto",
+   "categoria": "copas",
+   "producto": "Copa Brownie",
+   "producto_id": "copas-copa-brownie",
+   "ubicacion_pdf": "Foto junto a «Copa Brownie»",
+   "foto_actual": "PDF",
+   "img": "img/copas-copa-brownie.webp"
+  },
+  {
+   "id": "producto-copas-banana-split",
+   "tipo": "producto",
+   "categoria": "copas",
+   "producto": "Banana Split",
+   "producto_id": "copas-banana-split",
+   "ubicacion_pdf": "Foto junto a «Banana Split»",
+   "foto_actual": "PDF",
+   "img": "img/copas-banana-split.webp"
+  },
+  {
+   "id": "producto-copas-copa-tropical",
+   "tipo": "producto",
+   "categoria": "copas",
+   "producto": "Copa Tropical",
+   "producto_id": "copas-copa-tropical",
+   "ubicacion_pdf": "Foto junto a «Copa Tropical»",
+   "foto_actual": "PDF",
+   "img": "img/copas-copa-tropical.webp"
+  },
+  {
+   "id": "producto-copas-copa-speculoos",
+   "tipo": "producto",
+   "categoria": "copas",
+   "producto": "Copa Speculoos",
+   "producto_id": "copas-copa-speculoos",
+   "ubicacion_pdf": "Foto junto a «Copa Speculoos»",
+   "foto_actual": "PDF",
+   "img": "img/copas-copa-speculoos.webp"
+  },
+  {
+   "id": "producto-copas-copa-dubai",
+   "tipo": "producto",
+   "categoria": "copas",
+   "producto": "Copa Dubái",
+   "producto_id": "copas-copa-dubai",
+   "ubicacion_pdf": "Foto junto a «Copa Dubái»",
+   "foto_actual": "PDF",
+   "img": "img/copas-copa-dubai.webp"
+  },
+  {
+   "id": "producto-copas-copa-frutos-rojos",
+   "tipo": "producto",
+   "categoria": "copas",
+   "producto": "Copa Frutos Rojos",
+   "producto_id": "copas-copa-frutos-rojos",
+   "ubicacion_pdf": "Foto junto a «Copa Frutos Rojos»",
+   "foto_actual": "PDF",
+   "img": "img/copas-copa-frutos-rojos.webp"
+  },
+  {
+   "id": "producto-especial-casa-aguacate-banana-y-pistacho",
+   "tipo": "producto",
+   "categoria": "especial-casa",
+   "producto": "Aguacate, banana y pistacho",
+   "producto_id": "especial-casa-aguacate-banana-y-pistacho",
+   "ubicacion_pdf": "Foto junto a «Aguacate, banana y pistacho»",
+   "foto_actual": "PDF",
+   "img": "img/especial-casa-aguacate-banana-y-pistacho.webp"
+  },
+  {
+   "id": "producto-especial-casa-aguacate-almendras-y-miel",
+   "tipo": "producto",
+   "categoria": "especial-casa",
+   "producto": "Aguacate, almendras y miel",
+   "producto_id": "especial-casa-aguacate-almendras-y-miel",
+   "ubicacion_pdf": "Foto junto a «Aguacate, almendras y miel»",
+   "foto_actual": "PDF",
+   "img": "img/especial-casa-aguacate-almendras-y-miel.webp"
+  },
+  {
+   "id": "producto-especial-casa-aguacate-mango-y-anacardos",
+   "tipo": "producto",
+   "categoria": "especial-casa",
+   "producto": "Aguacate, mango y anacardos",
+   "producto_id": "especial-casa-aguacate-mango-y-anacardos",
+   "ubicacion_pdf": "Foto junto a «Aguacate, mango y anacardos»",
+   "foto_actual": "PDF",
+   "img": "img/especial-casa-aguacate-mango-y-anacardos.webp"
+  },
+  {
+   "id": "producto-especial-casa-zaazaa-pequeno",
+   "tipo": "producto",
+   "categoria": "especial-casa",
+   "producto": "Zaazaa pequeño",
+   "producto_id": "especial-casa-zaazaa-pequeno",
+   "ubicacion_pdf": "Foto junto a «Zaazaa pequeño»",
+   "foto_actual": "PDF",
+   "img": "img/especial-casa-zaazaa-pequeno.webp"
+  },
+  {
+   "id": "producto-especial-casa-zaazaa-grande",
+   "tipo": "producto",
+   "categoria": "especial-casa",
+   "producto": "Zaazaa grande",
+   "producto_id": "especial-casa-zaazaa-grande",
+   "ubicacion_pdf": "Foto junto a «Zaazaa grande»",
+   "foto_actual": "PDF",
+   "img": "img/especial-casa-zaazaa-grande.webp"
+  },
+  {
+   "id": "producto-helados-cookie-con-helado",
+   "tipo": "producto",
+   "categoria": "helados",
+   "producto": "Cookie con helado",
+   "producto_id": "helados-cookie-con-helado",
+   "ubicacion_pdf": "Foto junto a «Cookie con helado»",
+   "foto_actual": "PDF",
+   "img": "img/helados-cookie-con-helado.webp"
+  },
+  {
+   "id": "producto-helados-la-berlina-con-helado",
+   "tipo": "producto",
+   "categoria": "helados",
+   "producto": "La berlina con helado",
+   "producto_id": "helados-la-berlina-con-helado",
+   "ubicacion_pdf": "Foto junto a «La berlina con helado»",
+   "foto_actual": "PDF",
+   "img": "img/helados-la-berlina-con-helado.webp"
+  },
+  {
+   "id": "producto-nuggets-cuscus",
+   "tipo": "producto",
+   "categoria": "nuggets",
+   "producto": "Cuscús",
+   "producto_id": "nuggets-cuscus",
+   "ubicacion_pdf": "Foto junto a «Cuscús»",
+   "foto_actual": "PDF",
+   "img": "img/nuggets-cuscus.webp"
+  }
+ ]
+}

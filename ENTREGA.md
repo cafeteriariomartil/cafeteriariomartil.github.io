@@ -5,7 +5,7 @@ Estado a 2026-12-16. La carta está publicada en https://cafeteriariomartil.gith
 ## Resultado
 - Web estática en `index.html` (HTML + CSS + JS vanilla, sin build). Todo el contenido sale de `data/carta.json` (24 categorías, 134 productos, sin tocar nombres ni precios) y `data/secciones.json` (5 secciones).
 - Portada con logo, lema e Instagram; navegación fija con sección activa; buscador (por nombre, categoría, descripción y opciones, sin tildes); chips, badges, "desde", notas de categoría, "Agotado"; leyenda de alérgenos preparada.
-- 79 fotos `.webp` ≤150 KB: 9 son fotos reales del local (retocadas con la skill `editar-fotos`, listadas en `scripts/fotos-reales.json`, que `extraer-fotos.py` no pisa) y el resto son recortes de tus PDFs (`scripts/extraer-fotos.py` + `scripts/recortes.json`, repetible).
+- 67 fotos `.webp` ≤150 KB, una por hueco de foto de la carta impresa (14 principales de categoría + 53 de producto, `data/huecos-foto.json`): 9 son fotos reales del local (retocadas con la skill `editar-fotos`) y el resto recortes de tus PDFs (`scripts/extraer-fotos.py` + `scripts/recortes.json`). Los productos sin hueco no llevan foto.
 - QR e imprenta en `print/`: `qr-rio-martil.svg` y `.png` (2400 px, corrección de errores H), `tarjeta-mesa-A6.pdf` y `hoja-A4-imprenta.pdf` (ver «Instrucciones para la imprenta»). Se regeneran con `npm run qr`.
 
 ## Evidencia
