@@ -15,7 +15,7 @@
 - Las secciones de la carta se editan en `data/secciones.json`; no hardcodear categorías en el JS.
 - Animaciones solo en lo poco frecuente, con `ease-out` y respetando `prefers-reduced-motion`.
 - Nunca usar `python -m http.server` en tests: usar `scripts/servidor.mjs`.
-- QR y tarjeta: `npm run qr` (URL por defecto https://cafeteriariomartil.github.io/). Lighthouse: `npm run lighthouse` (debe dar ≥95 en Performance y Accessibility).
+- QR y tarjeta: `npm run qr` (la URL sale solo de `config/url.json`; nunca hardcodearla en scripts, tests ni PDFs) y `npm run qr:comprobar` (decodifica el QR de cada archivo). La tarjeta no lleva la URL en texto, solo `/qr`. Lighthouse: `npm run lighthouse` (debe dar ≥95 en Performance y Accessibility).
 - Fotos solo en los huecos de `data/huecos-foto.json` (14 principales + 53 de producto = 67; la carta impresa no tiene 68): la categoría con hueco principal lleva `img` (+ `img_extra`, `img_ratio`, `img_pos`) y se muestra como banner; solo los 53 productos con hueco propio llevan `img` (+ `img_ratio`, `img_pos`; miniatura). El resto de productos no lleva `img`: sin placeholder ni recorte.
 - Los recortes se ajustan en `scripts/recortes.json` (por id de hueco); evitar rótulos y marcas visibles en las fotos.
 - Barra fija: en móvil se compacta al bajar (clase `compacta` en `#barra`, ≤8 % de la altura) y se expande en scroll ≤4 px; no usar `min-height: var(--barra-h)` en ella.

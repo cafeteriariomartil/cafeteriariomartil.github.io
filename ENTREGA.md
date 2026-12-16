@@ -14,7 +14,7 @@ Estado a 2026-12-16. La carta está publicada en https://cafeteriariomartil.gith
 | `node scripts/validar-carta.mjs` | OK: 24 categorías, 134 productos |
 | `npx playwright test` | 40 tests pasan (consola limpia, 24 categorías, 134 productos, 0 fotos rotas, buscador, nav, Agotado, info condicional, reduced-motion, sin desbordamiento horizontal, barra compacta en móvil con y sin reduced-motion, 20 casos del hook de `git push`) |
 | Lighthouse móvil (`npm run lighthouse`) | Performance 100 · Accessibility 100 · Best practices 100 · SEO 100 (LCP 0,8 s, CLS 0,005) |
-| QR | `node scripts/leer-qr.js` (jsQR) decodifica exactamente `https://cafeteriariomartil.github.io/` en el PNG, el SVG, la tarjeta A6 (PNG y PDF) y las 4 tarjetas de la hoja (PNG y PDF) |
+| QR | `node scripts/leer-qr.js` (jsQR) decodifica exactamente la URL de `config/url.json` (ahora `https://cafeteriariomartil.github.io/`; `npm run qr:comprobar`) en el PNG, el SVG, la tarjeta A6 (PNG y PDF) y las 4 tarjetas de la hoja (PNG y PDF) |
 | Revisión de un subagente sin contexto (móvil + escritorio) | 15 hallazgos; corregidos los de gravedad alta y la mayoría de media/baja (ver abajo) |
 
 Capturas (en `entrega/`):
@@ -29,6 +29,28 @@ Capturas (en `entrega/`):
 - **Tamaño del QR**: no escalar por debajo de **3 × 3 cm** (en la tarjeta mide unos 5,6 × 5,6 cm con margen). No recortar la zona blanca alrededor del QR ni cambiar los colores (marrón oscuro sobre crema); con corrección de errores H aguanta arañazos y manchas pequeñas, pero no tamaños menores.
 - **Antes de imprimir toda la tirada**: pide una prueba, imprime una y escanéala con dos móviles distintos.
 - Archivos sueltos del QR (para otros usos): `print/qr-rio-martil.svg` (vectorial) y `print/qr-rio-martil.png`.
+- La tarjeta lleva solo logo, QR y «Escanea para ver la carta» (sin la URL escrita). La URL en texto solo se ve en la página `/qr`.
+
+## Cambiar la URL de la carta (dominio propio)
+La URL vive en **un solo sitio**: `config/url.json` (`{"url": "https://…/"}`). La usan el QR, la página `/qr`, la tarjeta, la hoja de imprenta y las comprobaciones. Para cambiarla:
+```
+# 1. edita config/url.json (la URL termina en /)
+npm run qr             # regenera print/*, qr/* (PNG, SVG, PDF, página /qr)
+npm run qr:comprobar   # lee el QR de cada archivo y exige la URL nueva (PNG, SVG, tarjeta, las 4 tarjetas de la hoja)
+```
+Después haz commit y push (la web publica `/qr` con los archivos nuevos) y vuelve a imprimir: los QR ya impresos siguen apuntando a la URL antigua.
+
+### Conectar un dominio propio a GitHub Pages
+1. Compra el dominio (por ejemplo `cartariomartil.es`). Decide si la carta irá en un subdominio (`carta.tudominio.es`, lo más sencillo) o en el dominio raíz.
+2. En el panel DNS del registrador:
+   - **Subdominio** (`carta.tudominio.es`): un registro `CNAME` de `carta` a `cafeteriariomartil.github.io`.
+   - **Dominio raíz** (`tudominio.es`): cuatro registros `A` a `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (y, si quieres IPv6, cuatro `AAAA` a `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`). Si quieres también `www`, añade un `CNAME` de `www` a `cafeteriariomartil.github.io`.
+3. En el repo: Settings → Pages → **Custom domain** → escribe el dominio → Save. GitHub comprueba el DNS (puede tardar de minutos a unas horas). Como el despliegue es por GitHub Actions, **no hace falta un archivo `CNAME` en el repo**: vale con el ajuste de Settings (un archivo `CNAME` se ignora con este tipo de despliegue).
+4. Cuando termine la comprobación, marca **Enforce HTTPS** (el certificado lo emite GitHub gratis).
+5. Edita `config/url.json` con la URL nueva, ejecuta `npm run qr` y `npm run qr:comprobar`, haz commit y push.
+6. Comprueba la carta y `/qr` en el dominio nuevo, y reimprime las tarjetas.
+
+**Aviso:** al activar un dominio propio, la URL `https://cafeteriariomartil.github.io/` **redirige al dominio nuevo**. Por eso las tarjetas ya impresas con la URL de github.io seguirán funcionando mientras el dominio esté activo y pagado. Si el dominio caduca o se quita del ajuste de Pages, esa redirección deja de existir (el github.io vuelve a servir la carta directamente, pero un dominio caducado deja de abrir). Para no depender de la redirección, imprime las tarjetas nuevas con la URL del dominio.
 
 ## Lo que tienes que hacer tú (GitHub Pages)
 1. Crea la organización gratuita `cafeteriariomartil` en GitHub.

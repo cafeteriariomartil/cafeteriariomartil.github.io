@@ -26,6 +26,7 @@ GitHub Pages, repo `cafeteriariomartil.github.io` en la org `cafeteriariomartil`
 
 ## Otros
 - `entrega/`: capturas para ENTREGA.md. `ENTREGA.md`: resumen, pendientes y pasos de Pages. `.github/workflows/pages.yml`: despliegue (solo index.html, css, js, data, img).
+- URL de la carta: solo `config/url.json` → `npm run qr` regenera QR, /qr y PDFs; `npm run qr:comprobar` decodifica el QR de cada archivo. La tarjeta no lleva URL en texto.
 - `/qr`: `qr/index.html` (+ png/svg/pdf) la genera `npm run qr`; noindex; Pages la copia con `cp -r … qr`.
 - Encuadre: `data/foco-fotos.json` (caja de comida por foto real) → recorte con editar-fotos; `img_ratio` (proporción del recorte) e `img_pos` (object-position) en `carta.json`; `scripts/foco-html.py` → `fotos-local/foco.html`.
 - Categorías sin foto propia: `img` apunta a `img/cat-<id>.webp` y la web las muestra como banner único (no miniaturas).

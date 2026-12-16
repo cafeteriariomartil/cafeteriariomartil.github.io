@@ -6,7 +6,7 @@ const { PNG } = require('pngjs');
 const jsQR = require('jsqr');
 
 const args = process.argv.slice(2);
-let url = 'https://cafeteriariomartil.github.io/';
+let url = require('../config/url.json').url; // URL actual de la carta (config/url.json)
 if (args[0] === '--url') { url = args[1]; args.splice(0, 2); }
 let fallos = 0;
 for (const f of args) {

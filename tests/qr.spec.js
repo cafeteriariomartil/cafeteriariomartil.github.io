@@ -4,7 +4,7 @@ const path = require('node:path');
 const { PNG } = require('pngjs');
 const jsQR = require('jsqr');
 
-const URL_CARTA = 'https://cafeteriariomartil.github.io/';
+const URL_CARTA = require('../config/url.json').url;
 
 for (const ruta of ['/qr', '/qr/']) {
   test(`${ruta} carga y su QR decodifica exactamente la URL de la carta`, async ({ page }) => {
@@ -49,4 +49,13 @@ test('la carta no enlaza a /qr', async ({ page }) => {
   await page.goto('/');
   expect(await page.locator('a[href*="qr"]').count()).toBe(0);
   expect(fs.readFileSync(path.join(__dirname, '..', 'js/app.js'), 'utf8')).not.toMatch(/\/qr/);
+});
+
+test('la tarjeta de mesa y la hoja de imprenta no llevan la URL en texto (solo logo, QR y «Escanea para ver la carta»)', async () => {
+  for (const f of ['tarjeta-mesa-A6.html', 'hoja-A4-imprenta.html']) {
+    const html = fs.readFileSync(path.join(__dirname, '..', 'print', f), 'utf8');
+    expect(html).not.toContain('class="url"');
+    expect(html.replace(/<svg class="qr"[\s\S]*?<\/svg>/g, '')).not.toContain(new URL(URL_CARTA).host);
+    expect(html).toContain('Escanea para ver la carta');
+  }
 });

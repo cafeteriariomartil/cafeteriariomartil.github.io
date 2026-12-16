@@ -154,5 +154,12 @@ _(vacío)_
 - Pendiente: `info.horario` vacío.
 - Test: el de «Instagram visible, TikTok y datos vacíos ocultos» ahora mockea una carta con los datos vacíos (mismos expects) y hay un test nuevo para teléfono y dirección reales.
 
+## QR: sin URL en la tarjeta y URL centralizada 2026-12-16
+- Hecho: la tarjeta A6 y la hoja de imprenta solo llevan logo, QR y «Escanea para ver la carta» (sin URL en texto); `/qr` conserva la URL en texto.
+- Hecho: la URL está solo en `config/url.json`; la leen `scripts/qr.js` (QR, `/qr`, PDFs), `scripts/leer-qr.js` y `tests/qr.spec.js`. Cambiarla + `npm run qr` regenera todo (probado con una URL de prueba y restaurado).
+- Hecho: `npm run qr:comprobar` (`scripts/comprobar-qr.js`, `scripts/pdf-a-png.py`) decodifica el QR de 14 sitios con la URL actual (PNG, SVG, tarjeta PNG y PDF, 4 tarjetas de la hoja en PNG y PDF) y comprueba que los PDF no llevan la URL escrita. Las 14 comprobaciones dan OK.
+- Hecho: ENTREGA.md documenta el comando y los pasos para conectar un dominio propio (CNAME/A en el DNS, Custom domain en Settings → Pages, HTTPS) y el aviso de que github.io redirige al dominio.
+- Sin imprimir nada todavía.
+
 >RESUME HERE
-Dirección y teléfono publicados en la cabecera. Siguiente: confirmar WhatsApp, pedir el @ de TikTok y el horario a los dueños; decidir las 3 fotos sin asignar y el hueco 68; quitar `noindex` en la entrega final.
+Pendiente de push: QR sin URL en la tarjeta y URL en `config/url.json`. Después: confirmar WhatsApp, pedir el @ de TikTok y el horario a los dueños; decidir las 3 fotos sin asignar y el hueco 68; quitar `noindex` en la entrega final.

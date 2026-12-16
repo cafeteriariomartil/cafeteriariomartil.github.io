@@ -8,7 +8,8 @@
     "test": "playwright test",
     "validar": "node scripts/validar-carta.mjs",
     "qr": "node scripts/qr.js",
-    "lighthouse": "node scripts/lighthouse.mjs"
+    "lighthouse": "node scripts/lighthouse.mjs",
+    "qr:comprobar": "node scripts/comprobar-qr.js"
   },
   "devDependencies": {
     "@fontsource/lobster": "^5.3.1",

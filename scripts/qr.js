@@ -2,14 +2,17 @@
 // Genera los archivos de imprenta del QR en print/:
 //   qr-rio-martil.svg / .png (≥2000 px, corrección de errores H)
 //   tarjeta-mesa-A6.{html,pdf,png}   tarjeta A6 (105×148 mm) para mesa
-//   qr/index.html + copia de los archivos de descarga (la web publica https://cafeteriariomartil.github.io/qr/)
+//   qr/index.html + copia de los archivos de descarga (la web publica <url>/qr/)
 //   hoja-A4-imprenta.{html,pdf,png}  4 tarjetas A6 con sangrado de 3 mm y marcas de corte (ver nota en ENTREGA.md sobre el tamaño de la hoja)
-// Uso: node scripts/qr.js [url]   (por defecto, la URL final de GitHub Pages)
+// La URL de la carta está en UN solo sitio: config/url.json. Para cambiarla: edita ese archivo y ejecuta `npm run qr`.
+// La tarjeta solo lleva logo, QR y «Escanea para ver la carta» (sin URL en texto); la página /qr sí muestra la URL.
+// Comprobación de todos los archivos: `npm run qr:comprobar`.
 const QRCode = require('qrcode');
 const fs = require('node:fs');
 const path = require('node:path');
 
-const URL_FINAL = process.argv[2] || 'https://cafeteriariomartil.github.io/';
+const URL_FINAL = require('../config/url.json').url;
+if (!/^https:\/\/[^\s]+$/.test(URL_FINAL)) throw new Error('config/url.json: url debe empezar por https://');
 const salida = path.join(__dirname, '..', 'print');
 const colores = { dark: '#2a170a', light: '#fbf3de' };
 const SANGRADO = 3;            // mm por lado
@@ -37,14 +40,13 @@ body{font-family:Lora,Georgia,serif;color:#3a2212;-webkit-print-color-adjust:exa
 .qr{display:block;width:56mm;height:56mm}
 .escanea{font:700 4.6mm/1.2 "Playfair Display",serif;letter-spacing:.3mm;text-transform:uppercase}
 .ca{font:italic 400 3.4mm/1.2 Lora,serif;color:#5a3a20;margin-top:.8mm}
-.url{font:400 2.9mm/1.2 Lora,serif;color:#7a5618;margin-top:1.5mm;letter-spacing:.1mm}
 .centro{display:flex;flex-direction:column;align-items:center}`;
 
 function tarjeta(svgInline) {
   return `<div class="tarjeta"><div class="fondo"></div>
   <div class="centro"><div class="logo">Río Martil</div><div class="tipo">Cafetería · Tetería</div><svg class="flor"><use href="#floron"/></svg></div>
   <div class="marco">${svgInline}</div>
-  <div class="centro"><div class="escanea">Escanea para ver la carta</div><div class="ca" lang="ca">Escaneja per veure la carta</div><div class="url">${URL_FINAL.replace(/^https?:\/\//, '')}</div></div>
+  <div class="centro"><div class="escanea">Escanea para ver la carta</div><div class="ca" lang="ca">Escaneja per veure la carta</div></div>
 </div>`;
 }
 
@@ -89,7 +91,7 @@ main{width:100%;max-width:30rem;padding:1.5rem 1.25rem 2rem;text-align:center;di
   .acciones{display:none}
   .logo{font-size:30mm}
   .marco{width:120mm;padding:4mm}
-  .escanea{font-size:8mm}.ca{font-size:5mm}.url{font-size:5mm}.tipo{font-size:4mm}
+  .escanea{font-size:8mm}.ca{font-size:5mm}.tipo{font-size:4mm}
 }
 </style></head><body>
 <main>
