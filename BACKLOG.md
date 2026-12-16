@@ -86,6 +86,45 @@ Plan aprobado el 2026-12-13. Cada tarea termina con la skill `verificar`.
 - Pedir al local fotos propias de bocadillos, crepes, gofres, cafés, zumos y smoothies para sustituir las fotos de categoría.
 _(vacío)_
 
+## Tareas 2026-12-16 (fotos reales y QR de imprenta)
+- [x] 24. Identificar las 30 fotos del local (`fotos-local/identificacion.csv`, `fotos-local/revisar.html`): 9 alta, 13 media, 8 baja. Solo las de alta se usan.
+- [x] 25. Editar las 9 de alta con la skill `editar-fotos` (preset comida, 4:3). 6 a la primera ronda (variante A); pollo-y-mostaza, milhojas y croque-monsieur salían azuladas (gray-world con mesa de madera) y se arreglaron con `balance_blancos: 0`. Ninguna descartada. Master en `~/Fotos-clientes/rio-martil/editadas/`, ajustes en `~/Fotos-clientes/rio-martil/ajustes.json`.
+- [x] 26. `img` de carta.json con las 9 fotos reales + `scripts/fotos-reales.json` (que `extraer-fotos.py` respeta). Fotos de categoría `cat-*` de gofres, tortillas, croissants-salados, croissants-dulces, desayunos-marroquies y pasteleria sustituidas por la foto real.
+- [x] 27. QR con corrección H, `tarjeta-mesa-A6.pdf`, `hoja-A4-imprenta.pdf` (4×A6, 3 mm sangrado, marcas de corte; ver nota abajo), `scripts/leer-qr.js` (jsQR): decodifica la URL exacta en PNG, SVG, PDF A6 y los 4 QR de la hoja.
+- [ ] 28. Push a main y comprobación en producción: pendiente de confirmación de Adam.
+
+## Decisiones 2026-12-16
+- `index.html` NO tenía `<meta name="robots" content="noindex">` aunque se pidió «mantenerlo»; lo añadí. Consecuencia: Lighthouse SEO baja a 63 (`is-crawlable`); Performance 100, Accesibilidad 100. Quitar el meta en la entrega final (tarea pendiente).
+- La hoja de imprenta no cabe en A4 con sangrado + marcas: 2×2 A6 con 3 mm de sangrado y marcas necesita 240 × 326 mm. El PDF tiene ese tamaño (imprimir en SRA3/A3). Anotado en ENTREGA.md.
+- `fotos-local/` añadido a `.gitignore` (30 fotos originales, el repo es público).
+- Fotos dudosas (media/baja) sin usar hasta que Adam confirme en `fotos-local/revisar.html`.
+
+## Productos sin foto real (pedir al local; hoy usan el recorte del PDF o el banner de categoría)
+- **desayunos-marroquies** (4/6): Desayuno Especial de Casa, Desayuno Bladi, Tajine Baysar, Desayuno Fasi
+- **desayunos-internacionales** (5/5): Desayuno Español, Desayuno Francés, Desayuno Belga, Desayuno Turco, Desayuno Noruego
+- **bocadillos** (3/3): Bocadillo de atún, Bocadillo de pavo y queso, Bocadillo de queso y huevo
+- **croissants-salados** (5/8): Atún y Aguacate, Croque Monsieur, Pavo y Queso, Salmón y Huevas de Salmón, Pollo BBQ
+- **croissants-dulces** (7/8): Fresa y Crema, Chocolate y Avellanas, Pistacho, Oreo, Frutos Rojos y Almendras, Arándanos, Kinder
+- **tortillas** (4/5): Tortilla francesa, Tortilla de atún, Tortilla de pavo, Croque Madame
+- **pastella** (4/4): Pastella marisco / pollo, Briwat, Dulces árabes, Baklawa
+- **saludables** (8/8): Yogur con granola y frutas, Avena con frutas y miel, Panqueques de avena y plátano, Ensalada de frutas, Wraps de pavo y aguacate, Bagel de chocolate y plátano, Bagel de salmón ahumado y queso crema y brotes, Bagel de queso, pavo y huevo
+- **crepes** (9/9): Crepe Nutella, Crepe Plátano y Nutella, Crepe Fresa y Nutella, Crepe Plátano, Fresa y Nutella, Crepe Kinder Bueno, Crepe Chocolate, Crepe Dulce de Leche, Crepe de Lotus, Crepe Relleno con Helado
+- **gofres** (5/6): Gofre Nutella, Gofre Plátano y Nutella, Gofre Fresa y Nutella, Gofre con Helado, Gofre Nata y Chocolate
+- **pancakes** (5/5): Pancake Nutella, Pancake Miel y Almendras, Pancake con Helado, Pancake Fresa y Plátano, Pancakes Clásicos
+- **pasteleria** (4/5): Cheesecake, Pasteles a elegir, Medio polo, Bollería
+- **cafes** (11/11): Espresso, Doble espresso, Americano, Cortado, Café con leche, Cappuccino, Latte macchiato, Café bombón, Affogato, Café frappé, Café con leche vegetal o sin lactosa
+- **tes** (4/4): Té moruno, Té americano, Infusiones a elegir, Matcha latte
+- **zumos** (11/11): Zumo de naranja natural, Aguacate, Frambuesa, Mango, Papaya, Piña, Leche y almendras, Panaché, Fresa y plátano, Fresa, Plátano y manzana
+- **smoothies** (4/4): Smoothie de plátano y fresa, Smoothie de mango y coco, Smoothie de aguacate, miel y almendras, Smoothie de dátil y leche
+- **especial-casa** (5/5): Aguacate, banana y pistacho, Aguacate, almendras y miel, Aguacate, mango y anacardos, Zaazaa pequeño, Zaazaa grande
+- **copas** (8/8): Copa Mango, Copa Menta Chips, Copa Brownie, Banana Split, Copa Tropical, Copa Speculoos, Copa Dubái, Copa Frutos Rojos
+- **milkshakes** (1/1): Milkshake
+- **helados** (3/3): Cookie con helado, La berlina con helado, Bola de helado
+- **hamburguesas-tacos** (5/5): Hamburguesa de pollo, Hamburguesa de ternera, Taco de pollo, Taco de ternera, Taco mixto
+- **nuggets** (5/5): Nuggets de pollo, Fingers de pollo, Cuscús, Panini de atún, Panini de pollo / carne picada
+- **pizza** (4/4): Pizza margarita, Pizza de atún, Pizza carne picada, Pizza marisco
+- **cap-salon** (1/1): Cap Salón
+
 >RESUME HERE
-Tareas 1-23 hechas y los 3 arreglos posteriores (hook pre-bash con parser de cadenas, Cuscús sin descripción, barra compacta en móvil). 40 tests Playwright OK; Lighthouse móvil 100/100/100/100. `ENTREGA.md` actualizado.
-Siguiente (cuando Adam vuelva): abrir `/hooks` y confirmar los 4 hooks; seguir los pasos de ENTREGA.md para publicar; rellenar TikTok/dirección/horario/alérgenos cuando el local los dé.
+Fotos reales (9), QR de imprenta y ENTREGA.md hechos, commit local listo. Falta: confirmación de Adam para el push a main, comprobar https://cafeteriariomartil.github.io/ con Playwright a 375 px, y que Adam revise `fotos-local/revisar.html` (13 media + 8 baja) para meter más fotos reales.
+Después: quitar `noindex` en la entrega final; rellenar TikTok/dirección/horario/alérgenos cuando el local los dé.

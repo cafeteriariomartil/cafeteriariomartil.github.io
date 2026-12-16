@@ -1,0 +1,21 @@
+{
+ "productos": {
+  "croissants-dulces/Lotus": "img/croissants-dulces-lotus.webp",
+  "croissants-salados/Huevo y Queso": "img/croissants-salados-huevo-y-queso.webp",
+  "croissants-salados/Pavo y Huevo": "img/croissants-salados-pavo-y-huevo.webp",
+  "croissants-salados/Pollo y Mostaza": "img/croissants-salados-pollo-y-mostaza.webp",
+  "desayunos-marroquies/Desayuno Chamali": "img/desayunos-marroquies-desayuno-chamali.webp",
+  "desayunos-marroquies/Desayuno Maghribi": "img/desayunos-marroquies-desayuno-maghribi.webp",
+  "gofres/Gofre Plátano y Fresa": "img/gofres-gofre-platano-y-fresa.webp",
+  "pasteleria/Milhojas": "img/pasteleria-milhojas.webp",
+  "tortillas/Croque Monsieur": "img/tortillas-croque-monsieur.webp"
+ },
+ "categorias": {
+  "croissants-dulces": "img/croissants-dulces-lotus.webp",
+  "croissants-salados": "img/croissants-salados-huevo-y-queso.webp",
+  "desayunos-marroquies": "img/desayunos-marroquies-desayuno-chamali.webp",
+  "gofres": "img/gofres-gofre-platano-y-fresa.webp",
+  "pasteleria": "img/pasteleria-milhojas.webp",
+  "tortillas": "img/tortillas-croque-monsieur.webp"
+ }
+}

@@ -1,12 +1,12 @@
 # Entrega · Carta digital Río Martil
 
-Estado a 2026-12-13. Todo está en commits locales; no se ha hecho push ni se ha creado nada en GitHub.
+Estado a 2026-12-16. La carta está publicada en https://cafeteriariomartil.github.io/ (con `noindex` hasta la entrega final).
 
 ## Resultado
 - Web estática en `index.html` (HTML + CSS + JS vanilla, sin build). Todo el contenido sale de `data/carta.json` (24 categorías, 134 productos, sin tocar nombres ni precios) y `data/secciones.json` (5 secciones).
 - Portada con logo, lema e Instagram; navegación fija con sección activa; buscador (por nombre, categoría, descripción y opciones, sin tildes); chips, badges, "desde", notas de categoría, "Agotado"; leyenda de alérgenos preparada.
-- 77 fotos `.webp` ≤150 KB recortadas de tus PDFs (`scripts/extraer-fotos.py` + `scripts/recortes.json`, repetible).
-- QR (SVG + PNG 2400 px) y tarjeta A6 imprimible: `print/qr.svg`, `print/qr.png`, `print/tarjeta-mesa.pdf`.
+- 79 fotos `.webp` ≤150 KB: 9 son fotos reales del local (retocadas con la skill `editar-fotos`, listadas en `scripts/fotos-reales.json`, que `extraer-fotos.py` no pisa) y el resto son recortes de tus PDFs (`scripts/extraer-fotos.py` + `scripts/recortes.json`, repetible).
+- QR e imprenta en `print/`: `qr-rio-martil.svg` y `.png` (2400 px, corrección de errores H), `tarjeta-mesa-A6.pdf` y `hoja-A4-imprenta.pdf` (ver «Instrucciones para la imprenta»). Se regeneran con `npm run qr`.
 
 ## Evidencia
 | Comprobación | Resultado |
@@ -14,14 +14,21 @@ Estado a 2026-12-13. Todo está en commits locales; no se ha hecho push ni se ha
 | `node scripts/validar-carta.mjs` | OK: 24 categorías, 134 productos |
 | `npx playwright test` | 40 tests pasan (consola limpia, 24 categorías, 134 productos, 0 fotos rotas, buscador, nav, Agotado, info condicional, reduced-motion, sin desbordamiento horizontal, barra compacta en móvil con y sin reduced-motion, 20 casos del hook de `git push`) |
 | Lighthouse móvil (`npm run lighthouse`) | Performance 100 · Accessibility 100 · Best practices 100 · SEO 100 (LCP 0,8 s, CLS 0,005) |
-| QR | decodifica a `https://cafeteriariomartil.github.io/` |
+| QR | `node scripts/leer-qr.js` (jsQR) decodifica exactamente `https://cafeteriariomartil.github.io/` en el PNG, el SVG, la tarjeta A6 (PNG y PDF) y las 4 tarjetas de la hoja (PNG y PDF) |
 | Revisión de un subagente sin contexto (móvil + escritorio) | 15 hallazgos; corregidos los de gravedad alta y la mayoría de media/baja (ver abajo) |
 
 Capturas (en `entrega/`):
 - Móvil 375 px: ![móvil](entrega/movil-375.png)
 - Escritorio 1280 px: ![portada](entrega/escritorio-1280-portada.png) ![carta](entrega/escritorio-1280-carta.png)
 - Barra compacta en móvil (50 px, 6 % de la pantalla): ![barra](entrega/movil-barra-compacta.png)
-- Tarjeta de mesa: ![tarjeta](entrega/tarjeta-mesa.png)
+
+## Instrucciones para la imprenta
+- **Tarjeta de mesa**: `print/tarjeta-mesa-A6.pdf`, A6 vertical (105 × 148 mm), sin sangrado. Para impresión casera o en copistería.
+- **Hoja de imprenta**: `print/hoja-A4-imprenta.pdf`, 4 tarjetas A6 por hoja, con 3 mm de sangrado y marcas de corte. Es vectorial (texto y QR sin píxeles; el PNG de comprobación está a 300 ppp). Aviso: 4 A6 con sangrado y marcas **no caben en un A4** (hacen falta 240 × 326 mm), así que la hoja mide 240 × 326 mm y se imprime en SRA3 o A3. Si la imprenta pide A4 exacto, dile que imprima la tarjeta A6 suelta con sangrado propio, o pídeme una versión de 2 tarjetas.
+- **Papel recomendado**: cartulina mate de 300–350 g (el laminado mate se limpia mejor en mesa). Evita el brillo: refleja y dificulta leer el QR.
+- **Tamaño del QR**: no escalar por debajo de **3 × 3 cm** (en la tarjeta mide unos 5,6 × 5,6 cm con margen). No recortar la zona blanca alrededor del QR ni cambiar los colores (marrón oscuro sobre crema); con corrección de errores H aguanta arañazos y manchas pequeñas, pero no tamaños menores.
+- **Antes de imprimir toda la tirada**: pide una prueba, imprime una y escanéala con dos móviles distintos.
+- Archivos sueltos del QR (para otros usos): `print/qr-rio-martil.svg` (vectorial) y `print/qr-rio-martil.png`.
 
 ## Lo que tienes que hacer tú (GitHub Pages)
 1. Crea la organización gratuita `cafeteriariomartil` en GitHub.
@@ -34,7 +41,7 @@ Capturas (en `entrega/`):
    (El hook de este proyecto pedirá tu confirmación al hacer push a `main`.)
 4. En el repo: Settings → Pages → Build and deployment → Source: **GitHub Actions**.
 5. Pestaña Actions: espera a que termine "Publicar carta" (valida `carta.json` y publica solo la web).
-6. Abre https://cafeteriariomartil.github.io/ en el móvil y comprueba. Después imprime `print/tarjeta-mesa.pdf` (A6) y prueba el QR con otro móvil.
+6. Abre https://cafeteriariomartil.github.io/ en el móvil y comprueba. Después imprime `print/tarjeta-mesa-A6.pdf` y prueba el QR con otro móvil.
 7. Si `carta-original/Menu_Cafeteria_Martil_sin_margenes.pdf` (53 MB) da aviso al hacer push: es solo un aviso (el límite duro es 100 MB). Si prefieres no subirlo, avísame y lo sacamos del repo.
 
 Para cambiar la carta en el futuro: edita `data/carta.json`, haz commit y push; la web se republica sola.

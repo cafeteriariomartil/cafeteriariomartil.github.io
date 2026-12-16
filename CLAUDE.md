@@ -20,3 +20,7 @@
 - Los recortes se ajustan en `scripts/recortes.json`; evitar rótulos y marcas visibles en las fotos.
 - Barra fija: en móvil se compacta al bajar (clase `compacta` en `#barra`, ≤8 % de la altura) y se expande en scroll ≤4 px; no usar `min-height: var(--barra-h)` en ella.
 - Hook pre-bash: editar `.claude/hooks/pre-bash.py` y mantener `tests/hook-pre-bash.spec.js`.
+- Fotos reales del local: `scripts/fotos-reales.json` manda sobre `recortes.json` (`extraer-fotos.py` no las pisa). Originales en `fotos-local/` (no se versiona ni se toca). Edición con skill `editar-fotos` (preset comida, 4:3); blancos azulados con mesa de madera → `balance_blancos: 0` en `ajustes.json`.
+- Solo se usan fotos con confianza ALTA en `fotos-local/identificacion.csv`; las media/baja esperan a que Adam las confirme en `fotos-local/revisar.html`.
+- Imprenta: `npm run qr` genera `print/qr-rio-martil.{svg,png}`, `tarjeta-mesa-A6.pdf` y `hoja-A4-imprenta.pdf`. Comprobar con `node scripts/leer-qr.js <png...>` (jsQR). El QR no baja de 3 × 3 cm.
+- `index.html` lleva `<meta name="robots" content="noindex">` hasta la entrega final (Lighthouse SEO baja a 63 por eso; Performance y Accessibility deben seguir ≥95).

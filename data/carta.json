@@ -330,7 +330,7 @@
           "nombre": "Croque Monsieur",
           "precio": 5.0,
           "disponible": true,
-          "img": "img/cat-tortillas.webp",
+          "img": "img/tortillas-croque-monsieur.webp",
           "alergenos": []
         }
       ]
@@ -557,7 +557,7 @@
           "descripcion": "Plátano, fresa, Nutella.",
           "nombre_ca": "Gofre Plàtan i Maduixa",
           "disponible": true,
-          "img": "img/cat-gofres.webp",
+          "img": "img/gofres-gofre-platano-y-fresa.webp",
           "alergenos": []
         },
         {

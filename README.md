@@ -12,7 +12,7 @@ npm run validar          # comprueba que carta.json cumple el esquema
 npm run serve            # http://localhost:8123/
 npm test                 # tests de Playwright (+ capturas en /screenshots)
 npm run lighthouse       # Lighthouse móvil
-npm run qr               # regenera print/qr.svg, print/qr.png y la tarjeta A6
+npm run qr               # regenera print/qr-rio-martil.{svg,png}, la tarjeta A6 y la hoja de imprenta
 ```
 
 ## Fotos

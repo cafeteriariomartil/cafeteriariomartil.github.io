@@ -1,7 +1,7 @@
-# SNAPSHOT (2026-12-13)
+# SNAPSHOT (2026-12-16)
 
 ## Estado
-Tareas 1-23 hechas + 3 arreglos (hook, Cuscús, barra compacta). Web completa, QR, Lighthouse 100/100/100/100, ENTREGA.md. Pendiente: publicar (lo hace Adam) y datos del local.
+Tareas 1-27 hechas. Web publicada en GitHub Pages (con `noindex`; falta subir el commit de 2026-12-16 con 9 fotos reales y QR de imprenta, pendiente de confirmación de Adam). Lighthouse móvil: Performance 100, Accesibilidad 100 (SEO 63 por el `noindex`, a propósito). Pendiente: confirmar fotos dudosas en `fotos-local/revisar.html` y datos del local.
 
 ## Archivos
 - `data/carta.json`: fuente de verdad (24 categorías, 134 productos).
@@ -9,12 +9,13 @@ Tareas 1-23 hechas + 3 arreglos (hook, Cuscús, barra compacta). Web completa, Q
 - `.claude/skills/`: `design-taste-frontend`, `emil-design-eng`, `impeccable` (copiadas de xbuyer-web), `verificar` (vacía, tarea 8).
 - `tests/carta.spec.js`, `playwright.config.js`: test E2E (servidor en :8123).
 - `.venv/` + `requirements.txt`: PyMuPDF, Pillow.
-- `scripts/validar-carta.mjs`, `scripts/recortes.json`, `scripts/extraer-fotos.py`; `img/` (77 .webp, `cat-*` = foto de categoría).
+- `scripts/validar-carta.mjs`, `scripts/recortes.json`, `scripts/extraer-fotos.py`; `img/` (79 .webp: 9 fotos reales del local + recortes del PDF; `cat-*` = foto de categoría).
 - `.claude/settings.json` + `.claude/hooks/*`: PostToolUse (carta.json), PreToolUse (`pre-bash.sh` → `pre-bash.py`: `git push` en cualquier segmento de la cadena, fuera de comillas), Stop (tests), SessionStart compact.
 - `index.html` (carcasa sin texto de producto), `css/estilos.css`, `css/fonts/*.woff2`, `js/app.js` (un solo archivo: render, buscador, nav activa), `data/secciones.json` (agrupación en 5 secciones).
 - `scripts/servidor.mjs`: servidor estático (puerto 8123).
 - `tests/`: `carta.spec.js` (carga + capturas + fotos sin romper), `funciones.spec.js` (precios, chips, badges, Agotado, buscador, nav, info, reduced-motion, barra compacta móvil), `imagenes.spec.js`, `hook-pre-bash.spec.js` (20 casos del hook). Total 40 tests.
-- `scripts/qr.js` → `print/qr.svg`, `print/qr.png` (2400 px), `print/tarjeta-mesa.{html,pdf,png}` (A6). `scripts/lighthouse.mjs` (`npm run lighthouse`).
+- `scripts/qr.js` (`npm run qr`) → `print/qr-rio-martil.{svg,png}` (ECC H, 2400 px), `print/tarjeta-mesa-A6.{html,pdf,png}`, `print/hoja-A4-imprenta.{html,pdf,png}` (4×A6, sangrado 3 mm, marcas; hoja de 240×326 mm). `scripts/leer-qr.js` comprueba con jsQR que el QR decodifica la URL exacta.
+- Fotos reales: `scripts/fotos-reales.json` (producto→img y categoría→img; `extraer-fotos.py` no las pisa). Originales en `fotos-local/` (ignorado por git; `identificacion.csv`, `revisar.html`). Masters editados en `~/Fotos-clientes/rio-martil/` (skill `editar-fotos`). `scripts/lighthouse.mjs` (`npm run lighthouse`).
 
 ## Esquema de carta.json
 `info{nombre, subtitulo, lema, lema_ca, valores, moneda, instagram, tiktok, direccion, telefono, whatsapp, horario}` +

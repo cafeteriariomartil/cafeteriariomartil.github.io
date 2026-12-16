@@ -59,14 +59,19 @@ def main():
         guardar_webp(im.crop((round(x0 * fx), round(y0 * fy), round(x1 * fx), round(y1 * fy))), RAIZ / destino)
         return destino
 
+    reales = json.loads((RAIZ / "scripts/fotos-reales.json").read_text())  # fotos del local: no se pisan con las del PDF
     hechas = {}
     for c in carta["categorias"]:
         ref_cat = cfg["categorias"].get(c["id"])
+        if ref_cat and c["id"] in reales["categorias"]:
+            hechas[("cat", c["id"])] = f"img/cat-{c['id']}.webp"
         if ref_cat and ("cat", c["id"]) not in hechas:
             hechas[("cat", c["id"])] = recorte(ref_cat, f"img/cat-{c['id']}.webp")
         for p in c["productos"]:
             ref = cfg["productos"].get(f"{c['id']}/{p['nombre']}")
-            if ref:
+            if f"{c['id']}/{p['nombre']}" in reales["productos"]:
+                p["img"] = reales["productos"][f"{c['id']}/{p['nombre']}"]
+            elif ref:
                 p["img"] = recorte(ref, f"img/{c['id']}-{slug(p['nombre'])}.webp")
             elif ref_cat:
                 p["img"] = hechas[("cat", c["id"])]
