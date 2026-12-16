@@ -116,10 +116,16 @@ test('fotos solo en los huecos: banner por categoría con foto principal y minia
   const banners = carta.categorias.reduce((n, c) => n + (c.img ? 1 : 0) + (c.img_extra || []).length, 0);
   await expect(page.locator('.producto .foto')).toHaveCount(conFoto);
   await expect(page.locator('.banner')).toHaveCount(banners);
-  // fotos verticales (crepes, helados): banner 3:4 entero, con tamaño reservado desde el principio
-  const verticales = carta.categorias.filter((c) => c.img_vertical).map((c) => c.id);
-  expect(verticales.sort()).toEqual(['crepes', 'helados']);
-  for (const id of verticales) await expect(page.locator(`[data-categoria="${id}"] .banner.vertical`)).toHaveAttribute('height', '640');
+  // ninguna foto se recorta: cada banner y cada miniatura se ve con la proporción de su recorte (img_ratio)
+  await page.evaluate(() => document.querySelectorAll('img[loading=lazy]').forEach((i) => { i.loading = 'eager'; }));
+  await page.waitForFunction(() => [...document.images].every((i) => i.complete));
+  const desv = await page.evaluate(() => [...document.querySelectorAll('.banner, .foto')].map((i) => {
+    const r = i.getBoundingClientRect();
+    const nat = i.naturalWidth / i.naturalHeight;
+    const esperado = i.classList.contains('banner') ? Math.min(2.7, Math.max(0.75, nat)) : Math.min(1.5, Math.max(0.75, nat));
+    return { src: i.getAttribute('src'), dif: Math.abs(r.width / r.height - esperado) };
+  }).filter((x) => x.dif > 0.05));
+  expect(desv).toEqual([]);
 });
 
 test.describe('barra fija en móvil', () => {

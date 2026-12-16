@@ -80,9 +80,13 @@
     if (esFoto(p)) {
       var img = el('img', 'foto');
       img.alt = '';
-      img.width = 88; img.height = 88;
+      // la miniatura tiene la proporción del recorte (entre 3:4 y 3:2), así la comida no se corta
+      var r = Math.min(1.5, Math.max(0.75, p.img_ratio || 1));
+      img.style.aspectRatio = String(r);
+      img.width = 88; img.height = Math.round(88 / r);
       img.loading = 'lazy';
       img.decoding = 'async';
+      if (p.img_pos) img.style.objectPosition = p.img_pos;
       img.src = p.img;
       li.appendChild(img);
     }
@@ -124,12 +128,15 @@
     [c.img].concat(c.img_extra || []).filter(Boolean).forEach(function (src, i) {
       var b = el('img', 'banner');
       b.alt = '';
-      // foto vertical (img_vertical): se muestra entera en 3:4 en vez de una franja 16:9; el tamaño se conoce de antemano (sin saltos de layout)
-      var vertical = c.img_vertical && i === 0;
-      if (vertical) b.classList.add('vertical');
-      b.width = vertical ? 480 : 640; b.height = vertical ? 640 : 360;
+      // el banner tiene la proporción del recorte (img_ratio): la comida nunca se corta; las verticales se limitan en altura
+      var r = Math.min(2.7, Math.max(0.75, (i === 0 ? c.img_ratio : (c.img_extra_ratio || [])[i - 1]) || 16 / 9));
+      b.style.aspectRatio = String(r);
+      b.style.setProperty('--r', String(r));
+      if (r < 1.2) b.classList.add('alto');
+      b.width = Math.round(480 * Math.max(r, 1)); b.height = Math.round(b.width / r);
       b.loading = 'lazy';
       b.decoding = 'async';
+      if (c.img_pos && i === 0) b.style.objectPosition = c.img_pos;
       b.src = src;
       s.appendChild(b);
     });

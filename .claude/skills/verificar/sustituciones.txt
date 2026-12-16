@@ -1,0 +1,10 @@
+# Expects eliminados de tests/ que están justificados (línea exacta, sin espacios iniciales).
+# Una línea por expect. Solo se admiten sustituciones documentadas en BACKLOG.md; cualquier otro expect eliminado sigue marcando FALLOS.
+#
+# 2026-12-16 · tests/funciones.spec.js, test «fotos solo en los huecos…»
+# Sustituido: comprobar que solo crepes y helados tienen `.banner.vertical` (img_vertical) y que miden height=640.
+# Por: comprobar que TODO `.banner` y `.foto` (todas las categorías y productos con foto) se muestra con la proporción de su
+# recorte (img_ratio, tolerancia 0,05), con las imágenes ya cargadas. Cubre lo mismo (las verticales conservan 3:4) y más
+# (cualquier foto, no solo dos categorías; también las miniaturas). img_vertical ya no existe.
+expect(verticales.sort()).toEqual(['crepes', 'helados']);
+for (const id of verticales) await expect(page.locator(`[data-categoria="${id}"] .banner.vertical`)).toHaveAttribute('height', '640');

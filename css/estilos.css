@@ -94,7 +94,7 @@ h1,h2,h3,h4,p{margin:0}
 .productos{margin-top:.8rem;display:grid;gap:.15rem 1.5rem}
 @media (min-width:760px){.productos{grid-template-columns:1fr 1fr}}
 .producto{display:grid;grid-template-columns:5.5rem 1fr auto;gap:.2rem .85rem;align-items:start;padding:.85rem 0;border-bottom:1px dotted var(--oro)}
-.foto{width:5.5rem;height:5.5rem;object-fit:cover;border-radius:10px;border:1px solid var(--oro);background:var(--pergamino-2);box-shadow:0 2px 6px rgba(58,34,18,.2)}
+.foto{width:5.5rem;height:auto;aspect-ratio:1;object-fit:cover;border-radius:10px;border:1px solid var(--oro);background:var(--pergamino-2);box-shadow:0 2px 6px rgba(58,34,18,.2)}
 .cuerpo{min-width:0}
 .nombre{font:700 1.02rem/1.25 var(--titulo)}
 .nombre-ca{font-style:italic;color:var(--choco-2);font-size:.95rem;line-height:1.3}
@@ -108,8 +108,8 @@ h1,h2,h3,h4,p{margin:0}
 .alergenos{display:flex;flex-wrap:wrap;gap:.25rem;margin-top:.4rem}
 .alergenos li{padding:0 .45rem;border:1px solid var(--choco-2);border-radius:4px;font-size:.7rem}
 .producto.sin-foto{grid-template-columns:1fr auto}
-.banner{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:230px;object-fit:cover;margin:1rem 0 .2rem;border-radius:12px;border:1px solid var(--oro);box-shadow:0 2px 8px rgba(58,34,18,.22);background:var(--pergamino-2)}
-.banner.vertical{aspect-ratio:3/4;width:auto;height:min(24rem,65vh);max-height:none;max-width:100%;margin-inline:auto;object-fit:contain}
+.banner{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:1rem 0 .2rem;border-radius:12px;border:1px solid var(--oro);box-shadow:0 2px 8px rgba(58,34,18,.22);background:var(--pergamino-2)}
+.banner.alto{width:min(100%,calc(min(20rem,60vh) * var(--r)));margin-inline:auto}
 .buscador input::-webkit-search-cancel-button{filter:sepia(1) saturate(2) brightness(.45)}
 .producto.es-agotado .foto{filter:grayscale(.85);opacity:.7}
 .producto.es-agotado .nombre,.producto.es-agotado .precio{opacity:.65}

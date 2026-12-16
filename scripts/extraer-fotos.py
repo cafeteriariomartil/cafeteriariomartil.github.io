@@ -3,10 +3,10 @@
 y sincroniza `img` de data/carta.json con ese archivo.
 
 Uso: .venv/bin/python scripts/extraer-fotos.py
-- Los huecos con foto_actual "real" (foto del local) no se tocan.
+- Los huecos con foto_actual "real" (foto del local) no se tocan. `img_pos` (object-position) sale de data/foco-fotos.json: «las fotos se encuadran por la caja de la comida».
 - Las cajas de recorte están en scripts/recortes.json, por id de hueco.
 - Solo las categorías con hueco principal llevan `img` (y `img_extra` si tienen más de uno; `img_vertical` si el hueco es `vertical`: el banner se muestra entero en 3:4);
-  solo los productos con hueco propio llevan `img`. El resto no lleva foto.
+  solo los productos con hueco propio llevan `img` (+ `img_ratio`, y `img_pos` si hay caja en foco-fotos.json). El resto no lleva foto.
 """
 import io, json, re, unicodedata
 from pathlib import Path
@@ -43,6 +43,12 @@ def guardar_webp(im, ruta):
     ruta.write_bytes(buf.getvalue())
 
 
+def ratio(img):
+    """Proporción ancho/alto del recorte final: la web muestra cada foto entera (sin recortar la comida)."""
+    with Image.open(RAIZ / img) as im:
+        return round(im.width / im.height, 2)
+
+
 def main():
     cfg = json.loads((RAIZ / "scripts/recortes.json").read_text())
     huecos = json.loads((RAIZ / "data/huecos-foto.json").read_text())["huecos"]
@@ -68,39 +74,49 @@ def main():
         elif h["foto_actual"] == "PDF":
             recorte(cfg["huecos"][h["id"]], h["img"])
 
-    por_cat, por_prod, verticales = {}, {}, set()
+    focos = {f["hueco"]: f for f in json.loads((RAIZ / "data/foco-fotos.json").read_text())["fotos"]}
+    pos = lambda hid: "%g%% %g%%" % tuple(focos[hid]["centro_en_recorte_pct"]) if hid in focos else None
+    por_cat, por_prod, pos_cat, pos_prod = {}, {}, {}, {}
     for h in huecos:
         if h["tipo"] == "principal":
             for c in [h["categoria"], *h.get("categorias_extra", [])]:
                 por_cat.setdefault(c, []).append(h["img"])
-            if h.get("vertical"):
-                verticales.add(h["categoria"])
+            if pos(h["id"]):
+                for c in [h["categoria"], *h.get("categorias_extra", [])]:
+                    pos_cat[c] = pos(h["id"])
         elif h["foto_actual"] != "vacía":
             por_prod[(h["categoria"], h["producto"])] = h["img"]
+            if pos(h["id"]):
+                pos_prod[(h["categoria"], h["producto"])] = pos(h["id"])
 
     nuevas = []
     for c in carta["categorias"]:
         d = {}
         for k, v in c.items():
-            if k in ("img", "img_extra", "img_vertical"):
+            if k in ("img", "img_extra", "img_ratio", "img_pos", "img_vertical", "img_extra_ratio"):
                 continue
             d[k] = v
             if k == "subtitulo" or (k == "nombre" and "subtitulo" not in c):
                 fotos = por_cat.get(c["id"], [])
                 if fotos:
                     d["img"] = fotos[0]
-                if c["id"] in verticales:
-                    d["img_vertical"] = True
+                    d["img_ratio"] = ratio(fotos[0])
+                if c["id"] in pos_cat:
+                    d["img_pos"] = pos_cat[c["id"]]
                 if len(fotos) > 1:
                     d["img_extra"] = fotos[1:]
+                    d["img_extra_ratio"] = [ratio(f) for f in fotos[1:]]
         prods = []
         for p in c["productos"]:
             q = {}
             for k, v in p.items():
-                if k == "img":
+                if k in ("img", "img_pos", "img_ratio"):
                     continue
                 if k == "alergenos" and (c["id"], p["nombre"]) in por_prod:
                     q["img"] = por_prod[(c["id"], p["nombre"])]
+                    q["img_ratio"] = ratio(q["img"])
+                    if (c["id"], p["nombre"]) in pos_prod:
+                        q["img_pos"] = pos_prod[(c["id"], p["nombre"])]
                 q[k] = v
             prods.append(q)
         d["productos"] = prods

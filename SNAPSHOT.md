@@ -9,7 +9,7 @@ Tareas 1-27 hechas. Web publicada en GitHub Pages (con `noindex`) con las 9 foto
 - `.claude/skills/`: `design-taste-frontend`, `emil-design-eng`, `impeccable` (copiadas de xbuyer-web), `verificar` (vacía, tarea 8).
 - `tests/carta.spec.js`, `playwright.config.js`: test E2E (servidor en :8123).
 - `.venv/` + `requirements.txt`: PyMuPDF, Pillow.
-- `scripts/validar-carta.mjs`, `scripts/recortes.json`, `scripts/extraer-fotos.py`; `img/` (67 .webp, una por hueco: 24 reales del local + recortes del PDF; `cat-*` = foto principal de categoría).
+- `scripts/validar-carta.mjs`, `scripts/recortes.json`, `scripts/extraer-fotos.py`; `img/` (67 .webp, una por hueco: 23 reales del local + recortes del PDF; `cat-*` = foto principal de categoría).
 - `.claude/settings.json` + `.claude/hooks/*`: PostToolUse (carta.json), PreToolUse (`pre-bash.sh` → `pre-bash.py`: `git push` en cualquier segmento de la cadena, fuera de comillas), Stop (tests), SessionStart compact.
 - `index.html` (carcasa sin texto de producto), `css/estilos.css`, `css/fonts/*.woff2`, `js/app.js` (un solo archivo: render, buscador, nav activa), `data/secciones.json` (agrupación en 5 secciones).
 - `scripts/servidor.mjs`: servidor estático (puerto 8123).
@@ -26,4 +26,6 @@ GitHub Pages, repo `cafeteriariomartil.github.io` en la org `cafeteriariomartil`
 
 ## Otros
 - `entrega/`: capturas para ENTREGA.md. `ENTREGA.md`: resumen, pendientes y pasos de Pages. `.github/workflows/pages.yml`: despliegue (solo index.html, css, js, data, img).
+- `/qr`: `qr/index.html` (+ png/svg/pdf) la genera `npm run qr`; noindex; Pages la copia con `cp -r … qr`.
+- Encuadre: `data/foco-fotos.json` (caja de comida por foto real) → recorte con editar-fotos; `img_ratio` (proporción del recorte) e `img_pos` (object-position) en `carta.json`; `scripts/foco-html.py` → `fotos-local/foco.html`.
 - Categorías sin foto propia: `img` apunta a `img/cat-<id>.webp` y la web las muestra como banner único (no miniaturas).

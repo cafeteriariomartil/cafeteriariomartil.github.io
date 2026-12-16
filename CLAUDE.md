@@ -16,7 +16,7 @@
 - Animaciones solo en lo poco frecuente, con `ease-out` y respetando `prefers-reduced-motion`.
 - Nunca usar `python -m http.server` en tests: usar `scripts/servidor.mjs`.
 - QR y tarjeta: `npm run qr` (URL por defecto https://cafeteriariomartil.github.io/). Lighthouse: `npm run lighthouse` (debe dar ≥95 en Performance y Accessibility).
-- Fotos solo en los huecos de `data/huecos-foto.json` (14 principales + 53 de producto = 67; la carta impresa no tiene 68): la categoría con hueco principal lleva `img` (+ `img_extra`, y `img_vertical` si la foto es vertical: banner 3:4 entero) y se muestra como banner; solo los 53 productos con hueco propio llevan `img` (miniatura). El resto de productos no lleva `img`: sin placeholder ni recorte.
+- Fotos solo en los huecos de `data/huecos-foto.json` (14 principales + 53 de producto = 67; la carta impresa no tiene 68): la categoría con hueco principal lleva `img` (+ `img_extra`, `img_ratio`, `img_pos`) y se muestra como banner; solo los 53 productos con hueco propio llevan `img` (+ `img_ratio`, `img_pos`; miniatura). El resto de productos no lleva `img`: sin placeholder ni recorte.
 - Los recortes se ajustan en `scripts/recortes.json` (por id de hueco); evitar rótulos y marcas visibles en las fotos.
 - Barra fija: en móvil se compacta al bajar (clase `compacta` en `#barra`, ≤8 % de la altura) y se expande en scroll ≤4 px; no usar `min-height: var(--barra-h)` en ella.
 - Hook pre-bash: editar `.claude/hooks/pre-bash.py` y mantener `tests/hook-pre-bash.spec.js`.
@@ -24,3 +24,5 @@
 - Solo se usan fotos con confianza ALTA en `fotos-local/identificacion.csv`; `fotos-local/revisar.html` (formulario por huecos) es donde Adam asigna cada foto a un hueco.
 - Imprenta: `npm run qr` genera `print/qr-rio-martil.{svg,png}`, `tarjeta-mesa-A6.pdf` y `hoja-A4-imprenta.pdf`. Comprobar con `node scripts/leer-qr.js <png...>` (jsQR). El QR no baja de 3 × 3 cm.
 - `index.html` lleva `<meta name="robots" content="noindex">` hasta la entrega final (Lighthouse SEO baja a 63 por eso; Performance y Accessibility deben seguir ≥95).
+- Las fotos se encuadran por la caja de la comida en `data/foco-fotos.json` (caja 0–1 sobre el original, centro, zoom, nota). Recorte con `editar-fotos` (`foco` = centro, `zoom` para que la comida ocupe ~60–75 %); la web usa `img_ratio` (banner y miniatura con la proporción del recorte, nunca se recorta la comida) e `img_pos` (object-position). `.venv/bin/python scripts/foco-html.py` genera `fotos-local/foco.html` para revisar. No hay `img_vertical`.
+- Página `/qr` (`qr/index.html`, la genera `npm run qr` junto con los archivos de descarga): noindex, sin enlace desde la carta; `tests/qr.spec.js` comprueba que el QR decodifica la URL exacta.

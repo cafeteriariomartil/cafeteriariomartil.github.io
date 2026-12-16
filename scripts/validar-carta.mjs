@@ -7,6 +7,8 @@ const err = (donde, msg) => errores.push(`${donde}: ${msg}`);
 const esTexto = (v) => typeof v === 'string' && v.trim() !== '';
 const RAIZ = new URL('../', import.meta.url).pathname;
 const esImg = (v) => typeof v === 'string' && /^img\/[a-z0-9-]+\.webp$/.test(v);
+const esRatio = (v) => typeof v === 'number' && v >= 0.3 && v <= 4;
+const esPos = (v) => typeof v === 'string' && /^\d{1,3}(\.\d)?% \d{1,3}(\.\d)?%$/.test(v);
 const esNum = (v) => typeof v === 'number' && Number.isFinite(v) && v >= 0;
 
 let d;
@@ -36,7 +38,9 @@ for (const [i, c] of (d.categorias || []).entries()) {
   }
   if ('img' in c && !esImg(c.img)) err(dc, 'img debe ser img/<nombre>.webp');
   if ('img_extra' in c && (!('img' in c) || !Array.isArray(c.img_extra) || !c.img_extra.every(esImg))) err(dc, 'img_extra debe ser array de img/<nombre>.webp y requiere img');
-  if ('img_vertical' in c && (c.img_vertical !== true || !('img' in c))) err(dc, 'img_vertical debe ser true y requiere img');
+  if ('img_extra_ratio' in c && (!Array.isArray(c.img_extra_ratio) || !Array.isArray(c.img_extra) || c.img_extra_ratio.length !== c.img_extra.length || !c.img_extra_ratio.every(esRatio))) err(dc, 'img_extra_ratio debe tener un número por cada img_extra');
+  if ('img_pos' in c && (!esPos(c.img_pos) || !('img' in c))) err(dc, 'img_pos debe ser "x% y%" y requiere img');
+  if ('img_ratio' in c && (!esRatio(c.img_ratio) || !('img' in c))) err(dc, 'img_ratio debe ser un número (ancho/alto) y requiere img');
   for (const f of [c.img, ...(c.img_extra || [])]) if (esImg(f) && !existsSync(RAIZ + f)) err(dc, `no existe ${f}`);
   if (!Array.isArray(c.productos) || c.productos.length === 0) { err(dc, 'productos debe ser array no vacío'); continue; }
   for (const [j, p] of c.productos.entries()) {
@@ -47,6 +51,8 @@ for (const [i, c] of (d.categorias || []).entries()) {
     if ('desde' in p && typeof p.desde !== 'boolean') err(dp, 'desde debe ser booleano');
     if (typeof p.disponible !== 'boolean') err(dp, 'disponible debe ser booleano');
     if ('img' in p && !esImg(p.img)) err(dp, 'img (solo si tiene foto propia) debe ser img/<nombre>.webp');
+    if ('img_ratio' in p && (!esRatio(p.img_ratio) || !('img' in p))) err(dp, 'img_ratio debe ser un número (ancho/alto) y requiere img');
+    if ('img_pos' in p && (!esPos(p.img_pos) || !('img' in p))) err(dp, 'img_pos debe ser "x% y%" y requiere img');
     if (esImg(p.img) && !existsSync(RAIZ + p.img)) err(dp, `no existe ${p.img}`);
     if (!Array.isArray(p.alergenos) || !p.alergenos.every(esTexto)) err(dp, 'alergenos debe ser array de textos');
     for (const k of ['opciones', 'etiquetas']) if (k in p && (!Array.isArray(p[k]) || !p[k].every(esTexto))) err(dp, `${k} debe ser array de textos`);
@@ -57,7 +63,7 @@ for (const [i, c] of (d.categorias || []).entries()) {
 try {
   const hu = JSON.parse(readFileSync(new URL('../data/huecos-foto.json', import.meta.url).pathname, 'utf8')).huecos;
   const idsH = new Set();
-  const fotosCat = {}, fotosProd = {}, vert = new Set();
+  const fotosCat = {}, fotosProd = {};
   for (const h of hu) {
     if (idsH.has(h.id)) err(`hueco ${h.id}`, 'id duplicado'); idsH.add(h.id);
     if (!['principal', 'producto'].includes(h.tipo)) err(`hueco ${h.id}`, 'tipo debe ser principal o producto');
@@ -65,7 +71,6 @@ try {
     const cat = d.categorias.find((c) => c.id === h.categoria);
     if (!cat) { err(`hueco ${h.id}`, `categoría ${h.categoria} no existe`); continue; }
     if (h.foto_actual === 'vacía') continue;
-    if (h.tipo === 'principal' && h.vertical) vert.add(h.categoria);
     if (h.tipo === 'principal') for (const c of [h.categoria, ...(h.categorias_extra || [])]) (fotosCat[c] ||= []).push(h.img);
     else {
       if (!cat.productos.some((p) => p.nombre === h.producto)) err(`hueco ${h.id}`, `producto ${h.producto} no existe`);
@@ -76,7 +81,8 @@ try {
     const esp = fotosCat[c.id] || [];
     const real = [c.img, ...(c.img_extra || [])].filter(Boolean);
     if (JSON.stringify(esp) !== JSON.stringify(real)) err(`categoría ${c.id}`, `fotos ${JSON.stringify(real)} no coinciden con huecos-foto.json ${JSON.stringify(esp)}`);
-    if (!!c.img_vertical !== vert.has(c.id)) err(`categoría ${c.id}`, 'img_vertical no coincide con huecos-foto.json');
+    if (!!c.img && !c.img_ratio) err(`categoría ${c.id}`, 'falta img_ratio (ejecuta extraer-fotos.py)');
+    for (const p of c.productos) if (p.img && !p.img_ratio) err(`${c.id}/${p.nombre}`, 'falta img_ratio (ejecuta extraer-fotos.py)');
     for (const p of c.productos) if ((p.img || undefined) !== fotosProd[`${c.id}/${p.nombre}`]) err(`${c.id}/${p.nombre}`, 'img no coincide con huecos-foto.json (solo los huecos de producto llevan foto)');
   }
 } catch (e) { err('data/huecos-foto.json', e.message); }

@@ -1,0 +1,764 @@
+{
+ "comentario": "Caja de la comida (x0,y0,x1,y1 en 0–1 sobre la foto original) y centro de cada foto real. editar-fotos recorta con foco=centro y el zoom que deja la comida en ~60–75 % del encuadre. centro_en_recorte_pct alimenta object-position en la web (img_pos). Las fotos que no cabe centrar llevan ⚠ en la nota.",
+ "fotos": [
+  {
+   "archivo": "77fa9ab7-b583-47c6-8db7-f7788544baf8.JPG",
+   "hueco": "principal-pastella",
+   "img": "img/cat-pastella.webp",
+   "caja": [
+    0.1,
+    0.17,
+    0.73,
+    0.65
+   ],
+   "centro": [
+    0.415,
+    0.41
+   ],
+   "aspecto": "16:9",
+   "zoom": 1.219,
+   "ventana": [
+    0.005,
+    0.0,
+    0.825,
+    0.82
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 77,
+   "nota": "Las tres piezas de baklawa; la tabla y el fondo quedan fuera.",
+   "recorte_px": [
+    960,
+    540
+   ]
+  },
+  {
+   "archivo": "646e96d1-877a-436e-9101-0dbf41c77239.JPG",
+   "hueco": "principal-tortillas",
+   "img": "img/cat-tortillas.webp",
+   "caja": [
+    0.17,
+    0.24,
+    0.76,
+    0.7
+   ],
+   "centro": [
+    0.465,
+    0.47
+   ],
+   "aspecto": "4:3",
+   "zoom": 1.075,
+   "ventana": [
+    0.0,
+    0.169,
+    0.93,
+    0.771
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 77,
+   "nota": "La tostada gratinada; la rúcula y los tomates son guarnición.",
+   "recorte_px": [
+    960,
+    720
+   ]
+  },
+  {
+   "archivo": "140c0d49-c097-4ae6-b582-cc5f6b8b815d.JPG",
+   "hueco": "principal-crepes",
+   "img": "img/cat-crepes.webp",
+   "caja": [
+    0.2,
+    0.27,
+    0.88,
+    0.86
+   ],
+   "centro": [
+    0.54,
+    0.565
+   ],
+   "aspecto": "3:4",
+   "zoom": 1.149,
+   "ventana": [
+    0.105,
+    0.13,
+    0.975,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 78,
+   "nota": "Crepe con las dos fresas con nata; los zigzags de dulce de leche quedan fuera. ⚠ ocupa 78 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    720,
+    960
+   ]
+  },
+  {
+   "archivo": "98469064-59fc-467f-8ed0-167b52f2b99d.JPG",
+   "hueco": "principal-gofres",
+   "img": "img/cat-gofres.webp",
+   "caja": [
+    0.27,
+    0.28,
+    0.76,
+    0.72
+   ],
+   "centro": [
+    0.515,
+    0.5
+   ],
+   "aspecto": "4:3",
+   "zoom": 1.031,
+   "ventana": [
+    0.03,
+    0.209,
+    1.0,
+    0.791
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 76,
+   "nota": "El gofre con fruta; la pizarra y el vaso del fondo quedan fuera.",
+   "recorte_px": [
+    960,
+    720
+   ]
+  },
+  {
+   "archivo": "65118a63-d3c2-45ee-ad84-3269dfa71541.JPG",
+   "hueco": "principal-zumos-smoothies",
+   "img": "img/cat-zumos-smoothies.webp",
+   "caja": [
+    0.25,
+    0.18,
+    0.69,
+    0.87
+   ],
+   "centro": [
+    0.47,
+    0.525
+   ],
+   "aspecto": "4:3",
+   "zoom": 1.053,
+   "ventana": [
+    0.114,
+    0.05,
+    0.826,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 73,
+   "nota": "Contenido de los dos vasos con la fresa y el limón de adorno, no el vaso vacío ni la barra.",
+   "recorte_px": [
+    960,
+    720
+   ]
+  },
+  {
+   "archivo": "8cadad4a-caa2-4af2-837f-493a4dafc22f.JPG",
+   "hueco": "principal-helados-bolas",
+   "img": "img/cat-helados-bolas.webp",
+   "caja": [
+    0.18,
+    0.1,
+    0.88,
+    0.66
+   ],
+   "centro": [
+    0.53,
+    0.38
+   ],
+   "aspecto": "3:4",
+   "zoom": 1.064,
+   "ventana": [
+    0.06,
+    0.027,
+    1.0,
+    0.733
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 79,
+   "nota": "Helado, nata y barquillo; la copa vacía, el plato y la servilleta quedan fuera. ⚠ ocupa 79 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    720,
+    960
+   ]
+  },
+  {
+   "archivo": "4c31a8de-9c49-4647-9024-dc449febbb95.JPG",
+   "hueco": "producto-desayunos-marroquies-desayuno-chamali",
+   "img": "img/desayunos-marroquies-desayuno-chamali.webp",
+   "caja": [
+    0.05,
+    0.06,
+    0.94,
+    0.93
+   ],
+   "centro": [
+    0.495,
+    0.495
+   ],
+   "aspecto": "3:2",
+   "zoom": 1.01,
+   "ventana": [
+    0.0,
+    0.011,
+    0.99,
+    0.979
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 90,
+   "nota": "La comida ocupa casi todo el plato: no hay margen para más zoom. ⚠ ocupa 90 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    960,
+    640
+   ]
+  },
+  {
+   "archivo": "3dcc4b51-7602-436c-afbc-0fad30d2249e.JPG",
+   "hueco": "producto-desayunos-marroquies-desayuno-maghribi",
+   "img": "img/desayunos-marroquies-desayuno-maghribi.webp",
+   "caja": [
+    0.09,
+    0.05,
+    0.9,
+    0.93
+   ],
+   "centro": [
+    0.495,
+    0.49
+   ],
+   "aspecto": "original",
+   "zoom": 1.02,
+   "ventana": [
+    0.005,
+    0.0,
+    0.985,
+    0.98
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 90,
+   "nota": "Todo el contenido del plato (panes, platitos, miel); ocupa casi todo el plato. ⚠ ocupa 90 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    960,
+    540
+   ]
+  },
+  {
+   "archivo": "399ab632-ee66-4b48-b887-c1454c4baf28.JPG",
+   "hueco": "producto-desayunos-internacionales-desayuno-turco",
+   "img": "img/desayunos-internacionales-desayuno-turco.webp",
+   "caja": [
+    0.0,
+    0.13,
+    1.0,
+    0.95
+   ],
+   "centro": [
+    0.5,
+    0.54
+   ],
+   "aspecto": "1:1",
+   "zoom": 1.0,
+   "ventana": [
+    0.0,
+    0.072,
+    1.0,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.4
+   ],
+   "ocupa_pct": 100,
+   "nota": "Desayuno completo; la foto original ya lo corta por la derecha y no hay más imagen. ⚠ ocupa 100 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    960,
+    960
+   ]
+  },
+  {
+   "archivo": "33ecbc5c-9534-427c-92f9-86ecc682fe33.JPG",
+   "hueco": "producto-croissants-dulces-lotus",
+   "img": "img/croissants-dulces-lotus.webp",
+   "caja": [
+    0.17,
+    0.27,
+    0.9,
+    0.78
+   ],
+   "centro": [
+    0.535,
+    0.525
+   ],
+   "aspecto": "original",
+   "zoom": 1.075,
+   "ventana": [
+    0.07,
+    0.06,
+    1.0,
+    0.99
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 78,
+   "nota": "Croissant con galleta y migas; plato y fondo fuera. ⚠ ocupa 78 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    960,
+    540
+   ]
+  },
+  {
+   "archivo": "f9bd4053-84ca-4494-a21d-40aa65eda86b.JPG",
+   "hueco": "producto-croissants-salados-pavo-y-queso",
+   "img": "img/croissants-salados-pavo-y-queso.webp",
+   "caja": [
+    0.2,
+    0.21,
+    0.74,
+    0.88
+   ],
+   "centro": [
+    0.47,
+    0.545
+   ],
+   "aspecto": "4:3",
+   "zoom": 1.099,
+   "ventana": [
+    0.04,
+    0.09,
+    0.9,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 74,
+   "nota": "Croissant con pavo, queso y yema; pepino y tomates de guarnición fuera.",
+   "recorte_px": [
+    960,
+    719
+   ]
+  },
+  {
+   "archivo": "5cc34795-74d7-4d8d-a9c2-79f9472d8915.JPG",
+   "hueco": "producto-croissants-salados-pollo-y-mostaza",
+   "img": "img/croissants-salados-pollo-y-mostaza.webp",
+   "caja": [
+    0.12,
+    0.17,
+    0.76,
+    0.79
+   ],
+   "centro": [
+    0.44,
+    0.48
+   ],
+   "aspecto": "original",
+   "zoom": 1.136,
+   "ventana": [
+    0.0,
+    0.04,
+    0.88,
+    0.92
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 73,
+   "nota": "Croissant con pollo, mostaza y pepino; la bandeja y el fondo fuera.",
+   "recorte_px": [
+    540,
+    960
+   ]
+  },
+  {
+   "archivo": "2d0a1ee7-467f-4300-af80-25df87ce8ad0.JPG",
+   "hueco": "producto-croissants-salados-pollo-bbq",
+   "img": "img/croissants-salados-pollo-bbq.webp",
+   "caja": [
+    0.12,
+    0.18,
+    0.94,
+    0.62
+   ],
+   "centro": [
+    0.53,
+    0.4
+   ],
+   "aspecto": "3:2",
+   "zoom": 1.064,
+   "ventana": [
+    0.06,
+    0.021,
+    1.0,
+    0.779
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 87,
+   "nota": "Croissant y cuenco de ensalada de pollo a su derecha. ⚠ ocupa 87 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    960,
+    640
+   ]
+  },
+  {
+   "archivo": "62bff760-ba1e-40a0-9172-b2c8d0c8b66d.JPG",
+   "hueco": "producto-croissants-salados-pavo-y-huevo",
+   "img": "img/croissants-salados-pavo-y-huevo.webp",
+   "caja": [
+    0.25,
+    0.22,
+    0.84,
+    0.8
+   ],
+   "centro": [
+    0.545,
+    0.51
+   ],
+   "aspecto": "3:2",
+   "zoom": 1.02,
+   "ventana": [
+    0.131,
+    0.02,
+    0.959,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 71,
+   "nota": "Croissant, fresa y cuenco de aceitunas; el segundo croissant desenfocado del fondo izquierdo fuera.",
+   "recorte_px": [
+    960,
+    640
+   ]
+  },
+  {
+   "archivo": "3e9eac98-3db7-4cd4-9494-afdfc2276c76.JPG",
+   "hueco": "producto-croissants-salados-huevo-y-queso",
+   "img": "img/croissants-salados-huevo-y-queso.webp",
+   "caja": [
+    0.17,
+    0.15,
+    0.77,
+    0.68
+   ],
+   "centro": [
+    0.47,
+    0.415
+   ],
+   "aspecto": "original",
+   "zoom": 1.205,
+   "ventana": [
+    0.055,
+    0.0,
+    0.885,
+    0.83
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 72,
+   "nota": "Croissant con huevo revuelto y queso rallado.",
+   "recorte_px": [
+    960,
+    540
+   ]
+  },
+  {
+   "archivo": "3e69f6bf-c181-4522-9c16-27d96c19c05e.JPG",
+   "hueco": "producto-pasteleria-pasteles-a-elegir",
+   "img": "img/pasteleria-pasteles-a-elegir.webp",
+   "caja": [
+    0.0,
+    0.3,
+    1.0,
+    1.0
+   ],
+   "centro": [
+    0.5,
+    0.65
+   ],
+   "aspecto": "3:4",
+   "zoom": 1.0,
+   "ventana": [
+    0.0,
+    0.25,
+    1.0,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    53.4
+   ],
+   "ocupa_pct": 100,
+   "nota": "Vitrina de pasteles: ocupa todo el tercio inferior; no se puede centrar sin salirse de la foto. ⚠ no se puede centrar del todo sin salirse de la foto: la comida queda al 50.0/53.4 % (x/y) dentro del recorte; ocupa 100 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    720,
+    960
+   ]
+  },
+  {
+   "archivo": "0cb5c7a2-054a-450b-bc1e-4e7dc58f48c6.JPG",
+   "hueco": "producto-pasteleria-milhojas",
+   "img": "img/pasteleria-milhojas.webp",
+   "caja": [
+    0.35,
+    0.29,
+    0.67,
+    0.83
+   ],
+   "centro": [
+    0.51,
+    0.56
+   ],
+   "aspecto": "1:1",
+   "zoom": 1.151,
+   "ventana": [
+    0.076,
+    0.163,
+    0.944,
+    0.957
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 68,
+   "nota": "Los milhojas; el plato, el tenedor y la sala quedan fuera.",
+   "recorte_px": [
+    960,
+    960
+   ]
+  },
+  {
+   "archivo": "7fea463c-3ea9-4e19-988f-0047d99ff57e.JPG",
+   "hueco": "producto-pasteleria-bolleria",
+   "img": "img/pasteleria-bolleria.webp",
+   "caja": [
+    0.0,
+    0.02,
+    1.0,
+    1.0
+   ],
+   "centro": [
+    0.5,
+    0.51
+   ],
+   "aspecto": "original",
+   "zoom": 1.0,
+   "ventana": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    51.0
+   ],
+   "ocupa_pct": 100,
+   "nota": "Bandeja de bollería que llena toda la foto. ⚠ ocupa 100 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    960,
+    540
+   ]
+  },
+  {
+   "archivo": "89c0c319-54e5-41bf-83ac-340ae71e15f5.JPG",
+   "hueco": "producto-copas-banana-split",
+   "img": "img/copas-banana-split.webp",
+   "caja": [
+    0.12,
+    0.26,
+    0.82,
+    0.84
+   ],
+   "centro": [
+    0.47,
+    0.55
+   ],
+   "aspecto": "3:4",
+   "zoom": 1.064,
+   "ventana": [
+    0.0,
+    0.197,
+    0.94,
+    0.903
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 82,
+   "nota": "Copa completa de nata, fresa y plátano con barquillo; el vaso inferior vacío no existe, pero se corta el plato. ⚠ ocupa 82 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    720,
+    960
+   ]
+  },
+  {
+   "archivo": "87ba3dbb-60c6-46da-8626-f08b20e4b8d2.JPG",
+   "hueco": "producto-copas-copa-dubai",
+   "img": "img/copas-copa-dubai.webp",
+   "caja": [
+    0.2,
+    0.28,
+    0.8,
+    0.63
+   ],
+   "centro": [
+    0.5,
+    0.455
+   ],
+   "aspecto": "4:3",
+   "zoom": 1.093,
+   "ventana": [
+    0.043,
+    0.198,
+    0.957,
+    0.712
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 68,
+   "nota": "Crema con pistacho dentro de la copa; pie, plato y servilleta fuera.",
+   "recorte_px": [
+    960,
+    720
+   ]
+  },
+  {
+   "archivo": "0aa7d07f-c195-43a4-af73-279ccce96edc.JPG",
+   "hueco": "producto-copas-copa-frutos-rojos",
+   "img": "img/copas-copa-frutos-rojos.webp",
+   "caja": [
+    0.15,
+    0.3,
+    0.91,
+    0.84
+   ],
+   "centro": [
+    0.53,
+    0.57
+   ],
+   "aspecto": "3:4",
+   "zoom": 1.064,
+   "ventana": [
+    0.06,
+    0.217,
+    1.0,
+    0.923
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 81,
+   "nota": "Contenido del vaso y la fruta de arriba; plato y servilleta fuera. ⚠ ocupa 81 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    720,
+    960
+   ]
+  },
+  {
+   "archivo": "e7dd606d-2cde-447d-bdb5-94a9cd88cf2b.JPG",
+   "hueco": "producto-especial-casa-aguacate-mango-y-anacardos",
+   "img": "img/especial-casa-aguacate-mango-y-anacardos.webp",
+   "caja": [
+    0.29,
+    0.25,
+    0.6,
+    0.69
+   ],
+   "centro": [
+    0.445,
+    0.47
+   ],
+   "aspecto": "3:4",
+   "zoom": 1.16,
+   "ventana": [
+    0.014,
+    0.147,
+    0.876,
+    0.793
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 68,
+   "nota": "El batido con el mango; el zumo de naranja de al lado queda fuera.",
+   "recorte_px": [
+    720,
+    960
+   ]
+  },
+  {
+   "archivo": "12e7cc5e-f6a4-4144-9f63-dfe324a1bfee.JPG",
+   "hueco": "producto-especial-casa-zaazaa-grande",
+   "img": "img/especial-casa-zaazaa-grande.webp",
+   "caja": [
+    0.19,
+    0.21,
+    0.76,
+    0.91
+   ],
+   "centro": [
+    0.475,
+    0.56
+   ],
+   "aspecto": "original",
+   "zoom": 1.136,
+   "ventana": [
+    0.035,
+    0.12,
+    0.915,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 80,
+   "nota": "Batido con la fruta del dragón y el mango; la cuchara y el plato fuera. ⚠ ocupa 80 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    720,
+    960
+   ]
+  }
+ ]
+}

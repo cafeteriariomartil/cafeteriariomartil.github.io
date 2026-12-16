@@ -2,6 +2,7 @@
 // Genera los archivos de imprenta del QR en print/:
 //   qr-rio-martil.svg / .png (≥2000 px, corrección de errores H)
 //   tarjeta-mesa-A6.{html,pdf,png}   tarjeta A6 (105×148 mm) para mesa
+//   qr/index.html + copia de los archivos de descarga (la web publica https://cafeteriariomartil.github.io/qr/)
 //   hoja-A4-imprenta.{html,pdf,png}  4 tarjetas A6 con sangrado de 3 mm y marcas de corte (ver nota en ENTREGA.md sobre el tamaño de la hoja)
 // Uso: node scripts/qr.js [url]   (por defecto, la URL final de GitHub Pages)
 const QRCode = require('qrcode');
@@ -58,6 +59,55 @@ function marcas(x0, y0) { // x0,y0: esquina superior izquierda del corte de una 
   }
   return out.join('');
 }
+
+const PAGINA_QR = (svgInline) => `<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>QR de la carta · Río Martil</title>
+<style>${FUENTES.replace(/\.\.\/css\//g, '/css/')}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{min-height:100vh;min-height:100dvh;font-family:Lora,Georgia,serif;color:#3a2212;background:radial-gradient(120% 60% at 50% 0,rgba(255,250,235,.8),transparent 70%),#f4e7c8;display:flex;justify-content:center;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+main{width:100%;max-width:30rem;padding:1.5rem 1.25rem 2rem;text-align:center;display:flex;flex-direction:column;align-items:center;gap:1.1rem}
+.logo{font:400 clamp(3rem,16vw,4.6rem)/1 Lobster,cursive;transform:rotate(-3deg);margin:.4rem 0 0}
+.tipo{font:700 .85rem/1.2 "Playfair Display",serif;letter-spacing:.14em;text-transform:uppercase;margin-top:-.5rem}
+.marco{padding:.6rem;background:#fbf3de;border:2px solid #3a2212;box-shadow:0 0 0 4px #fbf3de,0 0 0 5px #b8893a;border-radius:6px;width:min(82vw,24rem)}
+.marco svg{display:block;width:100%;height:auto}
+.escanea{font:700 clamp(1.15rem,5.2vw,1.5rem)/1.2 "Playfair Display",serif;letter-spacing:.04em;text-transform:uppercase;margin:.3rem 0 0}
+.ca{font:italic 400 1rem/1.2 Lora,serif;color:#5a3a20;margin:-.7rem 0 0}
+.url{font:400 1.05rem/1.2 Lora,serif;color:#7a5618;margin:-.4rem 0 0;word-break:break-all}
+.acciones{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;width:100%;margin-top:.8rem}
+.acciones a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.1rem;min-height:3.25rem;padding:.5rem;border:1px solid #b8893a;border-radius:10px;background:#3a2212;color:#fbf3de;text-decoration:none;font:700 .95rem/1.2 "Playfair Display",serif;letter-spacing:.03em}
+.acciones a small{font:400 .75rem/1.2 Lora,serif;opacity:.85}
+.acciones a:focus-visible{outline:3px solid #b8893a;outline-offset:2px}
+@media (prefers-reduced-motion:no-preference){.acciones a{transition:transform .15s ease-out}.acciones a:active{transform:scale(.97)}}
+@media print{
+  @page{size:A4;margin:15mm}
+  body{background:#fff;min-height:0;display:block}
+  main{max-width:none;padding:0;gap:6mm}
+  .acciones{display:none}
+  .logo{font-size:30mm}
+  .marco{width:120mm;padding:4mm}
+  .escanea{font-size:8mm}.ca{font-size:5mm}.url{font-size:5mm}.tipo{font-size:4mm}
+}
+</style></head><body>
+<main>
+  <div class="logo">Río Martil</div>
+  <div class="tipo">Cafetería · Tetería</div>
+  <div class="marco">${svgInline}</div>
+  <p class="escanea">Escanea para ver la carta</p>
+  <p class="ca" lang="ca">Escaneja per veure la carta</p>
+  <p class="url">${URL_FINAL}</p>
+  <nav class="acciones" aria-label="Descargas">
+    <a href="/qr/qr-rio-martil.png" download>PNG<small>2400 × 2400 px</small></a>
+    <a href="/qr/qr-rio-martil.svg" download>SVG<small>vectorial</small></a>
+    <a href="/qr/tarjeta-mesa-A6.pdf" download>PDF tarjeta A6<small>para mesa</small></a>
+    <a href="/qr/hoja-A4-imprenta.pdf" download>PDF imprenta<small>4 tarjetas, sangrado y marcas</small></a>
+  </nav>
+</main>
+</body></html>
+`;
 
 (async () => {
   fs.mkdirSync(salida, { recursive: true });
@@ -117,5 +167,10 @@ ${origenes.map(([x, y]) => marcas(x, y)).join('')}
   await p.pdf({ path: path.join(salida, 'hoja-A4-imprenta.pdf'), width: `${w}mm`, height: `${h}mm`, printBackground: true });
   await p.screenshot({ path: path.join(salida, 'hoja-A4-imprenta.png') });
   await b.close();
+  // Página /qr: copia de los archivos que ofrece para descargar + index.html con el QR en línea
+  const dirQr = path.join(__dirname, '..', 'qr');
+  fs.mkdirSync(dirQr, { recursive: true });
+  for (const f of ['qr-rio-martil.png', 'qr-rio-martil.svg', 'tarjeta-mesa-A6.pdf', 'hoja-A4-imprenta.pdf']) fs.copyFileSync(path.join(salida, f), path.join(dirQr, f));
+  fs.writeFileSync(path.join(dirQr, 'index.html'), PAGINA_QR(svg.replace(/<\?xml[^>]*\?>/, '').replace('<svg ', '<svg role="img" aria-label="Código QR de la carta" ')));
   console.log('QR para', URL_FINAL, '→ print/qr-rio-martil.{svg,png}, print/tarjeta-mesa-A6.{html,pdf,png}, print/hoja-A4-imprenta.{html,pdf,png}');
 })();
