@@ -36,6 +36,7 @@ for (const [i, c] of (d.categorias || []).entries()) {
   }
   if ('img' in c && !esImg(c.img)) err(dc, 'img debe ser img/<nombre>.webp');
   if ('img_extra' in c && (!('img' in c) || !Array.isArray(c.img_extra) || !c.img_extra.every(esImg))) err(dc, 'img_extra debe ser array de img/<nombre>.webp y requiere img');
+  if ('img_vertical' in c && (c.img_vertical !== true || !('img' in c))) err(dc, 'img_vertical debe ser true y requiere img');
   for (const f of [c.img, ...(c.img_extra || [])]) if (esImg(f) && !existsSync(RAIZ + f)) err(dc, `no existe ${f}`);
   if (!Array.isArray(c.productos) || c.productos.length === 0) { err(dc, 'productos debe ser array no vacío'); continue; }
   for (const [j, p] of c.productos.entries()) {
@@ -56,7 +57,7 @@ for (const [i, c] of (d.categorias || []).entries()) {
 try {
   const hu = JSON.parse(readFileSync(new URL('../data/huecos-foto.json', import.meta.url).pathname, 'utf8')).huecos;
   const idsH = new Set();
-  const fotosCat = {}, fotosProd = {};
+  const fotosCat = {}, fotosProd = {}, vert = new Set();
   for (const h of hu) {
     if (idsH.has(h.id)) err(`hueco ${h.id}`, 'id duplicado'); idsH.add(h.id);
     if (!['principal', 'producto'].includes(h.tipo)) err(`hueco ${h.id}`, 'tipo debe ser principal o producto');
@@ -64,6 +65,7 @@ try {
     const cat = d.categorias.find((c) => c.id === h.categoria);
     if (!cat) { err(`hueco ${h.id}`, `categoría ${h.categoria} no existe`); continue; }
     if (h.foto_actual === 'vacía') continue;
+    if (h.tipo === 'principal' && h.vertical) vert.add(h.categoria);
     if (h.tipo === 'principal') for (const c of [h.categoria, ...(h.categorias_extra || [])]) (fotosCat[c] ||= []).push(h.img);
     else {
       if (!cat.productos.some((p) => p.nombre === h.producto)) err(`hueco ${h.id}`, `producto ${h.producto} no existe`);
@@ -74,6 +76,7 @@ try {
     const esp = fotosCat[c.id] || [];
     const real = [c.img, ...(c.img_extra || [])].filter(Boolean);
     if (JSON.stringify(esp) !== JSON.stringify(real)) err(`categoría ${c.id}`, `fotos ${JSON.stringify(real)} no coinciden con huecos-foto.json ${JSON.stringify(esp)}`);
+    if (!!c.img_vertical !== vert.has(c.id)) err(`categoría ${c.id}`, 'img_vertical no coincide con huecos-foto.json');
     for (const p of c.productos) if ((p.img || undefined) !== fotosProd[`${c.id}/${p.nombre}`]) err(`${c.id}/${p.nombre}`, 'img no coincide con huecos-foto.json (solo los huecos de producto llevan foto)');
   }
 } catch (e) { err('data/huecos-foto.json', e.message); }

@@ -66,6 +66,7 @@
    "ubicacion_pdf": "Plato de crepes con fresa y plátano (p. 8)",
    "foto_actual": "real",
    "img": "img/cat-crepes.webp",
+   "vertical": true,
    "origen_real": "140c0d49-c097-4ae6-b582-cc5f6b8b815d.JPG"
   },
   {
@@ -120,6 +121,7 @@
    "ubicacion_pdf": "Rejilla de 10 bolas de helado (p. 2)",
    "foto_actual": "real",
    "img": "img/cat-helados-bolas.webp",
+   "vertical": true,
    "origen_real": "8cadad4a-caa2-4af2-837f-493a4dafc22f.JPG"
   },
   {
@@ -541,8 +543,9 @@
    "producto": "Banana Split",
    "producto_id": "copas-banana-split",
    "ubicacion_pdf": "Foto junto a «Banana Split»",
-   "foto_actual": "PDF",
-   "img": "img/copas-banana-split.webp"
+   "foto_actual": "real",
+   "img": "img/copas-banana-split.webp",
+   "origen_real": "89c0c319-54e5-41bf-83ac-340ae71e15f5.JPG"
   },
   {
    "id": "producto-copas-copa-tropical",
@@ -624,9 +627,8 @@
    "producto": "Zaazaa pequeño",
    "producto_id": "especial-casa-zaazaa-pequeno",
    "ubicacion_pdf": "Foto junto a «Zaazaa pequeño»",
-   "foto_actual": "real",
-   "img": "img/especial-casa-zaazaa-pequeno.webp",
-   "origen_real": "89c0c319-54e5-41bf-83ac-340ae71e15f5.JPG"
+   "foto_actual": "PDF",
+   "img": "img/especial-casa-zaazaa-pequeno.webp"
   },
   {
    "id": "producto-especial-casa-zaazaa-grande",

@@ -138,6 +138,7 @@ _(vacío)_
 - Sin usar: `00509504`, `19ccb3cc`, `a8ae6fe0`, `c0b0841c` (marcadas «no usar») y `e883f04a`, `7da986fe`, `d85627b9` (sin decidir en el JSON).
 - Avisos: las fotos de banner `cat-crepes` y `cat-helados-bolas` son verticales; el banner 16:9 muestra solo la franja central. `cat-pastella` es la bandeja de baklawa y dulces árabes (no briwat/pastela de marisco). La foto asignada a Zaazaa pequeño (`89c0c319`) es la copa de nata, fresa y plátano.
 
+- [x] 34. Correcciones previas al push: `89c0c319` (copa de nata, fresa y plátano) fuera de Zaazaa pequeño (vuelve al recorte del PDF) y puesta en **Copa Banana Split** (encaja: nata, fresa y plátano; no se ve helado de tres sabores, así que es un encaje aproximado). La foto de baklawa/dulces árabes ya era solo la foto principal de «Pastella y dulces árabes» (ningún producto lleva `img`). Banners de crepes y helados re-editados a 3:4 y mostrados enteros: nuevo campo opcional `img_vertical` en la categoría (viene de `vertical: true` en el hueco); revisado a 375 px. Un primer intento con detección al cargar la imagen provocaba saltos de layout y rompía el test de navegación; ahora el tamaño se conoce de antemano. 24 de 67 huecos con foto real.
+
 >RESUME HERE
-23 de 67 huecos con foto real, aplicado en local (sin push). Tests 43 OK.
-Siguiente: Adam decide las 3 fotos sin asignar y los 44 huecos vacíos (lista en `revisar.html`); push a main con su confirmación; decidir el hueco 68. Quitar `noindex` en la entrega final.
+24 de 67 huecos con foto real; 43 tests y Lighthouse 100/100 antes del push. Siguiente: push a main (confirmado por Adam) y comprobar Pavo y Queso / Pavo y Huevo en producción; decidir las 3 fotos sin asignar y el hueco 68; quitar `noindex` en la entrega final.

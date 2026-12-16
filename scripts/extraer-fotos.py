@@ -5,7 +5,7 @@ y sincroniza `img` de data/carta.json con ese archivo.
 Uso: .venv/bin/python scripts/extraer-fotos.py
 - Los huecos con foto_actual "real" (foto del local) no se tocan.
 - Las cajas de recorte están en scripts/recortes.json, por id de hueco.
-- Solo las categorías con hueco principal llevan `img` (y `img_extra` si tienen más de uno);
+- Solo las categorías con hueco principal llevan `img` (y `img_extra` si tienen más de uno; `img_vertical` si el hueco es `vertical`: el banner se muestra entero en 3:4);
   solo los productos con hueco propio llevan `img`. El resto no lleva foto.
 """
 import io, json, re, unicodedata
@@ -68,11 +68,13 @@ def main():
         elif h["foto_actual"] == "PDF":
             recorte(cfg["huecos"][h["id"]], h["img"])
 
-    por_cat, por_prod = {}, {}
+    por_cat, por_prod, verticales = {}, {}, set()
     for h in huecos:
         if h["tipo"] == "principal":
             for c in [h["categoria"], *h.get("categorias_extra", [])]:
                 por_cat.setdefault(c, []).append(h["img"])
+            if h.get("vertical"):
+                verticales.add(h["categoria"])
         elif h["foto_actual"] != "vacía":
             por_prod[(h["categoria"], h["producto"])] = h["img"]
 
@@ -80,13 +82,15 @@ def main():
     for c in carta["categorias"]:
         d = {}
         for k, v in c.items():
-            if k in ("img", "img_extra"):
+            if k in ("img", "img_extra", "img_vertical"):
                 continue
             d[k] = v
             if k == "subtitulo" or (k == "nombre" and "subtitulo" not in c):
                 fotos = por_cat.get(c["id"], [])
                 if fotos:
                     d["img"] = fotos[0]
+                if c["id"] in verticales:
+                    d["img_vertical"] = True
                 if len(fotos) > 1:
                     d["img_extra"] = fotos[1:]
         prods = []

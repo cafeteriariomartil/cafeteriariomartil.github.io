@@ -116,6 +116,10 @@ test('fotos solo en los huecos: banner por categoría con foto principal y minia
   const banners = carta.categorias.reduce((n, c) => n + (c.img ? 1 : 0) + (c.img_extra || []).length, 0);
   await expect(page.locator('.producto .foto')).toHaveCount(conFoto);
   await expect(page.locator('.banner')).toHaveCount(banners);
+  // fotos verticales (crepes, helados): banner 3:4 entero, con tamaño reservado desde el principio
+  const verticales = carta.categorias.filter((c) => c.img_vertical).map((c) => c.id);
+  expect(verticales.sort()).toEqual(['crepes', 'helados']);
+  for (const id of verticales) await expect(page.locator(`[data-categoria="${id}"] .banner.vertical`)).toHaveAttribute('height', '640');
 });
 
 test.describe('barra fija en móvil', () => {

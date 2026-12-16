@@ -9,7 +9,7 @@ Tareas 1-27 hechas. Web publicada en GitHub Pages (con `noindex`) con las 9 foto
 - `.claude/skills/`: `design-taste-frontend`, `emil-design-eng`, `impeccable` (copiadas de xbuyer-web), `verificar` (vacía, tarea 8).
 - `tests/carta.spec.js`, `playwright.config.js`: test E2E (servidor en :8123).
 - `.venv/` + `requirements.txt`: PyMuPDF, Pillow.
-- `scripts/validar-carta.mjs`, `scripts/recortes.json`, `scripts/extraer-fotos.py`; `img/` (67 .webp, una por hueco: 23 reales del local + recortes del PDF; `cat-*` = foto principal de categoría).
+- `scripts/validar-carta.mjs`, `scripts/recortes.json`, `scripts/extraer-fotos.py`; `img/` (67 .webp, una por hueco: 24 reales del local + recortes del PDF; `cat-*` = foto principal de categoría).
 - `.claude/settings.json` + `.claude/hooks/*`: PostToolUse (carta.json), PreToolUse (`pre-bash.sh` → `pre-bash.py`: `git push` en cualquier segmento de la cadena, fuera de comillas), Stop (tests), SessionStart compact.
 - `index.html` (carcasa sin texto de producto), `css/estilos.css`, `css/fonts/*.woff2`, `js/app.js` (un solo archivo: render, buscador, nav activa), `data/secciones.json` (agrupación en 5 secciones).
 - `scripts/servidor.mjs`: servidor estático (puerto 8123).

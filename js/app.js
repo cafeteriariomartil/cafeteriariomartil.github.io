@@ -121,10 +121,13 @@
     var h = el('h3', 'cat-titulo', c.nombre);
     s.appendChild(h);
     if (c.subtitulo) s.appendChild(el('p', 'cat-sub', c.subtitulo));
-    [c.img].concat(c.img_extra || []).filter(Boolean).forEach(function (src) {
+    [c.img].concat(c.img_extra || []).filter(Boolean).forEach(function (src, i) {
       var b = el('img', 'banner');
       b.alt = '';
-      b.width = 640; b.height = 360;
+      // foto vertical (img_vertical): se muestra entera en 3:4 en vez de una franja 16:9; el tamaño se conoce de antemano (sin saltos de layout)
+      var vertical = c.img_vertical && i === 0;
+      if (vertical) b.classList.add('vertical');
+      b.width = vertical ? 480 : 640; b.height = vertical ? 640 : 360;
       b.loading = 'lazy';
       b.decoding = 'async';
       b.src = src;

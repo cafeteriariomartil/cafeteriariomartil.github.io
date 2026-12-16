@@ -16,7 +16,7 @@
 - Animaciones solo en lo poco frecuente, con `ease-out` y respetando `prefers-reduced-motion`.
 - Nunca usar `python -m http.server` en tests: usar `scripts/servidor.mjs`.
 - QR y tarjeta: `npm run qr` (URL por defecto https://cafeteriariomartil.github.io/). Lighthouse: `npm run lighthouse` (debe dar ≥95 en Performance y Accessibility).
-- Fotos solo en los huecos de `data/huecos-foto.json` (14 principales + 53 de producto = 67; la carta impresa no tiene 68): la categoría con hueco principal lleva `img` (+ `img_extra`) y se muestra como banner; solo los 53 productos con hueco propio llevan `img` (miniatura). El resto de productos no lleva `img`: sin placeholder ni recorte.
+- Fotos solo en los huecos de `data/huecos-foto.json` (14 principales + 53 de producto = 67; la carta impresa no tiene 68): la categoría con hueco principal lleva `img` (+ `img_extra`, y `img_vertical` si la foto es vertical: banner 3:4 entero) y se muestra como banner; solo los 53 productos con hueco propio llevan `img` (miniatura). El resto de productos no lleva `img`: sin placeholder ni recorte.
 - Los recortes se ajustan en `scripts/recortes.json` (por id de hueco); evitar rótulos y marcas visibles en las fotos.
 - Barra fija: en móvil se compacta al bajar (clase `compacta` en `#barra`, ≤8 % de la altura) y se expande en scroll ≤4 px; no usar `min-height: var(--barra-h)` en ella.
 - Hook pre-bash: editar `.claude/hooks/pre-bash.py` y mantener `tests/hook-pre-bash.spec.js`.

@@ -420,6 +420,7 @@
       "id": "crepes",
       "nombre": "Crepes",
       "img": "img/cat-crepes.webp",
+      "img_vertical": true,
       "productos": [
         {
           "nombre": "Crepe Nutella",
@@ -991,6 +992,7 @@
       "id": "helados",
       "nombre": "Helados",
       "img": "img/cat-helados-bolas.webp",
+      "img_vertical": true,
       "productos": [
         {
           "nombre": "Cookie con helado",
