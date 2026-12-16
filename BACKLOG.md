@@ -134,6 +134,10 @@ _(vacío)_
 - Tests tocados a propósito (el aviso de `verificar` por expects eliminados es esto): `cafes .banner` pasa de 1 a 2 (dos óvalos) y `rutas.has('') === false` se sustituye por comprobar que solo hay `img` en los huecos (más tests nuevos). Ningún test debilitado.
 - No hecho (pedido: sin push): subir estos cambios a `main`.
 
+- [x] 33. Resultado de `revisar.html` aplicado (2026-12-16): 15 fotos nuevas editadas con `editar-fotos` (preset comida; sin quemadas ni dominantes) y asignadas a su hueco → **23 de 67 huecos con foto real**. Cambios sobre lo publicado: `f9bd4053` pasa de Pavo y Huevo a **Pavo y Queso**, y `62bff760` ocupa Pavo y Huevo. 5 fotos verticales (frutos rojos, zaazaa grande y pequeño, copa Dubái, aguacate-mango-anacardos) a 3:4 en vez de 4:3 porque a 4:3 cortaban el vaso. `ajustes.json` en `~/Fotos-clientes/rio-martil/`.
+- Sin usar: `00509504`, `19ccb3cc`, `a8ae6fe0`, `c0b0841c` (marcadas «no usar») y `e883f04a`, `7da986fe`, `d85627b9` (sin decidir en el JSON).
+- Avisos: las fotos de banner `cat-crepes` y `cat-helados-bolas` son verticales; el banner 16:9 muestra solo la franja central. `cat-pastella` es la bandeja de baklawa y dulces árabes (no briwat/pastela de marisco). La foto asignada a Zaazaa pequeño (`89c0c319`) es la copa de nata, fresa y plátano.
+
 >RESUME HERE
-Cambio a huecos hecho en local (sin push): `data/huecos-foto.json` (67 huecos), carta/render/validador/tests adaptados, `fotos-local/revisar.html` por huecos.
-Siguiente: Adam asigna fotos en `revisar.html` y pega el JSON; aplicar (copiar/editar las fotos a su hueco, `foto_actual: real`) y push a main con su confirmación. Decidir cuál es el hueco 68. Quitar `noindex` en la entrega final.
+23 de 67 huecos con foto real, aplicado en local (sin push). Tests 43 OK.
+Siguiente: Adam decide las 3 fotos sin asignar y los 44 huecos vacíos (lista en `revisar.html`); push a main con su confirmación; decidir el hueco 68. Quitar `noindex` en la entrega final.

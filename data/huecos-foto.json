@@ -14,8 +14,9 @@
    "tipo": "principal",
    "categoria": "pastella",
    "ubicacion_pdf": "Bandeja de pastelas, briwats y dulces árabes (p. 5)",
-   "foto_actual": "PDF",
-   "img": "img/cat-pastella.webp"
+   "foto_actual": "real",
+   "img": "img/cat-pastella.webp",
+   "origen_real": "77fa9ab7-b583-47c6-8db7-f7788544baf8.JPG"
   },
   {
    "id": "principal-tortillas",
@@ -63,8 +64,9 @@
    "tipo": "principal",
    "categoria": "crepes",
    "ubicacion_pdf": "Plato de crepes con fresa y plátano (p. 8)",
-   "foto_actual": "PDF",
-   "img": "img/cat-crepes.webp"
+   "foto_actual": "real",
+   "img": "img/cat-crepes.webp",
+   "origen_real": "140c0d49-c097-4ae6-b582-cc5f6b8b815d.JPG"
   },
   {
    "id": "principal-gofres",
@@ -83,8 +85,9 @@
     "smoothies"
    ],
    "ubicacion_pdf": "Bandeja de zumos y smoothies con hielo (p. 10)",
-   "foto_actual": "PDF",
-   "img": "img/cat-zumos-smoothies.webp"
+   "foto_actual": "real",
+   "img": "img/cat-zumos-smoothies.webp",
+   "origen_real": "65118a63-d3c2-45ee-ad84-3269dfa71541.JPG"
   },
   {
    "id": "principal-hamburguesas-tacos",
@@ -115,8 +118,9 @@
    "tipo": "principal",
    "categoria": "helados",
    "ubicacion_pdf": "Rejilla de 10 bolas de helado (p. 2)",
-   "foto_actual": "PDF",
-   "img": "img/cat-helados-bolas.webp"
+   "foto_actual": "real",
+   "img": "img/cat-helados-bolas.webp",
+   "origen_real": "8cadad4a-caa2-4af2-837f-493a4dafc22f.JPG"
   },
   {
    "id": "producto-desayunos-marroquies-desayuno-especial-de-casa",
@@ -217,8 +221,9 @@
    "producto": "Desayuno Turco",
    "producto_id": "desayunos-internacionales-desayuno-turco",
    "ubicacion_pdf": "Foto junto a «Desayuno Turco»",
-   "foto_actual": "PDF",
-   "img": "img/desayunos-internacionales-desayuno-turco.webp"
+   "foto_actual": "real",
+   "img": "img/desayunos-internacionales-desayuno-turco.webp",
+   "origen_real": "399ab632-ee66-4b48-b887-c1454c4baf28.JPG"
   },
   {
    "id": "producto-desayunos-internacionales-desayuno-noruego",
@@ -338,8 +343,9 @@
    "producto": "Pavo y Queso",
    "producto_id": "croissants-salados-pavo-y-queso",
    "ubicacion_pdf": "Foto junto a «Pavo y Queso»",
-   "foto_actual": "PDF",
-   "img": "img/croissants-salados-pavo-y-queso.webp"
+   "foto_actual": "real",
+   "img": "img/croissants-salados-pavo-y-queso.webp",
+   "origen_real": "f9bd4053-84ca-4494-a21d-40aa65eda86b.JPG"
   },
   {
    "id": "producto-croissants-salados-salmon-y-huevas-de-salmon",
@@ -369,8 +375,9 @@
    "producto": "Pollo BBQ",
    "producto_id": "croissants-salados-pollo-bbq",
    "ubicacion_pdf": "Foto junto a «Pollo BBQ»",
-   "foto_actual": "PDF",
-   "img": "img/croissants-salados-pollo-bbq.webp"
+   "foto_actual": "real",
+   "img": "img/croissants-salados-pollo-bbq.webp",
+   "origen_real": "2d0a1ee7-467f-4300-af80-25df87ce8ad0.JPG"
   },
   {
    "id": "producto-croissants-salados-pavo-y-huevo",
@@ -381,7 +388,7 @@
    "ubicacion_pdf": "Foto junto a «Pavo y Huevo»",
    "foto_actual": "real",
    "img": "img/croissants-salados-pavo-y-huevo.webp",
-   "origen_real": "f9bd4053-84ca-4494-a21d-40aa65eda86b.JPG"
+   "origen_real": "62bff760-ba1e-40a0-9172-b2c8d0c8b66d.JPG"
   },
   {
    "id": "producto-croissants-salados-huevo-y-queso",
@@ -461,8 +468,9 @@
    "producto": "Pasteles a elegir",
    "producto_id": "pasteleria-pasteles-a-elegir",
    "ubicacion_pdf": "Foto junto a «Pasteles a elegir»",
-   "foto_actual": "PDF",
-   "img": "img/pasteleria-pasteles-a-elegir.webp"
+   "foto_actual": "real",
+   "img": "img/pasteleria-pasteles-a-elegir.webp",
+   "origen_real": "3e69f6bf-c181-4522-9c16-27d96c19c05e.JPG"
   },
   {
    "id": "producto-pasteleria-milhojas",
@@ -492,8 +500,9 @@
    "producto": "Bollería",
    "producto_id": "pasteleria-bolleria",
    "ubicacion_pdf": "Foto junto a «Bollería»",
-   "foto_actual": "PDF",
-   "img": "img/pasteleria-bolleria.webp"
+   "foto_actual": "real",
+   "img": "img/pasteleria-bolleria.webp",
+   "origen_real": "7fea463c-3ea9-4e19-988f-0047d99ff57e.JPG"
   },
   {
    "id": "producto-copas-copa-mango",
@@ -562,8 +571,9 @@
    "producto": "Copa Dubái",
    "producto_id": "copas-copa-dubai",
    "ubicacion_pdf": "Foto junto a «Copa Dubái»",
-   "foto_actual": "PDF",
-   "img": "img/copas-copa-dubai.webp"
+   "foto_actual": "real",
+   "img": "img/copas-copa-dubai.webp",
+   "origen_real": "87ba3dbb-60c6-46da-8626-f08b20e4b8d2.JPG"
   },
   {
    "id": "producto-copas-copa-frutos-rojos",
@@ -572,8 +582,9 @@
    "producto": "Copa Frutos Rojos",
    "producto_id": "copas-copa-frutos-rojos",
    "ubicacion_pdf": "Foto junto a «Copa Frutos Rojos»",
-   "foto_actual": "PDF",
-   "img": "img/copas-copa-frutos-rojos.webp"
+   "foto_actual": "real",
+   "img": "img/copas-copa-frutos-rojos.webp",
+   "origen_real": "0aa7d07f-c195-43a4-af73-279ccce96edc.JPG"
   },
   {
    "id": "producto-especial-casa-aguacate-banana-y-pistacho",
@@ -602,8 +613,9 @@
    "producto": "Aguacate, mango y anacardos",
    "producto_id": "especial-casa-aguacate-mango-y-anacardos",
    "ubicacion_pdf": "Foto junto a «Aguacate, mango y anacardos»",
-   "foto_actual": "PDF",
-   "img": "img/especial-casa-aguacate-mango-y-anacardos.webp"
+   "foto_actual": "real",
+   "img": "img/especial-casa-aguacate-mango-y-anacardos.webp",
+   "origen_real": "e7dd606d-2cde-447d-bdb5-94a9cd88cf2b.JPG"
   },
   {
    "id": "producto-especial-casa-zaazaa-pequeno",
@@ -612,8 +624,9 @@
    "producto": "Zaazaa pequeño",
    "producto_id": "especial-casa-zaazaa-pequeno",
    "ubicacion_pdf": "Foto junto a «Zaazaa pequeño»",
-   "foto_actual": "PDF",
-   "img": "img/especial-casa-zaazaa-pequeno.webp"
+   "foto_actual": "real",
+   "img": "img/especial-casa-zaazaa-pequeno.webp",
+   "origen_real": "89c0c319-54e5-41bf-83ac-340ae71e15f5.JPG"
   },
   {
    "id": "producto-especial-casa-zaazaa-grande",
@@ -622,8 +635,9 @@
    "producto": "Zaazaa grande",
    "producto_id": "especial-casa-zaazaa-grande",
    "ubicacion_pdf": "Foto junto a «Zaazaa grande»",
-   "foto_actual": "PDF",
-   "img": "img/especial-casa-zaazaa-grande.webp"
+   "foto_actual": "real",
+   "img": "img/especial-casa-zaazaa-grande.webp",
+   "origen_real": "12e7cc5e-f6a4-4144-9f63-dfe324a1bfee.JPG"
   },
   {
    "id": "producto-helados-cookie-con-helado",
