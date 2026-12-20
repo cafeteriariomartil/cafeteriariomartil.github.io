@@ -33,9 +33,7 @@ body{font-family:Lora,Georgia,serif;color:#3a2212;-webkit-print-color-adjust:exa
 .tarjeta .fondo{position:absolute;inset:-${SANGRADO}mm;z-index:-1;background:radial-gradient(120% 60% at 50% 0,rgba(255,250,235,.8),transparent 70%),#f4e7c8}
 .tarjeta::before{content:"";position:absolute;inset:4mm;border:.35mm solid #b8893a}
 .tarjeta::after{content:"";position:absolute;inset:5.5mm;border:.18mm solid #b8893a;opacity:.7}
-.logo{font:400 15mm/1 Lobster,cursive;transform:rotate(-3deg);margin-top:2mm}
-.tipo{font:700 3mm/1.2 "Playfair Display",serif;letter-spacing:.35mm;text-transform:uppercase;margin-top:1.5mm}
-.flor{width:38mm;height:3.4mm;color:#b8893a;margin:2mm auto 0}
+.logo{display:block;width:47mm;height:auto;margin-top:1mm}
 .marco{padding:2mm;background:#fbf3de;border:.5mm solid #3a2212;box-shadow:0 0 0 1mm #fbf3de,0 0 0 1.35mm #b8893a;border-radius:1mm}
 .qr{display:block;width:56mm;height:56mm}
 .escanea{font:700 4.6mm/1.2 "Playfair Display",serif;letter-spacing:.3mm;text-transform:uppercase}
@@ -44,7 +42,7 @@ body{font-family:Lora,Georgia,serif;color:#3a2212;-webkit-print-color-adjust:exa
 
 function tarjeta(svgInline) {
   return `<div class="tarjeta"><div class="fondo"></div>
-  <div class="centro"><div class="logo">Río Martil</div><div class="tipo">Cafetería · Tetería</div><svg class="flor"><use href="#floron"/></svg></div>
+  <div class="centro"><img class="logo" src="../img/logo-rio-martil@2x.png" width="680" height="606" alt="Cafetería Río Martil · Tetería"></div>
   <div class="marco">${svgInline}</div>
   <div class="centro"><div class="escanea">Escanea para ver la carta</div><div class="ca" lang="ca">Escaneja per veure la carta</div></div>
 </div>`;
@@ -72,8 +70,7 @@ const PAGINA_QR = (svgInline) => `<!DOCTYPE html>
 html,body{margin:0}
 body{min-height:100vh;min-height:100dvh;font-family:Lora,Georgia,serif;color:#3a2212;background:radial-gradient(120% 60% at 50% 0,rgba(255,250,235,.8),transparent 70%),#f4e7c8;display:flex;justify-content:center;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 main{width:100%;max-width:30rem;padding:1.5rem 1.25rem 2rem;text-align:center;display:flex;flex-direction:column;align-items:center;gap:1.1rem}
-.logo{font:400 clamp(3rem,16vw,4.6rem)/1 Lobster,cursive;transform:rotate(-3deg);margin:.4rem 0 0}
-.tipo{font:700 .85rem/1.2 "Playfair Display",serif;letter-spacing:.14em;text-transform:uppercase;margin-top:-.5rem}
+.logo{display:block;width:min(66vw,15rem);height:auto;margin:.2rem 0 0}
 .marco{padding:.6rem;background:#fbf3de;border:2px solid #3a2212;box-shadow:0 0 0 4px #fbf3de,0 0 0 5px #b8893a;border-radius:6px;width:min(82vw,24rem)}
 .marco svg{display:block;width:100%;height:auto}
 .escanea{font:700 clamp(1.15rem,5.2vw,1.5rem)/1.2 "Playfair Display",serif;letter-spacing:.04em;text-transform:uppercase;margin:.3rem 0 0}
@@ -89,14 +86,13 @@ main{width:100%;max-width:30rem;padding:1.5rem 1.25rem 2rem;text-align:center;di
   body{background:#fff;min-height:0;display:block}
   main{max-width:none;padding:0;gap:6mm}
   .acciones{display:none}
-  .logo{font-size:30mm}
+  .logo{width:70mm}
   .marco{width:120mm;padding:4mm}
-  .escanea{font-size:8mm}.ca{font-size:5mm}.tipo{font-size:4mm}
+  .escanea{font-size:8mm}.ca{font-size:5mm}
 }
 </style></head><body>
 <main>
-  <div class="logo">Río Martil</div>
-  <div class="tipo">Cafetería · Tetería</div>
+  <img class="logo" src="/img/logo-rio-martil@2x.png" width="680" height="606" alt="Cafetería Río Martil · Tetería">
   <div class="marco">${svgInline}</div>
   <p class="escanea">Escanea para ver la carta</p>
   <p class="ca" lang="ca">Escaneja per veure la carta</p>

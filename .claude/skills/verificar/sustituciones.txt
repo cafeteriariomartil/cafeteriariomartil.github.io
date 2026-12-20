@@ -12,3 +12,5 @@ expect(huecos.filter((h) => h.tipo === 'principal')).toHaveLength(14);
 # Por: bocadillos ahora lleva banner (principal-bocadillos, hueco 68); se comprueba que no hay miniaturas (.foto) y que hay 1 .banner.
 await expect(page.locator('[data-categoria="bocadillos"] img')).toHaveCount(0);
 expect(huecos.filter((h) => h.tipo === 'principal')).toHaveLength(15);
+# Por: el logo de /qr ahora es la imagen img/logo-rio-martil@2x.png (no texto); se comprueba su alt «Río Martil» y que la imagen cargó (naturalWidth > 0).
+await expect(page.locator('.logo')).toHaveText('Río Martil');

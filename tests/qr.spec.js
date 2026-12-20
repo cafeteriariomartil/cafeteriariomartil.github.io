@@ -13,7 +13,8 @@ for (const ruta of ['/qr', '/qr/']) {
     const r = await page.goto(ruta);
     expect(r.status()).toBe(200);
     await page.evaluate(() => document.fonts.ready);
-    await expect(page.locator('.logo')).toHaveText('Río Martil');
+    await expect(page.locator('.logo')).toHaveAttribute('alt', /Río Martil/);
+    expect(await page.locator('.logo').evaluate((i) => i.complete && i.naturalWidth > 0)).toBe(true);
     await expect(page.locator('.escanea')).toHaveText('Escanea para ver la carta');
     await expect(page.locator('.url')).toHaveText(URL_CARTA);
     const png = PNG.sync.read(await page.locator('.marco').screenshot());
