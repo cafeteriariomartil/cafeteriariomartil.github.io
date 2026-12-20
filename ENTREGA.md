@@ -1,20 +1,20 @@
 # Entrega · Carta digital Río Martil
 
-Estado a 2026-12-16. La carta está publicada en https://cafeteriariomartil.github.io/ (con `noindex` hasta la entrega final).
+Estado a 2026-12-20 (entrega final). La carta está en https://cafeteriariomartil.com/ (dominio propio; `www` y `cafeteriariomartil.github.io` redirigen a él). `index.html` ya no lleva `noindex`; solo la página `/qr` sigue con `noindex`.
 
 ## Resultado
 - Web estática en `index.html` (HTML + CSS + JS vanilla, sin build). Todo el contenido sale de `data/carta.json` (24 categorías, 134 productos, sin tocar nombres ni precios) y `data/secciones.json` (5 secciones).
 - Portada con logo, lema e Instagram; navegación fija con sección activa; buscador (por nombre, categoría, descripción y opciones, sin tildes); chips, badges, "desde", notas de categoría, "Agotado"; leyenda de alérgenos preparada.
-- 67 fotos `.webp` ≤150 KB, una por hueco de foto de la carta impresa (14 principales de categoría + 53 de producto, `data/huecos-foto.json`): 9 son fotos reales del local (retocadas con la skill `editar-fotos`) y el resto recortes de tus PDFs (`scripts/extraer-fotos.py` + `scripts/recortes.json`). Los productos sin hueco no llevan foto.
+- 67 fotos `.webp` ≤150 KB, una por hueco de foto de la carta impresa (14 principales de categoría + 53 de producto, `data/huecos-foto.json`): 33 son fotos reales del local (retocadas con la skill `editar-fotos`) y el resto recortes de tus PDFs (`scripts/extraer-fotos.py` + `scripts/recortes.json`). Los productos sin hueco no llevan foto.
 - QR e imprenta en `print/`: `qr-rio-martil.svg` y `.png` (2400 px, corrección de errores H), `tarjeta-mesa-A6.pdf` y `hoja-A4-imprenta.pdf` (ver «Instrucciones para la imprenta»). Se regeneran con `npm run qr`.
 
 ## Evidencia
 | Comprobación | Resultado |
 |---|---|
 | `node scripts/validar-carta.mjs` | OK: 24 categorías, 134 productos |
-| `npx playwright test` | 40 tests pasan (consola limpia, 24 categorías, 134 productos, 0 fotos rotas, buscador, nav, Agotado, info condicional, reduced-motion, sin desbordamiento horizontal, barra compacta en móvil con y sin reduced-motion, 20 casos del hook de `git push`) |
-| Lighthouse móvil (`npm run lighthouse`) | Performance 100 · Accessibility 100 · Best practices 100 · SEO 100 (LCP 0,8 s, CLS 0,005) |
-| QR | `node scripts/leer-qr.js` (jsQR) decodifica exactamente la URL de `config/url.json` (ahora `https://cafeteriariomartil.github.io/`; `npm run qr:comprobar`) en el PNG, el SVG, la tarjeta A6 (PNG y PDF) y las 4 tarjetas de la hoja (PNG y PDF) |
+| `npx playwright test` | 50 tests pasan (consola limpia, 24 categorías, 134 productos, 0 fotos rotas, buscador, nav, Agotado, info condicional, reduced-motion, sin desbordamiento horizontal, barra compacta en móvil con y sin reduced-motion, 20 casos del hook de `git push`) |
+| Lighthouse móvil (`npm run lighthouse`) | Performance 100 · Accessibility 100 · Best practices 100 · SEO 100 sin `noindex` (LCP 0,8 s, CLS 0) |
+| QR | `node scripts/leer-qr.js` (jsQR) decodifica exactamente la URL de `config/url.json` (ahora `https://cafeteriariomartil.com/`; `npm run qr:comprobar`: 12 QR decodificados + 2 comprobaciones de que los PDF no llevan la URL escrita) en el PNG, el SVG, la tarjeta A6 (PNG y PDF) y las 4 tarjetas de la hoja (PNG y PDF) |
 | Revisión de un subagente sin contexto (móvil + escritorio) | 15 hallazgos; corregidos los de gravedad alta y la mayoría de media/baja (ver abajo) |
 
 Capturas (en `entrega/`):
@@ -32,6 +32,7 @@ Capturas (en `entrega/`):
 - La tarjeta lleva solo logo, QR y «Escanea para ver la carta» (sin la URL escrita). La URL en texto solo se ve en la página `/qr`.
 
 ## Cambiar la URL de la carta (dominio propio)
+Ya hecho el 2026-12-20: `config/url.json` = `https://cafeteriariomartil.com/`, QR e imprenta regenerados. **Reimprime las tarjetas** si ya habías impreso alguna con la URL de github.io (siguen funcionando por la redirección mientras el dominio esté activo).
 La URL vive en **un solo sitio**: `config/url.json` (`{"url": "https://…/"}`). La usan el QR, la página `/qr`, la tarjeta, la hoja de imprenta y las comprobaciones. Para cambiarla:
 ```
 # 1. edita config/url.json (la URL termina en /)

@@ -1,7 +1,7 @@
 # SNAPSHOT (2026-12-16)
 
 ## Estado
-Tareas 1-27 hechas. Web publicada en GitHub Pages (con `noindex`) con fotos reales y el QR de imprenta (commit 74b1cbd, verificado en producción; desde 2026-12-20 hay 33 de 67 huecos con foto real, pendiente de push). Lighthouse móvil: Performance 100, Accesibilidad 100 (SEO 63 por el `noindex`, a propósito). Pendiente: que Adam asigne las fotos que faltan en `fotos-local/asignar.html` y datos del local.
+Tareas 1-27 hechas. Web publicada en https://cafeteriariomartil.com/ (GitHub Pages, sin `noindex`, QR con esa URL) con fotos reales y el QR de imprenta (commit 74b1cbd, verificado en producción; desde 2026-12-20 hay 33 de 67 huecos con foto real, pendiente de push). Lighthouse móvil: Performance 100, Accesibilidad 100 (SEO 63 por el `noindex`, a propósito). Pendiente: que Adam asigne las fotos que faltan en `fotos-local/asignar.html` y datos del local.
 
 ## Archivos
 - `data/carta.json`: fuente de verdad (24 categorías, 134 productos).

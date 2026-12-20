@@ -94,7 +94,7 @@ _(vacío)_
 - [x] 28. Push a main (74b1cbd) y comprobación en producción con Playwright a 375 px: las 9 fotos nuevas cargan, 0 imágenes rotas, 0 errores de consola, `noindex` presente.
 
 ## Decisiones 2026-12-16
-- `index.html` NO tenía `<meta name="robots" content="noindex">` aunque se pidió «mantenerlo»; lo añadí. Consecuencia: Lighthouse SEO baja a 63 (`is-crawlable`); Performance 100, Accesibilidad 100. Quitar el meta en la entrega final (tarea pendiente).
+- `index.html` NO tenía `<meta name="robots" content="noindex">` aunque se pidió «mantenerlo»; lo añadí. Consecuencia: Lighthouse SEO baja a 63 (`is-crawlable`); Performance 100, Accesibilidad 100. Meta quitado el 2026-12-20 (entrega final): SEO 100.
 - La hoja de imprenta no cabe en A4 con sangrado + marcas: 2×2 A6 con 3 mm de sangrado y marcas necesita 240 × 326 mm. El PDF tiene ese tamaño (imprimir en SRA3/A3). Anotado en ENTREGA.md.
 - `fotos-local/` añadido a `.gitignore` (30 fotos originales, el repo es público).
 - Fotos dudosas (media/baja) sin usar hasta que Adam confirme en `fotos-local/revisar.html`.
@@ -177,5 +177,11 @@ _(vacío)_
 - Verificación: `npm test` 50/50, `npm run validar` OK, Lighthouse móvil Performance 100 / Accesibilidad 100 (SEO 63 por `noindex`), capturas a 375 px de las categorías afectadas.
 - Avisos de encuadre (`⚠` en `foco-fotos.json`): varias fotos ocupan >75 % del encuadre porque la comida llena la foto (Fasi, Belga, Berlina…); la de Cap Salón y la de Especial de la Casa usan aspecto `original` para no cortar la comida.
 
+## Entrega final: dominio propio 2026-12-20
+- `gh api …/pages`: `cname: cafeteriariomartil.com`, `build_type: workflow`, `protected_domain_state: verified`, **`https_enforced: false`** (aviso a Adam: marcar «Enforce HTTPS» en Settings → Pages).
+- Hecho: `config/url.json` = `https://cafeteriariomartil.com/`; `npm run qr` regenerado; `npm run qr:comprobar` OK (12 QR + 2 comprobaciones de texto).
+- Hecho: quitado `<meta name="robots" content="noindex">` de `index.html` (`/qr` lo conserva).
+- Verificación local: tests 50/50, validar OK, Lighthouse móvil Performance 100 / Accesibilidad 100 / Best practices 100 / SEO 100.
+
 >RESUME HERE
-Pendiente: push de las fotos (confirmar con Adam) y comprobar producción. Luego: que Adam asigne los 34 huecos que siguen con recorte del PDF (`asignar.html`); push del workflow y comprobar producción (carta con imágenes, /qr y 4 descargas 200; carta-original, scripts/qr.js y tests/qr.spec.js 404). Luego: confirmar WhatsApp, pedir el @ de TikTok y el horario a los dueños; decidir el hueco 68; quitar `noindex` en la entrega final.
+Pendiente: push (confirmar con Adam) y comprobar producción en los tres dominios, `/qr` y las 4 descargas; carta-original, scripts/qr.js y tests/qr.spec.js 404. Adam: activar «Enforce HTTPS» y reimprimir tarjetas. Luego: que Adam asigne los 34 huecos que siguen con recorte del PDF (`asignar.html`); confirmar WhatsApp, pedir el @ de TikTok y el horario a los dueños; decidir el hueco 68.
