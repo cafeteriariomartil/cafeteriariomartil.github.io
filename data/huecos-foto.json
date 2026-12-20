@@ -1,5 +1,5 @@
 {
- "comentario": "68 huecos: 15 principales + 53 de producto (14 principales salen en los PDFs; `principal-bocadillos` es el hueco 68, foto real sin hueco en el PDF). foto_actual: real (foto del local), PDF (recorte de la carta impresa) o vacía. extraer-fotos.py sincroniza carta.json desde este archivo.",
+ "comentario": "69 huecos: 16 principales + 53 de producto (14 principales salen en los PDFs; `principal-bocadillos` y `principal-pancakes` son fotos reales sin hueco en el PDF). foto_actual: real (foto del local), PDF (recorte de la carta impresa) o vacía. extraer-fotos.py sincroniza carta.json desde este archivo.",
  "huecos": [
   {
    "id": "principal-milkshakes",
@@ -78,6 +78,15 @@
    "foto_actual": "real",
    "img": "img/cat-crepes.webp",
    "origen_real": "PHOTO-2026-12-19-19-05-46 4.jpg"
+  },
+  {
+   "id": "principal-pancakes",
+   "tipo": "principal",
+   "categoria": "pancakes",
+   "ubicacion_pdf": "Sin hueco en el PDF: foto real del local (pancakes con frutos rojos)",
+   "foto_actual": "real",
+   "img": "img/cat-pancakes.webp",
+   "origen_real": "PHOTO-2026-12-18-16-05-19.jpg"
   },
   {
    "id": "principal-gofres",
@@ -479,7 +488,7 @@
    "ubicacion_pdf": "Foto junto a «Cheesecake»",
    "foto_actual": "real",
    "img": "img/pasteleria-cheesecake.webp",
-   "origen_real": "PHOTO-2026-12-20-18-26-21.jpg"
+   "origen_real": "PHOTO-2026-12-18-16-04-18.jpg"
   },
   {
    "id": "producto-pasteleria-pasteles-a-elegir",

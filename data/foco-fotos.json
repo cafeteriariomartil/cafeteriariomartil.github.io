@@ -1124,39 +1124,6 @@
    ]
   },
   {
-   "archivo": "PHOTO-2026-12-20-18-26-21.jpg",
-   "hueco": "producto-pasteleria-cheesecake",
-   "img": "img/pasteleria-cheesecake.webp",
-   "caja": [
-    0.3,
-    0.2,
-    0.8,
-    0.72
-   ],
-   "centro": [
-    0.55,
-    0.46
-   ],
-   "aspecto": "3:4",
-   "zoom": 1.346,
-   "ventana": [
-    0.178,
-    0.088,
-    0.92,
-    0.831
-   ],
-   "centro_en_recorte_pct": [
-    50.1,
-    50.1
-   ],
-   "ocupa_pct": 70,
-   "nota": "Tarta de queso de pistacho con la cobertura goteando; la pizarra y el fondo quedan casi fuera.",
-   "recorte_px": [
-    720,
-    960
-   ]
-  },
-  {
    "archivo": "PHOTO-2026-12-20-18-25-42.jpg",
    "hueco": "principal-bocadillos",
    "img": "img/cat-bocadillos.webp",
@@ -1187,6 +1154,72 @@
    "recorte_px": [
     960,
     540
+   ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-18-16-04-18.jpg",
+   "hueco": "producto-pasteleria-cheesecake",
+   "img": "img/pasteleria-cheesecake.webp",
+   "caja": [
+    0.1,
+    0.33,
+    0.73,
+    0.69
+   ],
+   "centro": [
+    0.415,
+    0.51
+   ],
+   "aspecto": "3:4",
+   "zoom": 1.111,
+   "ventana": [
+    0.0,
+    0.172,
+    0.899,
+    0.847
+   ],
+   "centro_en_recorte_pct": [
+    46.2,
+    50.1
+   ],
+   "ocupa_pct": 70,
+   "nota": "Tarta de queso con frutos rojos; la mesa y el plato quedan casi fuera.",
+   "recorte_px": [
+    719,
+    960
+   ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-18-16-05-19.jpg",
+   "hueco": "principal-pancakes",
+   "img": "img/cat-pancakes.webp",
+   "caja": [
+    0.23,
+    0.37,
+    0.8,
+    0.73
+   ],
+   "centro": [
+    0.515,
+    0.55
+   ],
+   "aspecto": "4:3",
+   "zoom": 1.094,
+   "ventana": [
+    0.057,
+    0.293,
+    0.971,
+    0.807
+   ],
+   "centro_en_recorte_pct": [
+    50.1,
+    50.0
+   ],
+   "ocupa_pct": 70,
+   "nota": "Pancakes con frambuesas y arándanos, azúcar glas y salsa; el plato y el salón quedan fuera.",
+   "recorte_px": [
+    960,
+    720
    ]
   }
  ]

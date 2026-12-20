@@ -25,7 +25,7 @@ for h in huecos:
     H.append({"id": h["id"], "label": label, "cat": h["categoria"], "catNombre": c.get("nombre", h["categoria"]),
               "tipo": h["tipo"], "real": h.get("origen_real") if h["foto_actual"] == "real" else None})
 H.sort(key=lambda x: (orden.get(x["cat"], 99), x["tipo"] != "principal"))
-assert len(H) == 68, len(H)
+assert len(H) == 69, len(H)
 
 usadas = {h["real"] for h in H if h["real"]}
 dnuevas = FL / "nuevas"

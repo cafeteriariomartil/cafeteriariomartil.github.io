@@ -39,7 +39,7 @@ jobs:
           for x in data/huecos-foto.json data/foco-fotos.json; do
             [ ! -e "_site/$x" ] || { echo "No debe publicarse: $x"; exit 1; }
           done
-          for x in index.html img/favicon.svg data/carta.json data/secciones.json qr/index.html qr/qr-rio-martil.png qr/qr-rio-martil.svg qr/tarjeta-mesa-A6.pdf qr/hoja-A4-imprenta.pdf; do
+          for x in index.html img/favicon.svg img/logo-rio-martil.png img/logo-rio-martil@2x.png img/apple-touch-icon.png data/carta.json data/secciones.json qr/index.html qr/qr-rio-martil.png qr/qr-rio-martil.svg qr/tarjeta-mesa-A6.pdf qr/hoja-A4-imprenta.pdf; do
             [ -e "_site/$x" ] || { echo "Falta en el sitio: $x"; exit 1; }
           done
           find _site -type f | sort | sed 's|^_site/||' | grep -vE '^(img|css)/' ; echo "($(find _site/img -type f | wc -l) imágenes)"

@@ -11,3 +11,4 @@ for (const id of verticales) await expect(page.locator(`[data-categoria="${id}"]
 expect(huecos.filter((h) => h.tipo === 'principal')).toHaveLength(14);
 # Por: bocadillos ahora lleva banner (principal-bocadillos, hueco 68); se comprueba que no hay miniaturas (.foto) y que hay 1 .banner.
 await expect(page.locator('[data-categoria="bocadillos"] img')).toHaveCount(0);
+expect(huecos.filter((h) => h.tipo === 'principal')).toHaveLength(15);

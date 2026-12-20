@@ -609,6 +609,9 @@
     {
       "id": "pancakes",
       "nombre": "Pancakes",
+      "img": "img/cat-pancakes.webp",
+      "img_ratio": 1.33,
+      "img_pos": "50.1% 50%",
       "productos": [
         {
           "nombre": "Pancake Nutella",
@@ -667,7 +670,7 @@
           "disponible": true,
           "img": "img/pasteleria-cheesecake.webp",
           "img_ratio": 0.75,
-          "img_pos": "50.1% 50.1%",
+          "img_pos": "46.2% 50.1%",
           "alergenos": []
         },
         {

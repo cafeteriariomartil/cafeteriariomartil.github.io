@@ -194,5 +194,12 @@ _(vacío)_
 - Hecho: **hueco 68 cerrado**: `principal-bocadillos` (tipo principal, categoría bocadillos, sin hueco en el PDF) creado en `huecos-foto.json` con la foto del bocadillo de atún; ahora 15 principales + 53 de producto = 68. Test `imagenes.spec.js` actualizado a 15 (justificado en `sustituciones.txt`); `asignar-html.py` espera 68.
 - Resultado: **36/68 huecos con foto real** (33/67 antes).
 
+## Logo, cheesecake de frutos rojos y pancakes 2026-12-20
+- Hecho: `img/logo-rio-martil.png` (400 px, 33 KB) y `@2x` (800 px, 101 KB) con el fondo de cuadriculado quitado por saturación; `img/apple-touch-icon.png` (180 px sobre marrón). Cabecera de la carta con el logo de imagen (sin medallón ni «Cafetería · Tetería» aparte: el logo ya lo lleva). `favicon.svg` se mantiene: el logo no se lee a 32 px.
+- Decisión de Adam: **QR, tarjeta A6, hoja de imprenta y `/qr` sin cambios** (siguen con el logo tipográfico). Se revirtieron los cambios que había hecho en `scripts/qr.js`, `tests/qr.spec.js`, `print/` y `qr/`.
+- Hecho: vector negro del logo original `print/logo-rio-martil-negro.svg` (`scripts/logo-vector.py`, potracer; 45 contornos, 49 KB).
+- Hecho: `producto-pasteleria-cheesecake` con la foto de frutos rojos (3:4, 70 %); la de pistacho sale de la carta (el original sigue en `fotos-local/`). Nuevo hueco `principal-pancakes` (banner de Pancakes, 4:3, 70 %, «foto real sin hueco en el PDF»): 16 principales + 53 de producto = 69. Test `imagenes.spec.js` a 16 (justificado en `sustituciones.txt`).
+- Resultado: **37/69 huecos con foto real**.
+
 >RESUME HERE
-Pendiente: Adam crea el CNAME `www` y espera/fuerza el certificado (Settings → Pages: quitar y volver a poner el dominio) y marca «Enforce HTTPS». Luego repetir en producción: https en los tres dominios (redirigen a la carta), `/qr` carga y su QR decodifica la URL nueva, 4 descargas 200. Después: reimprimir tarjetas; que Adam asigne los 32 huecos con recorte del PDF; WhatsApp, @ de TikTok y horario; hueco 68.
+Pendiente: Adam crea el CNAME `www` y espera/fuerza el certificado (Settings → Pages: quitar y volver a poner el dominio) y marca «Enforce HTTPS». Luego repetir en producción: https en los tres dominios (redirigen a la carta), `/qr` carga y su QR decodifica la URL nueva, 4 descargas 200. Después: reimprimir tarjetas; que Adam asigne los 32 huecos con recorte del PDF; decidir si el logo de imagen va también en la tarjeta/`/qr` (hoy no); WhatsApp, @ de TikTok y horario; hueco 68.

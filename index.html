@@ -7,9 +7,11 @@
 <meta name="description" content="Carta digital de Cafetería Río Martil: desayunos, croissants, crepes, helados, zumos y más.">
 <meta name="theme-color" content="#3a2212">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" href="css/fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="css/fonts/lobster-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="css/fonts/lora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/logo-rio-martil.png" imagesrcset="img/logo-rio-martil.png 1x, img/logo-rio-martil@2x.png 2x" fetchpriority="high">
 <link rel="preload" href="data/carta.json" as="fetch" crossorigin>
 <link rel="stylesheet" href="css/estilos.css">
 <script src="js/app.js" defer></script>
@@ -28,11 +30,7 @@
 <a class="saltar" href="#carta">Saltar a la carta</a>
 <div class="hoja">
   <header class="portada">
-    <div class="medallon">
-      <svg class="flor" aria-hidden="true"><use href="#floron"/></svg>
-      <h1 class="logo"><span class="sr-only">Cafetería </span>Río Martil</h1>
-      <p class="tipo">Cafetería · Tetería</p>
-    </div>
+    <h1 class="logo"><img src="img/logo-rio-martil.png" srcset="img/logo-rio-martil.png 1x, img/logo-rio-martil@2x.png 2x" width="340" height="303" fetchpriority="high" alt="Cafetería Río Martil · Tetería"></h1>
     <div class="lemas" id="lemas"></div>
     <ul class="enlaces" id="enlaces" aria-label="Contacto y redes"></ul>
   </header>
