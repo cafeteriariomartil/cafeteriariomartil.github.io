@@ -183,5 +183,11 @@ _(vacío)_
 - Hecho: quitado `<meta name="robots" content="noindex">` de `index.html` (`/qr` lo conserva).
 - Verificación local: tests 50/50, validar OK, Lighthouse móvil Performance 100 / Accesibilidad 100 / Best practices 100 / SEO 100.
 
+## Producción tras el push 2026-12-20 (ea0e7a2)
+- Workflow `Publicar carta` OK. Por http en cafeteriariomartil.com: carta 200 sin `noindex`, `/qr/` y las 4 descargas 200, `scripts/qr.js` y `tests/qr.spec.js` 404, foto nueva 200. `http://cafeteriariomartil.github.io/` da 301 a `http://cafeteriariomartil.com/`.
+- **Falla HTTPS:** `https://cafeteriariomartil.com` da «no alternative certificate subject name» (`https_certificate: null`, `https_enforced: false`): GitHub aún no ha emitido el certificado. El DNS del apex es correcto (4 IP de Pages) y el CAA permite letsencrypt.
+- **Falla `www`:** `www.cafeteriariomartil.com` no resuelve (sin registro DNS; probado con 8.8.8.8 y 1.1.1.1). Falta el CNAME `www` → `cafeteriariomartil.github.io`.
+- Sin comprobar aún por falta de HTTPS: https en los tres dominios y que el QR de `/qr` decodifica la URL nueva desde producción.
+
 >RESUME HERE
-Pendiente: push (confirmar con Adam) y comprobar producción en los tres dominios, `/qr` y las 4 descargas; carta-original, scripts/qr.js y tests/qr.spec.js 404. Adam: activar «Enforce HTTPS» y reimprimir tarjetas. Luego: que Adam asigne los 34 huecos que siguen con recorte del PDF (`asignar.html`); confirmar WhatsApp, pedir el @ de TikTok y el horario a los dueños; decidir el hueco 68.
+Pendiente: Adam crea el CNAME `www` y espera/fuerza el certificado (Settings → Pages: quitar y volver a poner el dominio) y marca «Enforce HTTPS». Luego repetir en producción: https en los tres dominios (redirigen a la carta), `/qr` carga y su QR decodifica la URL nueva, 4 descargas 200. Después: reimprimir tarjetas; que Adam asigne los 34 huecos con recorte del PDF; WhatsApp, @ de TikTok y horario; hueco 68.
