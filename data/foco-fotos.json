@@ -1089,6 +1089,105 @@
     720,
     960
    ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-20-18-25-57.jpg",
+   "hueco": "principal-pizza",
+   "img": "img/cat-pizza.webp",
+   "caja": [
+    0.19,
+    0.0,
+    0.78,
+    1.0
+   ],
+   "centro": [
+    0.485,
+    0.5
+   ],
+   "aspecto": "4:3",
+   "zoom": 1.0,
+   "ventana": [
+    0.109,
+    0.0,
+    0.859,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    50.1,
+    50.0
+   ],
+   "ocupa_pct": 100,
+   "nota": "Pizza entera con jalapeños y champiñones; la tabla y la mesa de acero quedan fuera. ⚠ ocupa 100 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    960,
+    720
+   ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-20-18-26-21.jpg",
+   "hueco": "producto-pasteleria-cheesecake",
+   "img": "img/pasteleria-cheesecake.webp",
+   "caja": [
+    0.3,
+    0.2,
+    0.8,
+    0.72
+   ],
+   "centro": [
+    0.55,
+    0.46
+   ],
+   "aspecto": "3:4",
+   "zoom": 1.346,
+   "ventana": [
+    0.178,
+    0.088,
+    0.92,
+    0.831
+   ],
+   "centro_en_recorte_pct": [
+    50.1,
+    50.1
+   ],
+   "ocupa_pct": 70,
+   "nota": "Tarta de queso de pistacho con la cobertura goteando; la pizarra y el fondo quedan casi fuera.",
+   "recorte_px": [
+    720,
+    960
+   ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-20-18-25-42.jpg",
+   "hueco": "principal-bocadillos",
+   "img": "img/cat-bocadillos.webp",
+   "caja": [
+    0.17,
+    0.15,
+    0.89,
+    0.77
+   ],
+   "centro": [
+    0.53,
+    0.46
+   ],
+   "aspecto": "original",
+   "zoom": 1.0,
+   "ventana": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    53.0,
+    46.0
+   ],
+   "ocupa_pct": 72,
+   "nota": "Bocadillo de atún con el pepino; el plato y la mesa quedan fuera. ⚠ aspecto original en vez de 4:3 para no cortar la comida",
+   "recorte_px": [
+    960,
+    540
+   ]
   }
  ]
 }

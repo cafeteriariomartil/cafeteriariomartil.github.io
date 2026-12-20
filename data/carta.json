@@ -148,6 +148,9 @@
     {
       "id": "bocadillos",
       "nombre": "Bocadillos",
+      "img": "img/cat-bocadillos.webp",
+      "img_ratio": 1.78,
+      "img_pos": "53% 46%",
       "productos": [
         {
           "nombre": "Bocadillo de atún",
@@ -663,7 +666,8 @@
           "precio": 4.0,
           "disponible": true,
           "img": "img/pasteleria-cheesecake.webp",
-          "img_ratio": 1.74,
+          "img_ratio": 0.75,
+          "img_pos": "50.1% 50.1%",
           "alergenos": []
         },
         {
@@ -1210,7 +1214,8 @@
       "id": "pizza",
       "nombre": "Pizza",
       "img": "img/cat-pizza.webp",
-      "img_ratio": 1.59,
+      "img_ratio": 1.33,
+      "img_pos": "50.1% 50%",
       "productos": [
         {
           "nombre": "Pizza margarita",

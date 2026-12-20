@@ -1,7 +1,7 @@
 # SNAPSHOT (2026-12-16)
 
 ## Estado
-Tareas 1-27 hechas. Web publicada en https://cafeteriariomartil.com/ (GitHub Pages, sin `noindex`, QR con esa URL) con fotos reales y el QR de imprenta (commit 74b1cbd, verificado en producción; desde 2026-12-20 hay 33 de 67 huecos con foto real, pendiente de push). Lighthouse móvil: Performance 100, Accesibilidad 100 (SEO 63 por el `noindex`, a propósito). Pendiente: que Adam asigne las fotos que faltan en `fotos-local/asignar.html` y datos del local.
+Tareas 1-27 hechas. Web publicada en https://cafeteriariomartil.com/ (GitHub Pages, sin `noindex`, QR con esa URL) con fotos reales y el QR de imprenta (commit 74b1cbd, verificado en producción; desde 2026-12-20 hay 36 de 68 huecos con foto real). Lighthouse móvil: Performance 100, Accesibilidad 100 (SEO 63 por el `noindex`, a propósito). Pendiente: que Adam asigne las fotos que faltan en `fotos-local/asignar.html` y datos del local.
 
 ## Archivos
 - `data/carta.json`: fuente de verdad (24 categorías, 134 productos).
@@ -9,13 +9,13 @@ Tareas 1-27 hechas. Web publicada en https://cafeteriariomartil.com/ (GitHub Pag
 - `.claude/skills/`: `design-taste-frontend`, `emil-design-eng`, `impeccable` (copiadas de xbuyer-web), `verificar` (vacía, tarea 8).
 - `tests/carta.spec.js`, `playwright.config.js`: test E2E (servidor en :8123).
 - `.venv/` + `requirements.txt`: PyMuPDF, Pillow.
-- `scripts/validar-carta.mjs`, `scripts/recortes.json`, `scripts/extraer-fotos.py`; `img/` (67 .webp, una por hueco: 33 reales del local + recortes del PDF; `cat-*` = foto principal de categoría).
+- `scripts/validar-carta.mjs`, `scripts/recortes.json`, `scripts/extraer-fotos.py`; `img/` (68 .webp, una por hueco: 36 reales del local + recortes del PDF; `cat-*` = foto principal de categoría).
 - `.claude/settings.json` + `.claude/hooks/*`: PostToolUse (carta.json), PreToolUse (`pre-bash.sh` → `pre-bash.py`: `git push` en cualquier segmento de la cadena, fuera de comillas), Stop (tests), SessionStart compact.
 - `index.html` (carcasa sin texto de producto), `css/estilos.css`, `css/fonts/*.woff2`, `js/app.js` (un solo archivo: render, buscador, nav activa), `data/secciones.json` (agrupación en 5 secciones).
 - `scripts/servidor.mjs`: servidor estático (puerto 8123).
 - `tests/`: `carta.spec.js` (carga + capturas + fotos sin romper), `funciones.spec.js` (precios, chips, badges, Agotado, buscador, nav, info, reduced-motion, barra compacta móvil), `imagenes.spec.js`, `hook-pre-bash.spec.js` (20 casos del hook). Total 40 tests.
 - `scripts/qr.js` (`npm run qr`) → `print/qr-rio-martil.{svg,png}` (ECC H, 2400 px), `print/tarjeta-mesa-A6.{html,pdf,png}`, `print/hoja-A4-imprenta.{html,pdf,png}` (4×A6, sangrado 3 mm, marcas; hoja de 240×326 mm). `scripts/leer-qr.js` comprueba con jsQR que el QR decodifica la URL exacta.
-- Fotos por huecos: `data/huecos-foto.json` (14 principales + 53 de producto; `foto_actual` real/PDF/vacía; fuente de verdad de qué lleva foto). `scripts/recortes.json` = cajas por id de hueco. `extraer-fotos.py` recorta los PDF y sincroniza `img` de `carta.json`. Originales en `fotos-local/` (ignorado por git; `asignar.html` lo genera `scripts/asignar-html.py`; `identificacion.csv` y `revisar.html` son el flujo anterior). Masters editados en `~/Fotos-clientes/rio-martil/` (skill `editar-fotos`). `scripts/lighthouse.mjs` (`npm run lighthouse`).
+- Fotos por huecos: `data/huecos-foto.json` (15 principales + 53 de producto = 68; `foto_actual` real/PDF/vacía; fuente de verdad de qué lleva foto). `scripts/recortes.json` = cajas por id de hueco. `extraer-fotos.py` recorta los PDF y sincroniza `img` de `carta.json`. Originales en `fotos-local/` (ignorado por git; `asignar.html` lo genera `scripts/asignar-html.py`; `identificacion.csv` y `revisar.html` son el flujo anterior). Masters editados en `~/Fotos-clientes/rio-martil/` (skill `editar-fotos`). `scripts/lighthouse.mjs` (`npm run lighthouse`).
 
 ## Esquema de carta.json
 `info{nombre, subtitulo, lema, lema_ca, valores, moneda, instagram, tiktok, direccion, maps?, telefono, whatsapp, horario}` +

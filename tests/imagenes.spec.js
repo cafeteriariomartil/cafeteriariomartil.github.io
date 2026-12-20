@@ -20,8 +20,8 @@ test('no hay imágenes sueltas en img/ fuera de los huecos', () => {
   expect(enDisco.filter((f) => !rutas.has(f))).toEqual([]);
 });
 
-test('huecos-foto.json: 14 principales + 53 de producto, cada uno con su foto en carta.json', () => {
-  expect(huecos.filter((h) => h.tipo === 'principal')).toHaveLength(14);
+test('huecos-foto.json: 15 principales + 53 de producto, cada uno con su foto en carta.json', () => {
+  expect(huecos.filter((h) => h.tipo === 'principal')).toHaveLength(15);
   expect(huecos.filter((h) => h.tipo === 'producto')).toHaveLength(53);
   expect(new Set(huecos.map((h) => h.id)).size).toBe(huecos.length);
   for (const h of huecos.filter((x) => x.foto_actual !== 'vacía')) expect(rutas.has(h.img), `${h.id} → ${h.img}`).toBe(true);

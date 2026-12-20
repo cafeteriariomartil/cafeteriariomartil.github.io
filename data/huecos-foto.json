@@ -1,5 +1,5 @@
 {
- "comentario": "68 huecos pedidos; en los PDFs salen 14 principales + 53 de producto = 67 (ver BACKLOG.md). foto_actual: real (foto del local), PDF (recorte de la carta impresa) o vacía. extraer-fotos.py sincroniza carta.json desde este archivo.",
+ "comentario": "68 huecos: 15 principales + 53 de producto (14 principales salen en los PDFs; `principal-bocadillos` es el hueco 68, foto real sin hueco en el PDF). foto_actual: real (foto del local), PDF (recorte de la carta impresa) o vacía. extraer-fotos.py sincroniza carta.json desde este archivo.",
  "huecos": [
   {
    "id": "principal-milkshakes",
@@ -26,6 +26,15 @@
    "foto_actual": "real",
    "img": "img/cat-tortillas.webp",
    "origen_real": "646e96d1-877a-436e-9101-0dbf41c77239.JPG"
+  },
+  {
+   "id": "principal-bocadillos",
+   "tipo": "principal",
+   "categoria": "bocadillos",
+   "ubicacion_pdf": "Sin hueco en el PDF: foto real del local (bocadillo de atún); es el hueco 68",
+   "foto_actual": "real",
+   "img": "img/cat-bocadillos.webp",
+   "origen_real": "PHOTO-2026-12-20-18-25-42.jpg"
   },
   {
    "id": "principal-saludables",
@@ -104,8 +113,9 @@
    "tipo": "principal",
    "categoria": "pizza",
    "ubicacion_pdf": "Pizza sobre tabla (p. 9)",
-   "foto_actual": "PDF",
-   "img": "img/cat-pizza.webp"
+   "foto_actual": "real",
+   "img": "img/cat-pizza.webp",
+   "origen_real": "PHOTO-2026-12-20-18-25-57.jpg"
   },
   {
    "id": "principal-cap-salon",
@@ -467,8 +477,9 @@
    "producto": "Cheesecake",
    "producto_id": "pasteleria-cheesecake",
    "ubicacion_pdf": "Foto junto a «Cheesecake»",
-   "foto_actual": "PDF",
-   "img": "img/pasteleria-cheesecake.webp"
+   "foto_actual": "real",
+   "img": "img/pasteleria-cheesecake.webp",
+   "origen_real": "PHOTO-2026-12-20-18-26-21.jpg"
   },
   {
    "id": "producto-pasteleria-pasteles-a-elegir",

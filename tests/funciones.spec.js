@@ -122,7 +122,8 @@ test('fotos solo en los huecos: banner por categoría con foto principal y minia
   await expect(page.locator('[data-categoria="copas"] .banner')).toHaveCount(0);
   await expect(page.locator('[data-categoria="copas"] .foto')).toHaveCount(8);
   // productos sin foto: sin miniatura, sin placeholder
-  await expect(page.locator('[data-categoria="bocadillos"] img')).toHaveCount(0);
+  await expect(page.locator('[data-categoria="bocadillos"] .foto')).toHaveCount(0); // sus 3 productos no tienen hueco propio
+  await expect(page.locator('[data-categoria="bocadillos"] .banner')).toHaveCount(1); // hueco 68: principal-bocadillos
   await expect(page.locator('[data-categoria="crepes"] .foto')).toHaveCount(0);
   await expect(page.locator('[data-categoria="crepes"] .banner')).toHaveCount(1);
   const conFoto = carta.categorias.flatMap((c) => c.productos).filter((p) => p.img).length;

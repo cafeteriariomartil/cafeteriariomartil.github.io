@@ -8,3 +8,6 @@
 # (cualquier foto, no solo dos categorías; también las miniaturas). img_vertical ya no existe.
 expect(verticales.sort()).toEqual(['crepes', 'helados']);
 for (const id of verticales) await expect(page.locator(`[data-categoria="${id}"] .banner.vertical`)).toHaveAttribute('height', '640');
+expect(huecos.filter((h) => h.tipo === 'principal')).toHaveLength(14);
+# Por: bocadillos ahora lleva banner (principal-bocadillos, hueco 68); se comprueba que no hay miniaturas (.foto) y que hay 1 .banner.
+await expect(page.locator('[data-categoria="bocadillos"] img')).toHaveCount(0);
