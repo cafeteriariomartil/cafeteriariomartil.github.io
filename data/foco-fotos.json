@@ -68,39 +68,6 @@
    ]
   },
   {
-   "archivo": "140c0d49-c097-4ae6-b582-cc5f6b8b815d.JPG",
-   "hueco": "principal-crepes",
-   "img": "img/cat-crepes.webp",
-   "caja": [
-    0.2,
-    0.27,
-    0.88,
-    0.86
-   ],
-   "centro": [
-    0.54,
-    0.565
-   ],
-   "aspecto": "3:4",
-   "zoom": 1.149,
-   "ventana": [
-    0.105,
-    0.13,
-    0.975,
-    1.0
-   ],
-   "centro_en_recorte_pct": [
-    50.0,
-    50.0
-   ],
-   "ocupa_pct": 78,
-   "nota": "Crepe con las dos fresas con nata; los zigzags de dulce de leche quedan fuera. ⚠ ocupa 78 % del encuadre (más del 75 %) porque no hay más foto alrededor",
-   "recorte_px": [
-    720,
-    960
-   ]
-  },
-  {
    "archivo": "98469064-59fc-467f-8ed0-167b52f2b99d.JPG",
    "hueco": "principal-gofres",
    "img": "img/cat-gofres.webp",
@@ -128,39 +95,6 @@
    ],
    "ocupa_pct": 76,
    "nota": "El gofre con fruta; la pizarra y el vaso del fondo quedan fuera.",
-   "recorte_px": [
-    960,
-    720
-   ]
-  },
-  {
-   "archivo": "65118a63-d3c2-45ee-ad84-3269dfa71541.JPG",
-   "hueco": "principal-zumos-smoothies",
-   "img": "img/cat-zumos-smoothies.webp",
-   "caja": [
-    0.25,
-    0.18,
-    0.69,
-    0.87
-   ],
-   "centro": [
-    0.47,
-    0.525
-   ],
-   "aspecto": "4:3",
-   "zoom": 1.053,
-   "ventana": [
-    0.114,
-    0.05,
-    0.826,
-    1.0
-   ],
-   "centro_en_recorte_pct": [
-    50.0,
-    50.0
-   ],
-   "ocupa_pct": 73,
-   "nota": "Contenido de los dos vasos con la fresa y el limón de adorno, no el vaso vacío ni la barra.",
    "recorte_px": [
     960,
     720
@@ -234,8 +168,8 @@
   },
   {
    "archivo": "3dcc4b51-7602-436c-afbc-0fad30d2249e.JPG",
-   "hueco": "producto-desayunos-marroquies-desayuno-maghribi",
-   "img": "img/desayunos-marroquies-desayuno-maghribi.webp",
+   "hueco": "producto-desayunos-marroquies-desayuno-bladi",
+   "img": "img/desayunos-marroquies-desayuno-bladi.webp",
    "caja": [
     0.09,
     0.05,
@@ -369,32 +303,32 @@
    "hueco": "producto-croissants-salados-pollo-y-mostaza",
    "img": "img/croissants-salados-pollo-y-mostaza.webp",
    "caja": [
-    0.12,
-    0.17,
-    0.76,
-    0.79
+    0.2,
+    0.05,
+    0.93,
+    0.88
    ],
    "centro": [
-    0.44,
-    0.48
+    0.565,
+    0.465
    ],
    "aspecto": "original",
-   "zoom": 1.136,
+   "zoom": 1.0,
    "ventana": [
     0.0,
-    0.04,
-    0.88,
-    0.92
+    0.0,
+    1.0,
+    1.0
    ],
    "centro_en_recorte_pct": [
-    50.0,
-    50.0
+    56.5,
+    46.5
    ],
-   "ocupa_pct": 73,
-   "nota": "Croissant con pollo, mostaza y pepino; la bandeja y el fondo fuera.",
+   "ocupa_pct": 83,
+   "nota": "Croissant de pollo con pepino y tomate; foto girada 90° (sentido horario). ⚠ ocupa 83 % del encuadre (más del 75 %) porque no hay más foto alrededor",
    "recorte_px": [
-    540,
-    960
+    960,
+    540
    ]
   },
   {
@@ -432,8 +366,8 @@
   },
   {
    "archivo": "62bff760-ba1e-40a0-9172-b2c8d0c8b66d.JPG",
-   "hueco": "producto-croissants-salados-pavo-y-huevo",
-   "img": "img/croissants-salados-pavo-y-huevo.webp",
+   "hueco": "producto-desayunos-internacionales-desayuno-frances",
+   "img": "img/desayunos-internacionales-desayuno-frances.webp",
    "caja": [
     0.25,
     0.22,
@@ -597,8 +531,8 @@
   },
   {
    "archivo": "89c0c319-54e5-41bf-83ac-340ae71e15f5.JPG",
-   "hueco": "producto-copas-banana-split",
-   "img": "img/copas-banana-split.webp",
+   "hueco": "producto-especial-casa-zaazaa-pequeno",
+   "img": "img/especial-casa-zaazaa-pequeno.webp",
    "caja": [
     0.12,
     0.26,
@@ -629,42 +563,9 @@
    ]
   },
   {
-   "archivo": "87ba3dbb-60c6-46da-8626-f08b20e4b8d2.JPG",
-   "hueco": "producto-copas-copa-dubai",
-   "img": "img/copas-copa-dubai.webp",
-   "caja": [
-    0.2,
-    0.28,
-    0.8,
-    0.63
-   ],
-   "centro": [
-    0.5,
-    0.455
-   ],
-   "aspecto": "4:3",
-   "zoom": 1.093,
-   "ventana": [
-    0.043,
-    0.198,
-    0.957,
-    0.712
-   ],
-   "centro_en_recorte_pct": [
-    50.0,
-    50.0
-   ],
-   "ocupa_pct": 68,
-   "nota": "Crema con pistacho dentro de la copa; pie, plato y servilleta fuera.",
-   "recorte_px": [
-    960,
-    720
-   ]
-  },
-  {
    "archivo": "0aa7d07f-c195-43a4-af73-279ccce96edc.JPG",
-   "hueco": "producto-copas-copa-frutos-rojos",
-   "img": "img/copas-copa-frutos-rojos.webp",
+   "hueco": "producto-especial-casa-zaazaa-grande",
+   "img": "img/especial-casa-zaazaa-grande.webp",
    "caja": [
     0.15,
     0.3,
@@ -729,8 +630,8 @@
   },
   {
    "archivo": "12e7cc5e-f6a4-4144-9f63-dfe324a1bfee.JPG",
-   "hueco": "producto-especial-casa-zaazaa-grande",
-   "img": "img/especial-casa-zaazaa-grande.webp",
+   "hueco": "producto-copas-copa-tropical",
+   "img": "img/copas-copa-tropical.webp",
    "caja": [
     0.19,
     0.21,
@@ -755,6 +656,435 @@
    ],
    "ocupa_pct": 80,
    "nota": "Batido con la fruta del dragón y el mango; la cuchara y el plato fuera. ⚠ ocupa 80 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    720,
+    960
+   ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-19-19-00-48.jpg",
+   "hueco": "principal-saludables",
+   "img": "img/cat-saludables.webp",
+   "caja": [
+    0.04,
+    0.23,
+    0.92,
+    0.78
+   ],
+   "centro": [
+    0.48,
+    0.505
+   ],
+   "aspecto": "4:3",
+   "zoom": 1.0,
+   "ventana": [
+    0.0,
+    0.104,
+    1.0,
+    0.904
+   ],
+   "centro_en_recorte_pct": [
+    48.0,
+    50.1
+   ],
+   "ocupa_pct": 88,
+   "nota": "Bagel de salmón y aguacate con su lechuga; el plato y el mármol quedan casi fuera. ⚠ ocupa 88 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    960,
+    720
+   ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-19-19-05-45.jpg",
+   "hueco": "producto-desayunos-marroquies-desayuno-fasi",
+   "img": "img/desayunos-marroquies-desayuno-fasi.webp",
+   "caja": [
+    0.13,
+    0.2,
+    0.87,
+    0.9
+   ],
+   "centro": [
+    0.5,
+    0.55
+   ],
+   "aspecto": "4:3",
+   "zoom": 1.0,
+   "ventana": [
+    0.124,
+    0.0,
+    0.874,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    50.1,
+    55.0
+   ],
+   "ocupa_pct": 99,
+   "nota": "Sartén con huevos; las asas y la tabla quedan fuera. ⚠ ocupa 99 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    960,
+    720
+   ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-19-19-05-46 2.jpg",
+   "hueco": "producto-desayunos-internacionales-desayuno-espanol",
+   "img": "img/desayunos-internacionales-desayuno-espanol.webp",
+   "caja": [
+    0.08,
+    0.34,
+    0.95,
+    0.91
+   ],
+   "centro": [
+    0.515,
+    0.625
+   ],
+   "aspecto": "3:4",
+   "zoom": 1.0,
+   "ventana": [
+    0.0,
+    0.249,
+    1.0,
+    0.999
+   ],
+   "centro_en_recorte_pct": [
+    51.5,
+    50.1
+   ],
+   "ocupa_pct": 87,
+   "nota": "Tostadas con aceite, tomate y pepino; el fondo del local queda fuera. ⚠ ocupa 87 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    720,
+    960
+   ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-19-19-05-46 3.jpg",
+   "hueco": "producto-desayunos-marroquies-desayuno-especial-de-casa",
+   "img": "img/desayunos-marroquies-desayuno-especial-de-casa.webp",
+   "caja": [
+    0.04,
+    0.03,
+    0.98,
+    0.85
+   ],
+   "centro": [
+    0.51,
+    0.44
+   ],
+   "aspecto": "original",
+   "zoom": 1.0,
+   "ventana": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    51.0,
+    44.0
+   ],
+   "ocupa_pct": 94,
+   "nota": "Tajín de huevos con tomate en la sartén. ⚠ ocupa 94 % del encuadre (más del 75 %) porque no hay más foto alrededor ⚠ aspecto original en vez de 4:3 para no cortar la comida",
+   "recorte_px": [
+    960,
+    602
+   ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-19-19-05-46 4.jpg",
+   "hueco": "principal-crepes",
+   "img": "img/cat-crepes.webp",
+   "caja": [
+    0.2,
+    0.07,
+    0.8,
+    0.78
+   ],
+   "centro": [
+    0.5,
+    0.425
+   ],
+   "aspecto": "3:4",
+   "zoom": 1.0,
+   "ventana": [
+    0.0,
+    0.0,
+    1.0,
+    0.998
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    42.6
+   ],
+   "ocupa_pct": 71,
+   "nota": "Crepe con chocolate, plátano y fresa sobre pizarra; la pizarra queda casi toda fuera.",
+   "recorte_px": [
+    630,
+    840
+   ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-19-19-05-46.jpg",
+   "hueco": "producto-desayunos-internacionales-desayuno-belga",
+   "img": "img/desayunos-internacionales-desayuno-belga.webp",
+   "caja": [
+    0.0,
+    0.14,
+    1.0,
+    0.87
+   ],
+   "centro": [
+    0.5,
+    0.505
+   ],
+   "aspecto": "3:4",
+   "zoom": 1.0,
+   "ventana": [
+    0.0,
+    0.13,
+    1.0,
+    0.88
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    50.0
+   ],
+   "ocupa_pct": 100,
+   "nota": "Plato de salchichas, tomate, queso y ensalada. ⚠ ocupa 100 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    720,
+    960
+   ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-19-19-05-47 3.jpg",
+   "hueco": "producto-croissants-dulces-arandanos",
+   "img": "img/croissants-dulces-arandanos.webp",
+   "caja": [
+    0.17,
+    0.1,
+    0.78,
+    0.97
+   ],
+   "centro": [
+    0.475,
+    0.535
+   ],
+   "aspecto": "4:3",
+   "zoom": 1.0,
+   "ventana": [
+    0.099,
+    0.0,
+    0.849,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    50.1,
+    53.5
+   ],
+   "ocupa_pct": 87,
+   "nota": "Croissant de nata y arándanos con la nata del plato. ⚠ ocupa 87 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    960,
+    720
+   ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-19-19-05-47.jpg",
+   "hueco": "producto-croissants-salados-atun-y-aguacate",
+   "img": "img/croissants-salados-atun-y-aguacate.webp",
+   "caja": [
+    0.14,
+    0.02,
+    0.88,
+    0.88
+   ],
+   "centro": [
+    0.51,
+    0.45
+   ],
+   "aspecto": "4:3",
+   "zoom": 1.0,
+   "ventana": [
+    0.068,
+    0.0,
+    0.95,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    50.1,
+    45.0
+   ],
+   "ocupa_pct": 86,
+   "nota": "Croissant de atún y aguacate con el pepino. ⚠ ocupa 86 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    960,
+    720
+   ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-19-19-18-27.jpg",
+   "hueco": "principal-zumos-smoothies",
+   "img": "img/cat-zumos-smoothies.webp",
+   "caja": [
+    0.3,
+    0.0,
+    0.98,
+    0.93
+   ],
+   "centro": [
+    0.64,
+    0.465
+   ],
+   "aspecto": "3:4",
+   "zoom": 1.0,
+   "ventana": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    64.0,
+    46.5
+   ],
+   "ocupa_pct": 93,
+   "nota": "Zumo de naranja con la pajita y la servilleta; el salón queda al fondo. ⚠ ocupa 93 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    720,
+    960
+   ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-19-19-18-36.jpg",
+   "hueco": "principal-cap-salon",
+   "img": "img/cat-cap-salon.webp",
+   "caja": [
+    0.09,
+    0.07,
+    0.97,
+    0.98
+   ],
+   "centro": [
+    0.53,
+    0.525
+   ],
+   "aspecto": "original",
+   "zoom": 1.0,
+   "ventana": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    53.0,
+    52.5
+   ],
+   "ocupa_pct": 91,
+   "nota": "Ensalada en la fuente negra. ⚠ ocupa 91 % del encuadre (más del 75 %) porque no hay más foto alrededor ⚠ aspecto original en vez de 4:3 para no cortar la comida",
+   "recorte_px": [
+    960,
+    540
+   ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-19-19-18-43.jpg",
+   "hueco": "producto-helados-la-berlina-con-helado",
+   "img": "img/helados-la-berlina-con-helado.webp",
+   "caja": [
+    0.24,
+    0.2,
+    0.96,
+    0.68
+   ],
+   "centro": [
+    0.6,
+    0.44
+   ],
+   "aspecto": "4:3",
+   "zoom": 1.0,
+   "ventana": [
+    0.0,
+    0.097,
+    1.0,
+    0.782
+   ],
+   "centro_en_recorte_pct": [
+    60.0,
+    50.1
+   ],
+   "ocupa_pct": 72,
+   "nota": "Berlina con chocolate y Oreo; el borde del plato queda fuera.",
+   "recorte_px": [
+    960,
+    720
+   ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-19-19-19-02.jpg",
+   "hueco": "producto-helados-cookie-con-helado",
+   "img": "img/helados-cookie-con-helado.webp",
+   "caja": [
+    0.12,
+    0.1,
+    0.9,
+    0.7
+   ],
+   "centro": [
+    0.51,
+    0.4
+   ],
+   "aspecto": "4:3",
+   "zoom": 1.0,
+   "ventana": [
+    0.0,
+    0.025,
+    1.0,
+    0.774
+   ],
+   "centro_en_recorte_pct": [
+    51.0,
+    50.1
+   ],
+   "ocupa_pct": 80,
+   "nota": "Cookie con bola de helado, malvaviscos y pistacho. ⚠ ocupa 80 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "recorte_px": [
+    960,
+    720
+   ]
+  },
+  {
+   "archivo": "PHOTO-2026-12-19-19-19-20.jpg",
+   "hueco": "principal-cafes-1",
+   "img": "img/cat-cafes.webp",
+   "caja": [
+    0.06,
+    0.12,
+    0.88,
+    0.8
+   ],
+   "centro": [
+    0.47,
+    0.46
+   ],
+   "aspecto": "3:4",
+   "zoom": 1.0,
+   "ventana": [
+    0.0,
+    0.084,
+    1.0,
+    0.834
+   ],
+   "centro_en_recorte_pct": [
+    47.0,
+    50.1
+   ],
+   "ocupa_pct": 91,
+   "nota": "Latte en vaso con pajita y platillo. ⚠ ocupa 91 % del encuadre (más del 75 %) porque no hay más foto alrededor",
    "recorte_px": [
     720,
     960

@@ -168,5 +168,14 @@ _(vacío)_
 
 - Hecho 2026-12-16: Pages pasado a GitHub Actions (`gh api -X PUT …/pages -f build_type=workflow` → `build_type: "workflow"`). Workflow `Publicar carta` ajustado: publica solo `index.html css js img qr` + `data/carta.json` + `data/secciones.json` (lo único que carga `js/app.js`; favicon en `img/`); un paso nuevo falla si se cuela `scripts/ tests/ print/ carta-original/ config/ fotos-local/ entrega/` o los `.md`, o si falta algo necesario. ENTREGA.md: ahora aplica el caso Actions (sin `CNAME` ni `git pull`); el de rama queda como nota.
 
+## Fotos: asignación manual (asignar.html) 2026-12-20
+- Hecho: `scripts/asignar-html.py` → `fotos-local/asignar.html` (buscador de huecos, aviso de duplicados, contador X/67, huecos vacíos, progreso en localStorage, «Copiar resultado»). Adam lo rellenó y pasó el JSON.
+- Hecho: `5cc34795` (Pollo y Mostaza) girada 90° horario desde el original, re-editada (aspecto original, zoom 1) y su caja recalculada. Ninguna otra foto (publicadas ni nuevas) está girada ni lleva EXIF de orientación (revisado en hoja de contacto de las 44 de `fotos-local/`).
+- Hecho: 13 fotos nuevas editadas (editar-fotos, preset comida) y colocadas, con su caja en `foco-fotos.json`; 5 publicadas movidas de hueco (Maghribi→Bladi, Pavo y Huevo→Desayuno Francés, Copa Frutos Rojos→Zaazaa grande, Zaazaa grande→Copa Tropical, Banana Split→Zaazaa pequeño); quitadas 3 (`140c0d49` y `65118a63`, sustituidas por fotos nuevas en banner de crepes y de zumos, y `87ba3dbb` Copa Dubái).
+- Huecos liberados (vuelven al recorte del PDF): Banana Split, Copa Dubái, Copa Frutos Rojos, Pavo y Huevo, Desayuno Maghribi.
+- Resultado: 33/67 huecos con foto real (23 antes). Sin asignar a propósito: `PHOTO-2026-12-19-19-05-47 2.jpg` (omelette con tostadas y ensalada).
+- Verificación: `npm test` 50/50, `npm run validar` OK, Lighthouse móvil Performance 100 / Accesibilidad 100 (SEO 63 por `noindex`), capturas a 375 px de las categorías afectadas.
+- Avisos de encuadre (`⚠` en `foco-fotos.json`): varias fotos ocupan >75 % del encuadre porque la comida llena la foto (Fasi, Belga, Berlina…); la de Cap Salón y la de Especial de la Casa usan aspecto `original` para no cortar la comida.
+
 >RESUME HERE
-Pendiente: push del workflow y comprobar producción (carta con imágenes, /qr y 4 descargas 200; carta-original, scripts/qr.js y tests/qr.spec.js 404). Luego: confirmar WhatsApp, pedir el @ de TikTok y el horario a los dueños; decidir las 3 fotos sin asignar y el hueco 68; quitar `noindex` en la entrega final.
+Pendiente: push de las fotos (confirmar con Adam) y comprobar producción. Luego: que Adam asigne los 34 huecos que siguen con recorte del PDF (`asignar.html`); push del workflow y comprobar producción (carta con imágenes, /qr y 4 descargas 200; carta-original, scripts/qr.js y tests/qr.spec.js 404). Luego: confirmar WhatsApp, pedir el @ de TikTok y el horario a los dueños; decidir el hueco 68; quitar `noindex` en la entrega final.

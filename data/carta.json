@@ -36,7 +36,8 @@
           "descripcion": "Tajín de huevos con tomate. Té.",
           "disponible": true,
           "img": "img/desayunos-marroquies-desayuno-especial-de-casa.webp",
-          "img_ratio": 1.92,
+          "img_ratio": 1.59,
+          "img_pos": "51% 44%",
           "alergenos": []
         },
         {
@@ -45,7 +46,8 @@
           "descripcion": "Msemen y pan tradicional, huevo, acompañamiento. Café o té.",
           "disponible": true,
           "img": "img/desayunos-marroquies-desayuno-bladi.webp",
-          "img_ratio": 1.23,
+          "img_ratio": 1.78,
+          "img_pos": "50% 50%",
           "alergenos": []
         },
         {
@@ -64,8 +66,7 @@
           "descripcion": "Harcha / msemen / pan / baghrir, acompañamientos, agua. Café o té.",
           "disponible": true,
           "img": "img/desayunos-marroquies-desayuno-maghribi.webp",
-          "img_ratio": 1.78,
-          "img_pos": "50% 50%",
+          "img_ratio": 2.32,
           "alergenos": []
         },
         {
@@ -83,7 +84,8 @@
           "descripcion": "Khlíe de ternera con huevo y pan. Té o café.",
           "disponible": true,
           "img": "img/desayunos-marroquies-desayuno-fasi.webp",
-          "img_ratio": 2.38,
+          "img_ratio": 1.33,
+          "img_pos": "50.1% 55%",
           "alergenos": []
         }
       ]
@@ -98,7 +100,8 @@
           "descripcion": "Pan tostado con tomate y aceite.",
           "disponible": true,
           "img": "img/desayunos-internacionales-desayuno-espanol.webp",
-          "img_ratio": 2.28,
+          "img_ratio": 0.75,
+          "img_pos": "51.5% 50.1%",
           "alergenos": []
         },
         {
@@ -107,7 +110,8 @@
           "descripcion": "Crusán con queso, huevo y pavo, o crusán con queso y pavo.",
           "disponible": true,
           "img": "img/desayunos-internacionales-desayuno-frances.webp",
-          "img_ratio": 2.1,
+          "img_ratio": 1.5,
+          "img_pos": "50% 50%",
           "alergenos": []
         },
         {
@@ -116,7 +120,8 @@
           "descripcion": "Salchichas con cebolla, tomate, pepino, queso y olivas.",
           "disponible": true,
           "img": "img/desayunos-internacionales-desayuno-belga.webp",
-          "img_ratio": 2.19,
+          "img_ratio": 0.75,
+          "img_pos": "50% 50%",
           "alergenos": []
         },
         {
@@ -175,7 +180,8 @@
           "descripcion": "Atún, aguacate, lechuga y mayonesa.",
           "disponible": true,
           "img": "img/croissants-salados-atun-y-aguacate.webp",
-          "img_ratio": 2.2,
+          "img_ratio": 1.33,
+          "img_pos": "50.1% 45%",
           "alergenos": []
         },
         {
@@ -212,8 +218,8 @@
           "descripcion": "Pollo a la plancha, pepino, lechuga y salsa de mostaza.",
           "disponible": true,
           "img": "img/croissants-salados-pollo-y-mostaza.webp",
-          "img_ratio": 0.56,
-          "img_pos": "50% 50%",
+          "img_ratio": 1.78,
+          "img_pos": "56.5% 46.5%",
           "alergenos": []
         },
         {
@@ -232,8 +238,7 @@
           "descripcion": "Pavo ahumado, huevo revuelto y queso fundido.",
           "disponible": true,
           "img": "img/croissants-salados-pavo-y-huevo.webp",
-          "img_ratio": 1.5,
-          "img_pos": "50% 50%",
+          "img_ratio": 2.4,
           "alergenos": []
         },
         {
@@ -304,7 +309,8 @@
           "descripcion": "Arándanos frescos con crema pastelera y un toque de azúcar glacé.",
           "disponible": true,
           "img": "img/croissants-dulces-arandanos.webp",
-          "img_ratio": 2.27,
+          "img_ratio": 1.33,
+          "img_pos": "50.1% 53.5%",
           "alergenos": []
         },
         {
@@ -406,7 +412,8 @@
       "id": "saludables",
       "nombre": "Opciones saludables",
       "img": "img/cat-saludables.webp",
-      "img_ratio": 0.94,
+      "img_ratio": 1.33,
+      "img_pos": "48% 50.1%",
       "productos": [
         {
           "nombre": "Yogur con granola y frutas",
@@ -463,7 +470,7 @@
       "nombre": "Crepes",
       "img": "img/cat-crepes.webp",
       "img_ratio": 0.75,
-      "img_pos": "50% 50%",
+      "img_pos": "50% 42.6%",
       "productos": [
         {
           "nombre": "Crepe Nutella",
@@ -701,7 +708,8 @@
       "id": "cafes",
       "nombre": "Cafés",
       "img": "img/cat-cafes.webp",
-      "img_ratio": 0.91,
+      "img_ratio": 0.75,
+      "img_pos": "47% 50.1%",
       "img_extra": [
         "img/cat-cafes-2.webp"
       ],
@@ -816,8 +824,8 @@
       "nombre": "Zumos",
       "subtitulo": "Preparados al momento",
       "img": "img/cat-zumos-smoothies.webp",
-      "img_ratio": 1.33,
-      "img_pos": "50% 50%",
+      "img_ratio": 0.75,
+      "img_pos": "64% 46.5%",
       "productos": [
         {
           "nombre": "Zumo de naranja natural",
@@ -891,8 +899,8 @@
       "id": "smoothies",
       "nombre": "Smoothies",
       "img": "img/cat-zumos-smoothies.webp",
-      "img_ratio": 1.33,
-      "img_pos": "50% 50%",
+      "img_ratio": 0.75,
+      "img_pos": "64% 46.5%",
       "productos": [
         {
           "nombre": "Smoothie de plátano y fresa",
@@ -954,7 +962,8 @@
           "precio": 5.0,
           "disponible": true,
           "img": "img/especial-casa-zaazaa-pequeno.webp",
-          "img_ratio": 0.54,
+          "img_ratio": 0.75,
+          "img_pos": "50% 50%",
           "alergenos": []
         },
         {
@@ -1006,8 +1015,7 @@
           "descripcion": "Helado de vainilla, chocolate y fresa con plátano, nata y sirope.",
           "disponible": true,
           "img": "img/copas-banana-split.webp",
-          "img_ratio": 0.75,
-          "img_pos": "50% 50%",
+          "img_ratio": 1.17,
           "alergenos": []
         },
         {
@@ -1016,7 +1024,8 @@
           "descripcion": "Helado tropical con frutas variadas y sirope.",
           "disponible": true,
           "img": "img/copas-copa-tropical.webp",
-          "img_ratio": 1.33,
+          "img_ratio": 0.75,
+          "img_pos": "50% 50%",
           "alergenos": []
         },
         {
@@ -1034,8 +1043,7 @@
           "descripcion": "Helado de pistacho con crema de pistacho y crujiente de kadaif.",
           "disponible": true,
           "img": "img/copas-copa-dubai.webp",
-          "img_ratio": 1.33,
-          "img_pos": "50% 50%",
+          "img_ratio": 1.3,
           "alergenos": []
         },
         {
@@ -1044,8 +1052,7 @@
           "descripcion": "Helado de yogur con frutos rojos y sirope.",
           "disponible": true,
           "img": "img/copas-copa-frutos-rojos.webp",
-          "img_ratio": 0.75,
-          "img_pos": "50% 50%",
+          "img_ratio": 1.26,
           "alergenos": []
         }
       ]
@@ -1087,7 +1094,8 @@
           "descripcion": "Cookie tibia con helado de vainilla, trozos de chocolate, palomitas caramelizadas y sirope de chocolate.",
           "disponible": true,
           "img": "img/helados-cookie-con-helado.webp",
-          "img_ratio": 0.65,
+          "img_ratio": 1.33,
+          "img_pos": "51% 50.1%",
           "alergenos": []
         },
         {
@@ -1095,7 +1103,8 @@
           "precio": 4.5,
           "disponible": true,
           "img": "img/helados-la-berlina-con-helado.webp",
-          "img_ratio": 1.4,
+          "img_ratio": 1.33,
+          "img_pos": "60% 50.1%",
           "alergenos": []
         },
         {
@@ -1233,7 +1242,8 @@
       "id": "cap-salon",
       "nombre": "Cap Salón",
       "img": "img/cat-cap-salon.webp",
-      "img_ratio": 2.61,
+      "img_ratio": 1.78,
+      "img_pos": "53% 52.5%",
       "productos": [
         {
           "nombre": "Cap Salón",

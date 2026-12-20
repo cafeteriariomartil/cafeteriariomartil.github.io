@@ -32,16 +32,18 @@
    "tipo": "principal",
    "categoria": "saludables",
    "ubicacion_pdf": "Msemen, zumos y bagels (p. 5)",
-   "foto_actual": "PDF",
-   "img": "img/cat-saludables.webp"
+   "foto_actual": "real",
+   "img": "img/cat-saludables.webp",
+   "origen_real": "PHOTO-2026-12-19-19-00-48.jpg"
   },
   {
    "id": "principal-cafes-1",
    "tipo": "principal",
    "categoria": "cafes",
    "ubicacion_pdf": "Óvalo 1: latte en vaso (p. 6)",
-   "foto_actual": "PDF",
-   "img": "img/cat-cafes.webp"
+   "foto_actual": "real",
+   "img": "img/cat-cafes.webp",
+   "origen_real": "PHOTO-2026-12-19-19-19-20.jpg"
   },
   {
    "id": "principal-cafes-2",
@@ -66,7 +68,7 @@
    "ubicacion_pdf": "Plato de crepes con fresa y plátano (p. 8)",
    "foto_actual": "real",
    "img": "img/cat-crepes.webp",
-   "origen_real": "140c0d49-c097-4ae6-b582-cc5f6b8b815d.JPG"
+   "origen_real": "PHOTO-2026-12-19-19-05-46 4.jpg"
   },
   {
    "id": "principal-gofres",
@@ -87,7 +89,7 @@
    "ubicacion_pdf": "Bandeja de zumos y smoothies con hielo (p. 10)",
    "foto_actual": "real",
    "img": "img/cat-zumos-smoothies.webp",
-   "origen_real": "65118a63-d3c2-45ee-ad84-3269dfa71541.JPG"
+   "origen_real": "PHOTO-2026-12-19-19-18-27.jpg"
   },
   {
    "id": "principal-hamburguesas-tacos",
@@ -110,8 +112,9 @@
    "tipo": "principal",
    "categoria": "cap-salon",
    "ubicacion_pdf": "Bandeja negra de Cap Salón (p. 9)",
-   "foto_actual": "PDF",
-   "img": "img/cat-cap-salon.webp"
+   "foto_actual": "real",
+   "img": "img/cat-cap-salon.webp",
+   "origen_real": "PHOTO-2026-12-19-19-18-36.jpg"
   },
   {
    "id": "principal-helados-bolas",
@@ -129,8 +132,9 @@
    "producto": "Desayuno Especial de Casa",
    "producto_id": "desayunos-marroquies-desayuno-especial-de-casa",
    "ubicacion_pdf": "Foto junto a «Desayuno Especial de Casa»",
-   "foto_actual": "PDF",
-   "img": "img/desayunos-marroquies-desayuno-especial-de-casa.webp"
+   "foto_actual": "real",
+   "img": "img/desayunos-marroquies-desayuno-especial-de-casa.webp",
+   "origen_real": "PHOTO-2026-12-19-19-05-46 3.jpg"
   },
   {
    "id": "producto-desayunos-marroquies-desayuno-bladi",
@@ -139,8 +143,9 @@
    "producto": "Desayuno Bladi",
    "producto_id": "desayunos-marroquies-desayuno-bladi",
    "ubicacion_pdf": "Foto junto a «Desayuno Bladi»",
-   "foto_actual": "PDF",
-   "img": "img/desayunos-marroquies-desayuno-bladi.webp"
+   "foto_actual": "real",
+   "img": "img/desayunos-marroquies-desayuno-bladi.webp",
+   "origen_real": "3dcc4b51-7602-436c-afbc-0fad30d2249e.JPG"
   },
   {
    "id": "producto-desayunos-marroquies-desayuno-chamali",
@@ -160,9 +165,8 @@
    "producto": "Desayuno Maghribi",
    "producto_id": "desayunos-marroquies-desayuno-maghribi",
    "ubicacion_pdf": "Foto junto a «Desayuno Maghribi»",
-   "foto_actual": "real",
-   "img": "img/desayunos-marroquies-desayuno-maghribi.webp",
-   "origen_real": "3dcc4b51-7602-436c-afbc-0fad30d2249e.JPG"
+   "foto_actual": "PDF",
+   "img": "img/desayunos-marroquies-desayuno-maghribi.webp"
   },
   {
    "id": "producto-desayunos-marroquies-tajine-baysar",
@@ -181,8 +185,9 @@
    "producto": "Desayuno Fasi",
    "producto_id": "desayunos-marroquies-desayuno-fasi",
    "ubicacion_pdf": "Foto junto a «Desayuno Fasi»",
-   "foto_actual": "PDF",
-   "img": "img/desayunos-marroquies-desayuno-fasi.webp"
+   "foto_actual": "real",
+   "img": "img/desayunos-marroquies-desayuno-fasi.webp",
+   "origen_real": "PHOTO-2026-12-19-19-05-45.jpg"
   },
   {
    "id": "producto-desayunos-internacionales-desayuno-espanol",
@@ -191,8 +196,9 @@
    "producto": "Desayuno Español",
    "producto_id": "desayunos-internacionales-desayuno-espanol",
    "ubicacion_pdf": "Foto junto a «Desayuno Español»",
-   "foto_actual": "PDF",
-   "img": "img/desayunos-internacionales-desayuno-espanol.webp"
+   "foto_actual": "real",
+   "img": "img/desayunos-internacionales-desayuno-espanol.webp",
+   "origen_real": "PHOTO-2026-12-19-19-05-46 2.jpg"
   },
   {
    "id": "producto-desayunos-internacionales-desayuno-frances",
@@ -201,8 +207,9 @@
    "producto": "Desayuno Francés",
    "producto_id": "desayunos-internacionales-desayuno-frances",
    "ubicacion_pdf": "Foto junto a «Desayuno Francés»",
-   "foto_actual": "PDF",
-   "img": "img/desayunos-internacionales-desayuno-frances.webp"
+   "foto_actual": "real",
+   "img": "img/desayunos-internacionales-desayuno-frances.webp",
+   "origen_real": "62bff760-ba1e-40a0-9172-b2c8d0c8b66d.JPG"
   },
   {
    "id": "producto-desayunos-internacionales-desayuno-belga",
@@ -211,8 +218,9 @@
    "producto": "Desayuno Belga",
    "producto_id": "desayunos-internacionales-desayuno-belga",
    "ubicacion_pdf": "Foto junto a «Desayuno Belga»",
-   "foto_actual": "PDF",
-   "img": "img/desayunos-internacionales-desayuno-belga.webp"
+   "foto_actual": "real",
+   "img": "img/desayunos-internacionales-desayuno-belga.webp",
+   "origen_real": "PHOTO-2026-12-19-19-05-46.jpg"
   },
   {
    "id": "producto-desayunos-internacionales-desayuno-turco",
@@ -292,8 +300,9 @@
    "producto": "Arándanos",
    "producto_id": "croissants-dulces-arandanos",
    "ubicacion_pdf": "Foto junto a «Arándanos»",
-   "foto_actual": "PDF",
-   "img": "img/croissants-dulces-arandanos.webp"
+   "foto_actual": "real",
+   "img": "img/croissants-dulces-arandanos.webp",
+   "origen_real": "PHOTO-2026-12-19-19-05-47 3.jpg"
   },
   {
    "id": "producto-croissants-dulces-lotus",
@@ -323,8 +332,9 @@
    "producto": "Atún y Aguacate",
    "producto_id": "croissants-salados-atun-y-aguacate",
    "ubicacion_pdf": "Foto junto a «Atún y Aguacate»",
-   "foto_actual": "PDF",
-   "img": "img/croissants-salados-atun-y-aguacate.webp"
+   "foto_actual": "real",
+   "img": "img/croissants-salados-atun-y-aguacate.webp",
+   "origen_real": "PHOTO-2026-12-19-19-05-47.jpg"
   },
   {
    "id": "producto-croissants-salados-croque-monsieur",
@@ -386,9 +396,8 @@
    "producto": "Pavo y Huevo",
    "producto_id": "croissants-salados-pavo-y-huevo",
    "ubicacion_pdf": "Foto junto a «Pavo y Huevo»",
-   "foto_actual": "real",
-   "img": "img/croissants-salados-pavo-y-huevo.webp",
-   "origen_real": "62bff760-ba1e-40a0-9172-b2c8d0c8b66d.JPG"
+   "foto_actual": "PDF",
+   "img": "img/croissants-salados-pavo-y-huevo.webp"
   },
   {
    "id": "producto-croissants-salados-huevo-y-queso",
@@ -541,9 +550,8 @@
    "producto": "Banana Split",
    "producto_id": "copas-banana-split",
    "ubicacion_pdf": "Foto junto a «Banana Split»",
-   "foto_actual": "real",
-   "img": "img/copas-banana-split.webp",
-   "origen_real": "89c0c319-54e5-41bf-83ac-340ae71e15f5.JPG"
+   "foto_actual": "PDF",
+   "img": "img/copas-banana-split.webp"
   },
   {
    "id": "producto-copas-copa-tropical",
@@ -552,8 +560,9 @@
    "producto": "Copa Tropical",
    "producto_id": "copas-copa-tropical",
    "ubicacion_pdf": "Foto junto a «Copa Tropical»",
-   "foto_actual": "PDF",
-   "img": "img/copas-copa-tropical.webp"
+   "foto_actual": "real",
+   "img": "img/copas-copa-tropical.webp",
+   "origen_real": "12e7cc5e-f6a4-4144-9f63-dfe324a1bfee.JPG"
   },
   {
    "id": "producto-copas-copa-speculoos",
@@ -572,9 +581,8 @@
    "producto": "Copa Dubái",
    "producto_id": "copas-copa-dubai",
    "ubicacion_pdf": "Foto junto a «Copa Dubái»",
-   "foto_actual": "real",
-   "img": "img/copas-copa-dubai.webp",
-   "origen_real": "87ba3dbb-60c6-46da-8626-f08b20e4b8d2.JPG"
+   "foto_actual": "PDF",
+   "img": "img/copas-copa-dubai.webp"
   },
   {
    "id": "producto-copas-copa-frutos-rojos",
@@ -583,9 +591,8 @@
    "producto": "Copa Frutos Rojos",
    "producto_id": "copas-copa-frutos-rojos",
    "ubicacion_pdf": "Foto junto a «Copa Frutos Rojos»",
-   "foto_actual": "real",
-   "img": "img/copas-copa-frutos-rojos.webp",
-   "origen_real": "0aa7d07f-c195-43a4-af73-279ccce96edc.JPG"
+   "foto_actual": "PDF",
+   "img": "img/copas-copa-frutos-rojos.webp"
   },
   {
    "id": "producto-especial-casa-aguacate-banana-y-pistacho",
@@ -625,8 +632,9 @@
    "producto": "Zaazaa pequeño",
    "producto_id": "especial-casa-zaazaa-pequeno",
    "ubicacion_pdf": "Foto junto a «Zaazaa pequeño»",
-   "foto_actual": "PDF",
-   "img": "img/especial-casa-zaazaa-pequeno.webp"
+   "foto_actual": "real",
+   "img": "img/especial-casa-zaazaa-pequeno.webp",
+   "origen_real": "89c0c319-54e5-41bf-83ac-340ae71e15f5.JPG"
   },
   {
    "id": "producto-especial-casa-zaazaa-grande",
@@ -637,7 +645,7 @@
    "ubicacion_pdf": "Foto junto a «Zaazaa grande»",
    "foto_actual": "real",
    "img": "img/especial-casa-zaazaa-grande.webp",
-   "origen_real": "12e7cc5e-f6a4-4144-9f63-dfe324a1bfee.JPG"
+   "origen_real": "0aa7d07f-c195-43a4-af73-279ccce96edc.JPG"
   },
   {
    "id": "producto-helados-cookie-con-helado",
@@ -646,8 +654,9 @@
    "producto": "Cookie con helado",
    "producto_id": "helados-cookie-con-helado",
    "ubicacion_pdf": "Foto junto a «Cookie con helado»",
-   "foto_actual": "PDF",
-   "img": "img/helados-cookie-con-helado.webp"
+   "foto_actual": "real",
+   "img": "img/helados-cookie-con-helado.webp",
+   "origen_real": "PHOTO-2026-12-19-19-19-02.jpg"
   },
   {
    "id": "producto-helados-la-berlina-con-helado",
@@ -656,8 +665,9 @@
    "producto": "La berlina con helado",
    "producto_id": "helados-la-berlina-con-helado",
    "ubicacion_pdf": "Foto junto a «La berlina con helado»",
-   "foto_actual": "PDF",
-   "img": "img/helados-la-berlina-con-helado.webp"
+   "foto_actual": "real",
+   "img": "img/helados-la-berlina-con-helado.webp",
+   "origen_real": "PHOTO-2026-12-19-19-18-43.jpg"
   },
   {
    "id": "producto-nuggets-cuscus",
