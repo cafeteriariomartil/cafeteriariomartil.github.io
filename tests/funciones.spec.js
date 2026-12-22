@@ -104,7 +104,7 @@ test('sin desbordamiento horizontal en móvil', async ({ page }) => {
 test('buscador encuentra por categoría y por descripción', async ({ page }) => {
   await page.goto('/');
   await page.fill('#q', 'croissant');
-  await expect(page.locator('[data-producto]:not([hidden])')).toHaveCount(16);
+  await expect(page.locator('[data-producto]:not([hidden])')).toHaveCount(10);
   await page.fill('#q', 'tajin');
   await expect(page.locator('[data-producto]:not([hidden])').first()).toContainText('Desayuno Especial de Casa');
 });

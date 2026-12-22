@@ -308,24 +308,6 @@
     1265
    ]
   },
-  "producto-croissants-dulces-fresa-y-crema": {
-   "pagina": "dulces",
-   "caja": [
-    25,
-    123,
-    243,
-    233
-   ]
-  },
-  "producto-croissants-dulces-chocolate-y-avellanas": {
-   "pagina": "dulces",
-   "caja": [
-    256,
-    123,
-    470,
-    233
-   ]
-  },
   "producto-croissants-dulces-pistacho": {
    "pagina": "dulces",
    "caja": [
@@ -342,15 +324,6 @@
     277,
     470,
     376
-   ]
-  },
-  "producto-croissants-dulces-frutos-rojos-y-almendras": {
-   "pagina": "dulces",
-   "caja": [
-    25,
-    419,
-    243,
-    513
    ]
   },
   "producto-croissants-dulces-arandanos": {
@@ -389,30 +362,12 @@
     210
    ]
   },
-  "producto-croissants-salados-croque-monsieur": {
-   "pagina": "salados",
-   "caja": [
-    255,
-    108,
-    480,
-    210
-   ]
-  },
   "producto-croissants-salados-pavo-y-queso": {
    "pagina": "salados",
    "caja": [
     18,
     248,
     243,
-    350
-   ]
-  },
-  "producto-croissants-salados-salmon-y-huevas-de-salmon": {
-   "pagina": "salados",
-   "caja": [
-    255,
-    248,
-    480,
     350
    ]
   },
@@ -432,15 +387,6 @@
     388,
     480,
     490
-   ]
-  },
-  "producto-croissants-salados-pavo-y-huevo": {
-   "pagina": "salados",
-   "caja": [
-    18,
-    528,
-    243,
-    622
    ]
   },
   "producto-croissants-salados-huevo-y-queso": {

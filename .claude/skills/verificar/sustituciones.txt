@@ -14,3 +14,9 @@ await expect(page.locator('[data-categoria="bocadillos"] img')).toHaveCount(0);
 expect(huecos.filter((h) => h.tipo === 'principal')).toHaveLength(15);
 # Por: el logo de /qr ahora es la imagen img/logo-rio-martil@2x.png (no texto); se comprueba su alt «Río Martil» y que la imagen cargó (naturalWidth > 0).
 await expect(page.locator('.logo')).toHaveText('Río Martil');
+# 2026-12-22: el dueño quita 9 productos (6 con hueco: 3 croissants salados y 3 dulces). 69 → 63 huecos, 53 → 47 de producto.
+# Sustituido en tests/imagenes.spec.js por toHaveLength(47) / toBe(47): mismo recuento exacto con el total nuevo.
+expect(huecos.filter((h) => h.tipo === 'producto')).toHaveLength(53);
+expect(conFotoProducto).toBe(53);
+# tests/funciones.spec.js, buscador 'croissant': 16 → 10 (6 croissants quitados); sustituido por toHaveCount(10).
+await expect(page.locator('[data-producto]:not([hidden])')).toHaveCount(16);

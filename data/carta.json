@@ -140,7 +140,8 @@
           "descripcion": "Salmón ahumado, queso, huevo y mantequilla, pan tostado y aguacate.",
           "disponible": true,
           "img": "img/desayunos-internacionales-desayuno-noruego.webp",
-          "img_ratio": 1.55,
+          "img_ratio": 1.0,
+          "img_pos": "50% 49.5%",
           "alergenos": []
         }
       ]
@@ -188,15 +189,6 @@
           "alergenos": []
         },
         {
-          "nombre": "Croque Monsieur",
-          "precio": 4.5,
-          "descripcion": "Pavo cocido, queso fundido y bechamel.",
-          "disponible": true,
-          "img": "img/croissants-salados-croque-monsieur.webp",
-          "img_ratio": 2.2,
-          "alergenos": []
-        },
-        {
           "nombre": "Pavo y Queso",
           "precio": 4.0,
           "descripcion": "Pavo cocido, queso fundido, lechuga, tomate y mayonesa.",
@@ -204,15 +196,6 @@
           "img": "img/croissants-salados-pavo-y-queso.webp",
           "img_ratio": 1.34,
           "img_pos": "50% 50%",
-          "alergenos": []
-        },
-        {
-          "nombre": "Salmón y Huevas de Salmón",
-          "precio": 4.5,
-          "descripcion": "Salmón ahumado, queso crema, huevas de salmón y rúcula.",
-          "disponible": true,
-          "img": "img/croissants-salados-salmon-y-huevas-de-salmon.webp",
-          "img_ratio": 2.21,
           "alergenos": []
         },
         {
@@ -236,15 +219,6 @@
           "alergenos": []
         },
         {
-          "nombre": "Pavo y Huevo",
-          "precio": 4.5,
-          "descripcion": "Pavo ahumado, huevo revuelto y queso fundido.",
-          "disponible": true,
-          "img": "img/croissants-salados-pavo-y-huevo.webp",
-          "img_ratio": 2.4,
-          "alergenos": []
-        },
-        {
           "nombre": "Huevo y Queso",
           "precio": 4.0,
           "descripcion": "Huevo revuelto y queso fundido.",
@@ -262,24 +236,6 @@
       "subtitulo": "Recién horneados cada día",
       "productos": [
         {
-          "nombre": "Fresa y Crema",
-          "precio": 4.0,
-          "descripcion": "Fresas frescas con crema pastelera y un toque de mermelada.",
-          "disponible": true,
-          "img": "img/croissants-dulces-fresa-y-crema.webp",
-          "img_ratio": 1.97,
-          "alergenos": []
-        },
-        {
-          "nombre": "Chocolate y Avellanas",
-          "precio": 4.0,
-          "descripcion": "Crema de chocolate con avellanas y avellanas laminadas.",
-          "disponible": true,
-          "img": "img/croissants-dulces-chocolate-y-avellanas.webp",
-          "img_ratio": 1.93,
-          "alergenos": []
-        },
-        {
           "nombre": "Pistacho",
           "precio": 4.5,
           "descripcion": "Crema de pistacho con pistachos picados y un toque de chocolate blanco.",
@@ -295,15 +251,6 @@
           "disponible": true,
           "img": "img/croissants-dulces-oreo.webp",
           "img_ratio": 2.14,
-          "alergenos": []
-        },
-        {
-          "nombre": "Frutos Rojos y Almendras",
-          "precio": 4.0,
-          "descripcion": "Mermelada de frutos rojos con almendras laminadas y glaseado dulce.",
-          "disponible": true,
-          "img": "img/croissants-dulces-frutos-rojos-y-almendras.webp",
-          "img_ratio": 2.31,
           "alergenos": []
         },
         {
@@ -433,24 +380,6 @@
         {
           "nombre": "Panqueques de avena y plátano",
           "precio": 5.5,
-          "disponible": true,
-          "alergenos": []
-        },
-        {
-          "nombre": "Ensalada de frutas",
-          "precio": 4.5,
-          "disponible": true,
-          "alergenos": []
-        },
-        {
-          "nombre": "Wraps de pavo y aguacate",
-          "precio": 6.0,
-          "disponible": true,
-          "alergenos": []
-        },
-        {
-          "nombre": "Bagel de chocolate y plátano",
-          "precio": 4.0,
           "disponible": true,
           "alergenos": []
         },
@@ -670,7 +599,7 @@
           "disponible": true,
           "img": "img/pasteleria-cheesecake.webp",
           "img_ratio": 0.75,
-          "img_pos": "46.2% 50.1%",
+          "img_pos": "50.1% 50.1%",
           "alergenos": []
         },
         {
@@ -831,8 +760,8 @@
       "nombre": "Zumos",
       "subtitulo": "Preparados al momento",
       "img": "img/cat-zumos-smoothies.webp",
-      "img_ratio": 0.75,
-      "img_pos": "64% 46.5%",
+      "img_ratio": 1.0,
+      "img_pos": "49.1% 46.5%",
       "productos": [
         {
           "nombre": "Zumo de naranja natural",
@@ -906,8 +835,8 @@
       "id": "smoothies",
       "nombre": "Smoothies",
       "img": "img/cat-zumos-smoothies.webp",
-      "img_ratio": 0.75,
-      "img_pos": "64% 46.5%",
+      "img_ratio": 1.0,
+      "img_pos": "49.1% 46.5%",
       "productos": [
         {
           "nombre": "Smoothie de plátano y fresa",

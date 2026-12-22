@@ -3,7 +3,7 @@
 Plan aprobado el 2026-12-13. Cada tarea termina con la skill `verificar`.
 
 ## Decisiones tomadas
-- `data/carta.json` es la fuente de verdad (copiado tal cual de `~/Downloads/carta.json`): 24 categorías, 134 productos. No se cambian nombres ni precios.
+- `data/carta.json` es la fuente de verdad (copiado tal cual de `~/Downloads/carta.json`): 24 categorías, 134 productos (125 desde 2026-12-22: el dueño quitó 9). No se cambian nombres ni precios.
 - Extracción de PDFs con PyMuPDF (no hay `pdftoppm`).
 - TikTok: sin enlace todavía, `info.tiktok` queda vacío y se oculta. Instagram: https://instagram.com/cafeteria_martil
 - `milkshakes` (1 producto, 4,90 €, 8 sabores en `opciones`) y `cap-salon` (1 producto, etiqueta "Novedad") son así a propósito.
@@ -206,4 +206,5 @@ _(vacío)_
 - Push de cdb609d (logo en cabecera, fotos) hecho; workflow OK. Certificado HTTPS: `https_certificate.state = approved` (dominios `cafeteriariomartil.com` y `www`), `https_enforced` sigue `false`.
 
 >RESUME HERE
-Pendiente: Adam crea el CNAME `www` y espera/fuerza el certificado (Settings → Pages: quitar y volver a poner el dominio) y marca «Enforce HTTPS». Luego repetir en producción: https en los tres dominios (redirigen a la carta), `/qr` carga y su QR decodifica la URL nueva, 4 descargas 200. Después: reimprimir tarjetas; que Adam asigne los 32 huecos con recorte del PDF; decidir si el logo de imagen va también en la tarjeta/`/qr` (hoy no); WhatsApp, @ de TikTok y horario; hueco 68.
+Pendiente: Adam crea el CNAME `www` y espera/fuerza el certificado (Settings → Pages: quitar y volver a poner el dominio) y marca «Enforce HTTPS». Luego repetir en producción: https en los tres dominios (redirigen a la carta), `/qr` carga y su QR decodifica la URL nueva, 4 descargas 200. Después: reimprimir tarjetas; que Adam asigne los 25 huecos con recorte del PDF (38 de 63 con foto real); decidir si el logo de imagen va también en la tarjeta/`/qr` (hoy no); WhatsApp, @ de TikTok y horario.
+Hecho 2026-12-22 (cambios del dueño): 9 productos fuera (125 productos, 63 huecos); cheesecake de pistacho; zumos/smoothies con la foto de los dos batidos de fresa; Desayuno Noruego con foto real.

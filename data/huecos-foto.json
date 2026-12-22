@@ -1,5 +1,5 @@
 {
- "comentario": "69 huecos: 16 principales + 53 de producto (14 principales salen en los PDFs; `principal-bocadillos` y `principal-pancakes` son fotos reales sin hueco en el PDF). foto_actual: real (foto del local), PDF (recorte de la carta impresa) o vacía. extraer-fotos.py sincroniza carta.json desde este archivo.",
+ "comentario": "63 huecos: 16 principales + 47 de producto (14 principales salen en los PDFs; `principal-bocadillos` y `principal-pancakes` son fotos reales sin hueco en el PDF). foto_actual: real (foto del local), PDF (recorte de la carta impresa) o vacía. extraer-fotos.py sincroniza carta.json desde este archivo.",
  "huecos": [
   {
    "id": "principal-milkshakes",
@@ -107,7 +107,7 @@
    "ubicacion_pdf": "Bandeja de zumos y smoothies con hielo (p. 10)",
    "foto_actual": "real",
    "img": "img/cat-zumos-smoothies.webp",
-   "origen_real": "PHOTO-2026-12-19-19-18-27.jpg"
+   "origen_real": "65118a63-d3c2-45ee-ad84-3269dfa71541.JPG"
   },
   {
    "id": "principal-hamburguesas-tacos",
@@ -259,28 +259,9 @@
    "producto": "Desayuno Noruego",
    "producto_id": "desayunos-internacionales-desayuno-noruego",
    "ubicacion_pdf": "Foto junto a «Desayuno Noruego»",
-   "foto_actual": "PDF",
-   "img": "img/desayunos-internacionales-desayuno-noruego.webp"
-  },
-  {
-   "id": "producto-croissants-dulces-fresa-y-crema",
-   "tipo": "producto",
-   "categoria": "croissants-dulces",
-   "producto": "Fresa y Crema",
-   "producto_id": "croissants-dulces-fresa-y-crema",
-   "ubicacion_pdf": "Foto junto a «Fresa y Crema»",
-   "foto_actual": "PDF",
-   "img": "img/croissants-dulces-fresa-y-crema.webp"
-  },
-  {
-   "id": "producto-croissants-dulces-chocolate-y-avellanas",
-   "tipo": "producto",
-   "categoria": "croissants-dulces",
-   "producto": "Chocolate y Avellanas",
-   "producto_id": "croissants-dulces-chocolate-y-avellanas",
-   "ubicacion_pdf": "Foto junto a «Chocolate y Avellanas»",
-   "foto_actual": "PDF",
-   "img": "img/croissants-dulces-chocolate-y-avellanas.webp"
+   "foto_actual": "real",
+   "img": "img/desayunos-internacionales-desayuno-noruego.webp",
+   "origen_real": "DesayunoNoruego.JPG"
   },
   {
    "id": "producto-croissants-dulces-pistacho",
@@ -301,16 +282,6 @@
    "ubicacion_pdf": "Foto junto a «Oreo»",
    "foto_actual": "PDF",
    "img": "img/croissants-dulces-oreo.webp"
-  },
-  {
-   "id": "producto-croissants-dulces-frutos-rojos-y-almendras",
-   "tipo": "producto",
-   "categoria": "croissants-dulces",
-   "producto": "Frutos Rojos y Almendras",
-   "producto_id": "croissants-dulces-frutos-rojos-y-almendras",
-   "ubicacion_pdf": "Foto junto a «Frutos Rojos y Almendras»",
-   "foto_actual": "PDF",
-   "img": "img/croissants-dulces-frutos-rojos-y-almendras.webp"
   },
   {
    "id": "producto-croissants-dulces-arandanos",
@@ -356,16 +327,6 @@
    "origen_real": "PHOTO-2026-12-19-19-05-47.jpg"
   },
   {
-   "id": "producto-croissants-salados-croque-monsieur",
-   "tipo": "producto",
-   "categoria": "croissants-salados",
-   "producto": "Croque Monsieur",
-   "producto_id": "croissants-salados-croque-monsieur",
-   "ubicacion_pdf": "Foto junto a «Croque Monsieur»",
-   "foto_actual": "PDF",
-   "img": "img/croissants-salados-croque-monsieur.webp"
-  },
-  {
    "id": "producto-croissants-salados-pavo-y-queso",
    "tipo": "producto",
    "categoria": "croissants-salados",
@@ -375,16 +336,6 @@
    "foto_actual": "real",
    "img": "img/croissants-salados-pavo-y-queso.webp",
    "origen_real": "f9bd4053-84ca-4494-a21d-40aa65eda86b.JPG"
-  },
-  {
-   "id": "producto-croissants-salados-salmon-y-huevas-de-salmon",
-   "tipo": "producto",
-   "categoria": "croissants-salados",
-   "producto": "Salmón y Huevas de Salmón",
-   "producto_id": "croissants-salados-salmon-y-huevas-de-salmon",
-   "ubicacion_pdf": "Foto junto a «Salmón y Huevas de Salmón»",
-   "foto_actual": "PDF",
-   "img": "img/croissants-salados-salmon-y-huevas-de-salmon.webp"
   },
   {
    "id": "producto-croissants-salados-pollo-y-mostaza",
@@ -407,16 +358,6 @@
    "foto_actual": "real",
    "img": "img/croissants-salados-pollo-bbq.webp",
    "origen_real": "2d0a1ee7-467f-4300-af80-25df87ce8ad0.JPG"
-  },
-  {
-   "id": "producto-croissants-salados-pavo-y-huevo",
-   "tipo": "producto",
-   "categoria": "croissants-salados",
-   "producto": "Pavo y Huevo",
-   "producto_id": "croissants-salados-pavo-y-huevo",
-   "ubicacion_pdf": "Foto junto a «Pavo y Huevo»",
-   "foto_actual": "PDF",
-   "img": "img/croissants-salados-pavo-y-huevo.webp"
   },
   {
    "id": "producto-croissants-salados-huevo-y-queso",
@@ -488,7 +429,7 @@
    "ubicacion_pdf": "Foto junto a «Cheesecake»",
    "foto_actual": "real",
    "img": "img/pasteleria-cheesecake.webp",
-   "origen_real": "PHOTO-2026-12-18-16-04-18.jpg"
+   "origen_real": "PHOTO-2026-12-20-18-26-21.jpg"
   },
   {
    "id": "producto-pasteleria-pasteles-a-elegir",
