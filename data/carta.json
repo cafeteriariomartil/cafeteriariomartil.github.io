@@ -11,7 +11,7 @@
     "direccion": "Plaça Constitució, 5, 08191 Rubí, Barcelona",
     "maps": "https://www.google.com/maps/search/?api=1&query=Cafeter%C3%ADa+R%C3%ADo+Martil%2C+Pla%C3%A7a+Constituci%C3%B3+5%2C+08191+Rub%C3%AD",
     "telefono": "617 05 60 41",
-    "whatsapp": "",
+    "whatsapp": "617 05 60 41",
     "horario": ""
   },
   "categorias": [
@@ -342,7 +342,6 @@
       "img": "img/cat-pastella.webp",
       "img_ratio": 1.78,
       "img_grande": "img/grande/cat-pastella.webp",
-      "img_pos": "50% 50%",
       "productos": [
         {
           "nombre": "Pastella marisco / pollo",

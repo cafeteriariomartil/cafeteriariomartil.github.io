@@ -44,6 +44,7 @@ h1,h2,h3,h4,p{margin:0}
 .valores{margin-top:.35rem;font-size:.92rem;letter-spacing:.04em}
 .enlaces{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem .6rem;margin-top:1rem;min-height:2.75rem}
 .enlaces a,.enlaces span{display:inline-flex;align-items:center;gap:.4rem;min-height:2.75rem;padding:0 1rem;border:1px solid var(--oro);border-radius:999px;color:var(--choco);text-decoration:none;background:rgba(251,243,222,.6);font-size:.95rem}
+.icono-wa{width:1.15rem;height:1.15rem;flex:none;fill:#25D366}
 .enlaces a{transition:transform 160ms var(--ease-out),background-color 160ms ease}
 .enlaces a:active{transform:scale(.97)}
 @media (hover:hover){.enlaces a:hover{background:var(--crema)}}

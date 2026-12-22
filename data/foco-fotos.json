@@ -2,36 +2,36 @@
  "comentario": "Caja de la comida (x0,y0,x1,y1 en 0–1 sobre la foto original) y centro de cada foto real. editar-fotos recorta con foco=centro y el zoom que deja la comida en ~60–75 % del encuadre. centro_en_recorte_pct alimenta object-position en la web (img_pos). Las fotos que no cabe centrar llevan ⚠ en la nota.",
  "fotos": [
   {
-   "archivo": "77fa9ab7-b583-47c6-8db7-f7788544baf8.JPG",
+   "archivo": "7fea463c-3ea9-4e19-988f-0047d99ff57e.JPG",
    "hueco": "principal-pastella",
    "img": "img/cat-pastella.webp",
    "caja": [
-    0.1,
-    0.17,
-    0.73,
-    0.65
+    0,
+    0,
+    1,
+    1
    ],
    "centro": [
-    0.415,
-    0.41
+    0.5,
+    0.5
    ],
-   "aspecto": "16:9",
-   "zoom": 1.219,
+   "aspecto": "original",
+   "zoom": 1.0,
    "ventana": [
-    0.005,
-    0.0,
-    0.825,
-    0.82
+    0,
+    0,
+    1,
+    1
    ],
    "centro_en_recorte_pct": [
     50.0,
     50.0
    ],
-   "ocupa_pct": 77,
-   "nota": "Las tres piezas de baklawa; la tabla y el fondo quedan fuera.",
+   "ocupa_pct": 100,
+   "nota": "Bandejas de pastelas, briwats y pastella; la comida llena el encuadre.",
    "recorte_px": [
-    960,
-    540
+    1672,
+    941
    ]
   },
   {

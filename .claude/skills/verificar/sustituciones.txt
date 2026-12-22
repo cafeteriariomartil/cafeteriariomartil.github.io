@@ -26,3 +26,10 @@ await expect(page.locator('[data-categoria="cafes"] .banner')).toHaveCount(2); /
 # 2026-12-22: Adam pide que los banners de categoría no muestren precio en el visor. tests/visor.spec.js:
 # sustituido por toBeEmpty() + toBeHidden() sobre #visor-precio.
 await expect(visor(page).locator('#visor-precio')).toHaveText(/^desde 3,00\s€$/);
+# 2026-12-22: Adam cambia el botón «Llamar» (tel:) por WhatsApp. tests/funciones.spec.js, test de la portada con datos reales.
+# tel: → sustituido por href wa.me/34617056041, texto, nombre accesible, target, rel, icono y toHaveCount(0) de a[href^="tel:"].
+await expect(page.locator('#enlaces a[href="tel:+34617056041"]')).toHaveText('Llamar 617 05 60 41');
+# wa.me ahora debe existir (arriba); la ausencia de TikTok se sigue comprobando.
+await expect(page.locator('#enlaces a[href*="wa.me"], #enlaces a[href*="tiktok"]')).toHaveCount(0);
+# whatsapp ya no está vacío: toBe('617 05 60 41') + tiktok y horario vacíos.
+expect(carta.info.whatsapp + carta.info.tiktok + carta.info.horario).toBe('');

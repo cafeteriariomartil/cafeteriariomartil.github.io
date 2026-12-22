@@ -38,14 +38,21 @@ test('portada: Instagram visible, TikTok y datos vacíos ocultos', async ({ page
   await expect(page.locator('#enlaces li')).toHaveCount(1);
 });
 
-test('portada: teléfono y dirección reales (enlace tel: y Maps), sin WhatsApp/TikTok/horario', async ({ page }) => {
+test('portada: WhatsApp y dirección reales (wa.me y Maps), sin tel:/TikTok/horario', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('#enlaces a[href="tel:+34617056041"]')).toHaveText('Llamar 617 05 60 41');
+  const wa = page.locator('#enlaces a[href="https://wa.me/34617056041"]');
+  await expect(wa).toHaveText('WhatsApp 617 05 60 41');
+  await expect(wa).toHaveAccessibleName('Escribir por WhatsApp al 617 05 60 41');
+  await expect(wa).toHaveAttribute('target', '_blank');
+  await expect(wa).toHaveAttribute('rel', 'noopener');
+  await expect(wa.locator('svg[aria-hidden="true"]')).toBeVisible();
+  await expect(page.locator('a[href^="tel:"]')).toHaveCount(0);
   const dir = page.locator('#enlaces a', { hasText: 'Plaça Constitució, 5, 08191 Rubí, Barcelona' });
   await expect(dir).toHaveAttribute('href', carta.info.maps);
   await expect(dir).toHaveAttribute('href', /google\.com\/maps\/search\/\?api=1&query=Cafeter%C3%ADa\+R%C3%ADo\+Martil/);
-  await expect(page.locator('#enlaces a[href*="wa.me"], #enlaces a[href*="tiktok"]')).toHaveCount(0);
-  expect(carta.info.whatsapp + carta.info.tiktok + carta.info.horario).toBe('');
+  await expect(page.locator('#enlaces a[href*="tiktok"]')).toHaveCount(0);
+  expect(carta.info.whatsapp).toBe('617 05 60 41');
+  expect(carta.info.tiktok + carta.info.horario).toBe('');
 });
 
 test('portada: con datos en info aparecen WhatsApp, dirección y horario', async ({ page }) => {

@@ -205,8 +205,15 @@ _(vacío)_
 - Hecho: `scripts/qr.js` usa `img/logo-rio-martil@2x.png` (tarjeta/hoja: 47 mm de ancho ≈ 367 ppp; `/qr`: 15 rem, 70 mm al imprimir) en lugar del logo tipográfico. `npm run qr` regenerado; `npm run qr:comprobar`: 14 OK. `tests/qr.spec.js` comprueba el `alt` y que la imagen cargó (justificado en `sustituciones.txt`). El QR no cambió.
 - Push de cdb609d (logo en cabecera, fotos) hecho; workflow OK. Certificado HTTPS: `https_certificate.state = approved` (dominios `cafeteriariomartil.com` y `www`), `https_enforced` sigue `false`.
 
+## 2026-12-22 · Foto de Pastella y botón de WhatsApp
+- `principal-pastella` = `7fea463c…JPG` (bandejas de pastelas, briwats y pastella) en lugar de la baklawa `77fa9ab7…`. Original completo (sin personas), `carta_recortada`, sin refuerzo de color (ya viene saturada).
+- `info.whatsapp` = 617 05 60 41 (cierra el pendiente): botón «WhatsApp …» con icono (Simple Icons, CC0) a `wa.me/34617056041`. Se quita el enlace `tel:`; `info.telefono` se conserva en el JSON sin mostrarse.
+- Test de portada ajustado (justificado en `sustituciones.txt`).
+- Aviso: Lighthouse marca `label-content-name-mismatch` (el nombre accesible pedido no contiene literalmente el texto visible); accesibilidad sigue en 100.
+- Aviso de `npm run fotos`: `croissants-salados-pollo-y-mostaza.jpg` usa una copia distinta del original (ya pasaba; imagen sin cambios).
+
 >RESUME HERE
-Pendiente: Adam crea el CNAME `www` y espera/fuerza el certificado (Settings → Pages: quitar y volver a poner el dominio) y marca «Enforce HTTPS». Luego repetir en producción: https en los tres dominios (redirigen a la carta), `/qr` carga y su QR decodifica la URL nueva, 4 descargas 200. Después: reimprimir tarjetas; que Adam asigne los 23 huecos con recorte del PDF (40 de 63 con foto real); decidir si el logo de imagen va también en la tarjeta/`/qr` (hoy no); WhatsApp, @ de TikTok y horario.
+Pendiente: Adam crea el CNAME `www` y espera/fuerza el certificado (Settings → Pages: quitar y volver a poner el dominio) y marca «Enforce HTTPS». Luego repetir en producción: https en los tres dominios (redirigen a la carta), `/qr` carga y su QR decodifica la URL nueva, 4 descargas 200. Después: reimprimir tarjetas; que Adam asigne los 23 huecos con recorte del PDF (40 de 63 con foto real); decidir si el logo de imagen va también en la tarjeta/`/qr` (hoy no); @ de TikTok y horario.
 **Repetir foto** (sin gente al fondo; el recorte para quitarla se come parte del plato o de la bebida):
 - Desayuno Francés (parte de arriba del croissant).
 - Pollo BBQ (parte de arriba del croissant).

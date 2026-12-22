@@ -73,7 +73,7 @@ Para cambiar la carta en el futuro: edita `data/carta.json`, haz commit y push; 
 
 ## Pendientes para pedir al local
 - **TikTok**: falta el enlace (`info.tiktok` está vacío y oculto). Cuando lo tengan, rellenar con el usuario o la URL.
-- **WhatsApp y horario**: vacíos en `info`; se muestran solos al rellenarlos (dirección y teléfono ya están).
+- **Horario**: vacío en `info`; se muestra solo al rellenarlo (dirección y WhatsApp ya están).
 - **Alérgenos**: los 125 productos tienen `alergenos: []`. Pedir la lista por plato (ids admitidos en `js/app.js`: gluten, crustaceos, huevos, pescado, cacahuetes, soja, lacteos, frutos-de-cascara, apio, mostaza, sesamo, sulfitos, altramuces, moluscos).
 - **Fotos propias** para los 23 huecos que aún usan recorte del PDF: desayunos marroquíes (2), croissants dulces (3), pancakes (5), especial de la casa (2), copas (8), milkshakes (1), hamburguesas y tacos (1) y nuggets (1).
 - **Dudas de precios/textos**: contrasté los precios de las 24 categorías con las imágenes de los PDFs y no vi discrepancias; no contrasté la página 3 antigua (sustituida por los PDFs de croissants). Para confirmar con el local: `nombre_ca` del JSON sin algunos acentos catalanes que sí salen en la carta impresa ("Crep Nutella" frente a "Crép Nutella").

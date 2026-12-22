@@ -22,6 +22,8 @@ Tareas 1-27 hechas. Web publicada en https://cafeteriariomartil.com/ (GitHub Pag
 `info{nombre, subtitulo, lema, lema_ca, valores, moneda, instagram, tiktok, direccion, maps?, telefono, whatsapp, horario}` +
 `categorias[{id, nombre, subtitulo?, extras?, productos[{nombre, nombre_ca?, precio, descripcion?, desde?, opciones?, etiquetas?, img, img_grande?, alergenos[], disponible}]}]`
 
+Cabecera: `info.whatsapp` pinta el botón «WhatsApp …» (wa.me, icono SVG); `telefono` no se muestra (sin enlace `tel:`).
+
 ## Despliegue
 GitHub Pages con GitHub Actions (`build_type=workflow`, solo se publica la web: index.html, css, js, img, qr, data/carta.json y secciones.json),  repo `cafeteriariomartil.github.io` en la org `cafeteriariomartil`. URL del QR: https://cafeteriariomartil.github.io/
 
