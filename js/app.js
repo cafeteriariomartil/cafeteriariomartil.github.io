@@ -119,7 +119,7 @@
       foto.src = datos.src;
       escena.appendChild(foto);
       $('visor-nombre').textContent = datos.nombre;
-      $('visor-precio').textContent = datos.precio;
+      $('visor-precio').textContent = datos.precio; // vacío en los banners de categoría
       history.scrollRestoration = 'manual';
       history.pushState({ visor: true }, '');
       document.documentElement.classList.add('visor-abierto');
@@ -265,8 +265,7 @@
       b.decoding = 'async';
       if (c.img_pos && i === 0) b.style.objectPosition = c.img_pos;
       b.src = src;
-      var precio = 'desde ' + moneda.format(Math.min.apply(null, c.productos.map(function (p) { return p.precio; })));
-      var boton = botonFoto(b, c.nombre, i === 0 ? c.img_grande : '', precio, 'ver-banner' + (r < 1.2 ? ' alto' : ''));
+      var boton = botonFoto(b, c.nombre, i === 0 ? c.img_grande : '', '', 'ver-banner' + (r < 1.2 ? ' alto' : ''));
       boton.style.setProperty('--r', String(r));
       s.appendChild(boton);
     });

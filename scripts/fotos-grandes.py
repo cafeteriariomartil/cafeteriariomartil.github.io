@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Versiones grandes (img/grande/, ≤1600 px) de las fotos reales, para el visor de la carta.
 
-Uso: .venv/bin/python scripts/fotos-grandes.py && .venv/bin/python scripts/extraer-fotos.py
-Mismos ajustes de color que la foto de la carta, pero con la foto entera (aspecto original, sin zoom).
-Un hueco con "grande_recortada": true conserva su encuadre (p. ej. para no sacar a una persona).
+Uso: npm run fotos (este script y después extraer-fotos.py)
+Mismos ajustes de color que la foto de la carta. Encuadre: la caja de la comida de data/foco-fotos.json
+con un margen del 17,5 % por lado, para no sacar el local ni a los clientes. Si con eso aún sale alguien,
+el hueco lleva "grande_caja": [x0, y0, x1, y1] (0–1) y se usa tal cual.
 Nunca amplía. Regenera todas y apunta en el hueco de qué original salió (`grande_de`).
 """
 import hashlib, io, json, shutil, subprocess, tempfile
@@ -15,6 +16,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 CLIENTE = Path.home() / "Fotos-clientes/rio-martil"
 EDITOR = Path.home() / ".claude/skills/editar-fotos"
 MAX_LADO, MAX_BYTES = 1600, 350 * 1024
+MARGEN = 0.175
 
 md5 = lambda f: hashlib.md5(f.read_bytes()).hexdigest()
 
@@ -30,6 +32,7 @@ def main():
             copias[md5(f)] = f.name
     reales = [h for h in datos["huecos"] if h["foto_actual"] == "real"]
     destino = RAIZ / "img/grande"
+    cajas = {f["hueco"]: f["caja"] for f in json.loads((RAIZ / "data/foco-fotos.json").read_text())["fotos"]}
     destino.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         ent, sal = Path(tmp, "entrada"), Path(tmp, "editadas")
@@ -47,9 +50,8 @@ def main():
                 print("copia distinta del original (revisar):", nombre)
             assert clave, f"sin ajustes para {h['id']} ({h['origen_real']})"
             a = dict(ajustes[clave])
-            if not h.get("grande_recortada"):
-                a.pop("foco", None)
-                a.update(aspecto="original", zoom=1.0)
+            a.pop("foco", None)
+            a.update(aspecto="original", zoom=1.0)
             propios[nombre] = a
         Path(tmp, "ajustes.json").write_text(json.dumps(propios))
         subprocess.run([EDITOR / ".venv/bin/python", EDITOR / "scripts/editar.py", ent, sal,
@@ -57,6 +59,12 @@ def main():
         for h in reales:
             nombre = Path(h["img"]).stem
             im = Image.open(sal / f"{nombre}.jpg").convert("RGB")
+            caja = h.get("grande_caja")
+            if not caja:
+                x0, y0, x1, y1 = cajas[h["id"]]
+                mx, my = (x1 - x0) * MARGEN, (y1 - y0) * MARGEN
+                caja = [max(0, x0 - mx), max(0, y0 - my), min(1, x1 + mx), min(1, y1 + my)]
+            im = im.crop(tuple(round(v * (im.width if i % 2 == 0 else im.height)) for i, v in enumerate(caja)))
             im.thumbnail((MAX_LADO, MAX_LADO), Image.LANCZOS)
             for q in (82, 76, 70, 64, 58, 50, 42):
                 buf = io.BytesIO()

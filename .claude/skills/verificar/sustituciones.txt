@@ -23,3 +23,6 @@ await expect(page.locator('[data-producto]:not([hidden])')).toHaveCount(16);
 # 2026-12-22: cafés se queda solo con la foto real (fuera principal-cafes-2). tests/funciones.spec.js: 2 banners → 1.
 # Sustituido por toHaveCount(1). Huecos: -1 (cafés) +1 (zumos/smoothies separados); 16 + 47 = 63, mismos recuentos en tests/imagenes.spec.js.
 await expect(page.locator('[data-categoria="cafes"] .banner')).toHaveCount(2); // dos óvalos de la carta impresa
+# 2026-12-22: Adam pide que los banners de categoría no muestren precio en el visor. tests/visor.spec.js:
+# sustituido por toBeEmpty() + toBeHidden() sobre #visor-precio.
+await expect(visor(page).locator('#visor-precio')).toHaveText(/^desde 3,00\s€$/);

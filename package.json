@@ -4,6 +4,7 @@
   "type": "commonjs",
   "description": "Carta digital QR de Cafetería Río Martil",
   "scripts": {
+    "fotos": ".venv/bin/python scripts/fotos-grandes.py && .venv/bin/python scripts/extraer-fotos.py",
     "serve": "node scripts/servidor.mjs 8123",
     "test": "playwright test",
     "validar": "node scripts/validar-carta.mjs",

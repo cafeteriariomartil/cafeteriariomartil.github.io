@@ -4,12 +4,12 @@
 - No cambiar nombres ni precios de `data/carta.json` sin que Adam lo pida.
 - HTML + CSS + JS vanilla. Sin frameworks ni build.
 - Imágenes en `.webp` ≤150 KB con `loading="lazy"` (excepción: `img/grande/`, ≤350 KB y ≤1600 px, solo la pide el visor).
-- Visor de fotos (`<dialog id="visor">` en `js/app.js`): foto entera, nombre y precio («desde X» en categorías); se cierra con X, Esc, tocar fuera, deslizar y «atrás» (pushState; todo pasa por el evento `close`). El zoom de dos dedos es propio (`touch-action:none`). La `<img>` solo existe en el DOM con el visor abierto. Tests: `tests/visor.spec.js`.
-- Fotos grandes: tras cambiar una foto real, `.venv/bin/python scripts/fotos-grandes.py` y luego `extraer-fotos.py` (rellena `img_grande`; el test falla si `grande_de` ≠ `origen_real`). `grande_recortada: true` en un hueco conserva el encuadre (smoothies: no sacar a la persona). Los recortes de PDF solo tienen grande si dan más de 720 px.
+- Visor de fotos (`<dialog id="visor">` en `js/app.js`): foto y nombre; precio solo en fotos de producto (los banners de categoría, solo el nombre). Se cierra con X, Esc, tocar fuera, deslizar y «atrás» (pushState; todo pasa por el evento `close`). El zoom de dos dedos es propio (`touch-action:none`). La `<img>` solo existe en el DOM con el visor abierto. Tests: `tests/visor.spec.js`.
+- Fotos: `npm run fotos` (= `scripts/fotos-grandes.py` + `scripts/extraer-fotos.py`), siempre tras cambiar una foto. La grande se recorta a la caja de comida de `foco-fotos.json` + 17,5 % por lado, nunca la foto entera con el local; `grande_caja` [x0,y0,x1,y1] en el hueco manda si con eso sale gente. **Ninguna foto del visor puede mostrar personas**: tras regenerar, mirar cada foto nueva o cambiada ampliada. El test falla si `grande_de` ≠ `origen_real`. Los recortes de PDF solo tienen grande si dan más de 720 px.
 - Precios con formato español: `4,50 €`.
 - `disponible=false` muestra el badge "Agotado".
 - Servidor local: `node scripts/servidor.mjs 8123` (o `npm run serve`).
-- Tests: `npm test`. Validar JSON: `npm run validar`. Fotos: `.venv/bin/python scripts/extraer-fotos.py` (cajas en `scripts/recortes.json`).
+- Tests: `npm test`. Validar JSON: `npm run validar`. Fotos: `npm run fotos` (cajas del PDF en `scripts/recortes.json`).
 - Python solo en `.venv` (`.venv/bin/python`); dependencias en `requirements.txt`.
 - Skills de diseño en `.claude/skills/` (taste, impeccable, emil-design-eng).
 - Al acabar cada tarea: skill `verificar`, actualizar `BACKLOG.md` (>RESUME HERE) y `SNAPSHOT.md`.

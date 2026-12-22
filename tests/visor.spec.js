@@ -78,11 +78,12 @@ for (const [nombre, width, height] of [['móvil', 375, 812], ['escritorio', 1280
       expect(await y(page)).toBe(antes);
     });
 
-    test('el banner de categoría abre con el nombre de la categoría', async ({ page }) => {
+    test('el banner de categoría abre solo con el nombre, sin precio', async ({ page }) => {
       await page.goto('/');
       await page.getByRole('button', { name: 'Ampliar foto de Zumos' }).click();
       await expect(visor(page).getByRole('heading')).toHaveText('Zumos');
-      await expect(visor(page).locator('#visor-precio')).toHaveText(/^desde 3,00\s€$/);
+      await expect(visor(page).locator('#visor-precio')).toBeEmpty();
+      await expect(visor(page).locator('#visor-precio')).toBeHidden();
     });
   });
 }

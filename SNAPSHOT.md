@@ -12,7 +12,7 @@ Tareas 1-27 hechas. Web publicada en https://cafeteriariomartil.com/ (GitHub Pag
 - `scripts/validar-carta.mjs`, `scripts/recortes.json`, `scripts/extraer-fotos.py`; `img/` (63 .webp de huecos: 40 reales + `logo-rio-martil(.@2x).png`, `apple-touch-icon.png` del local + recortes del PDF; `cat-*` = foto principal de categoría).
 - `.claude/settings.json` + `.claude/hooks/*`: PostToolUse (carta.json), PreToolUse (`pre-bash.sh` → `pre-bash.py`: `git push` en cualquier segmento de la cadena, fuera de comillas), Stop (tests), SessionStart compact.
 - `index.html` (carcasa sin texto de producto), `css/estilos.css`, `css/fonts/*.woff2`, `js/app.js` (un solo archivo: render, buscador, nav activa), `data/secciones.json` (agrupación en 5 secciones).
-- Visor de fotos: `<dialog id="visor">` + `js/app.js`; `img/grande/` (`scripts/fotos-grandes.py`), campo `img_grande` en `carta.json`; `tests/visor.spec.js`.
+- Visor de fotos: `<dialog id="visor">` + `js/app.js`; `img/grande/` (`npm run fotos`; recorte a la comida, sin personas; `grande_caja` por hueco), campo `img_grande` en `carta.json`; `tests/visor.spec.js`.
 - `scripts/servidor.mjs`: servidor estático (puerto 8123).
 - `tests/`: `carta.spec.js` (carga + capturas + fotos sin romper), `funciones.spec.js` (precios, chips, badges, Agotado, buscador, nav, info, reduced-motion, barra compacta móvil), `imagenes.spec.js`, `hook-pre-bash.spec.js` (20 casos del hook). Total 69 tests.
 - `scripts/qr.js` (`npm run qr`) → `print/qr-rio-martil.{svg,png}` (ECC H, 2400 px), `print/tarjeta-mesa-A6.{html,pdf,png}`, `print/hoja-A4-imprenta.{html,pdf,png}` (4×A6, sangrado 3 mm, marcas; hoja de 240×326 mm). `scripts/leer-qr.js` comprueba con jsQR que el QR decodifica la URL exacta.
