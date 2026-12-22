@@ -497,36 +497,36 @@
    ]
   },
   {
-   "archivo": "7fea463c-3ea9-4e19-988f-0047d99ff57e.JPG",
+   "archivo": "Bolleria.jpg",
    "hueco": "producto-pasteleria-bolleria",
    "img": "img/pasteleria-bolleria.webp",
    "caja": [
     0.0,
-    0.02,
+    0.38,
     1.0,
-    1.0
+    0.97
    ],
    "centro": [
     0.5,
-    0.51
+    0.68
    ],
-   "aspecto": "original",
+   "aspecto": "1:1",
    "zoom": 1.0,
    "ventana": [
     0.0,
-    0.0,
+    0.399,
     1.0,
-    1.0
+    0.961
    ],
    "centro_en_recorte_pct": [
     50.0,
-    51.0
+    50.0
    ],
    "ocupa_pct": 100,
-   "nota": "Bandeja de bollería que llena toda la foto. ⚠ ocupa 100 % del encuadre (más del 75 %) porque no hay más foto alrededor",
+   "nota": "Croissants en la vitrina; ⚠ llenan todo el ancho. La calle del fondo queda fuera.",
    "recorte_px": [
-    960,
-    540
+    900,
+    900
    ]
   },
   {
@@ -1316,6 +1316,39 @@
    ],
    "ocupa_pct": 54,
    "nota": "Medio polo con coco en su plato. ⚠ ocupa 54 % (menos del 60 %) para no cortar el plato",
+   "recorte_px": [
+    960,
+    720
+   ]
+  },
+  {
+   "archivo": "Te.jpg",
+   "hueco": "principal-tes",
+   "img": "img/cat-tes.webp",
+   "caja": [
+    0.205,
+    0.06,
+    0.795,
+    0.98
+   ],
+   "centro": [
+    0.5,
+    0.5
+   ],
+   "aspecto": "4:3",
+   "zoom": 1.0,
+   "ventana": [
+    0.125,
+    0.0,
+    0.875,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    52.0
+   ],
+   "ocupa_pct": 79,
+   "nota": "Tetera, vaso de hierbabuena y bandeja. ⚠ ocupa 79 % porque no hay más foto en vertical",
    "recorte_px": [
     960,
     720

@@ -76,8 +76,10 @@
    "tipo": "principal",
    "categoria": "tes",
    "ubicacion_pdf": "Óvalo 3: té con menta (p. 6)",
-   "foto_actual": "PDF",
-   "img": "img/cat-tes.webp"
+   "foto_actual": "real",
+   "img": "img/cat-tes.webp",
+   "origen_real": "Te.jpg",
+   "grande_de": "Te.jpg"
   },
   {
    "id": "principal-crepes",
@@ -552,8 +554,8 @@
    "ubicacion_pdf": "Foto junto a «Bollería»",
    "foto_actual": "real",
    "img": "img/pasteleria-bolleria.webp",
-   "origen_real": "7fea463c-3ea9-4e19-988f-0047d99ff57e.JPG",
-   "grande_de": "7fea463c-3ea9-4e19-988f-0047d99ff57e.JPG"
+   "origen_real": "Bolleria.jpg",
+   "grande_de": "Bolleria.jpg"
   },
   {
    "id": "producto-copas-copa-mango",

@@ -662,9 +662,9 @@
           "desde": true,
           "disponible": true,
           "img": "img/pasteleria-bolleria.webp",
-          "img_ratio": 1.78,
+          "img_ratio": 1.0,
           "img_grande": "img/grande/pasteleria-bolleria.webp",
-          "img_pos": "50% 51%",
+          "img_pos": "50% 50%",
           "alergenos": []
         }
       ]
@@ -751,7 +751,9 @@
       "id": "tes",
       "nombre": "Tés e infusiones",
       "img": "img/cat-tes.webp",
-      "img_ratio": 0.98,
+      "img_ratio": 1.33,
+      "img_grande": "img/grande/cat-tes.webp",
+      "img_pos": "50% 52%",
       "productos": [
         {
           "nombre": "Té moruno",

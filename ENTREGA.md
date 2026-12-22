@@ -5,7 +5,7 @@ Estado a 2026-12-22 (entrega final del 2026-12-20 más los cambios del dueño). 
 ## Resultado
 - Web estática en `index.html` (HTML + CSS + JS vanilla, sin build). Todo el contenido sale de `data/carta.json` (24 categorías, 125 productos; se quitaron 9 a petición del dueño, sin tocar nombres ni precios) y `data/secciones.json` (5 secciones).
 - Portada con el logo de imagen (`img/logo-rio-martil*.png`), lema e Instagram; navegación fija con sección activa; buscador (por nombre, categoría, descripción y opciones, sin tildes); chips, badges, "desde", notas de categoría, "Agotado"; leyenda de alérgenos preparada.
-- 63 fotos `.webp` ≤150 KB, una por hueco (16 principales de categoría + 47 de producto; `principal-bocadillos` y `principal-pancakes` no están en el PDF), `data/huecos-foto.json`): 40 son fotos reales del local (retocadas con la skill `editar-fotos`) y 23 recortes de tus PDFs (`scripts/extraer-fotos.py` + `scripts/recortes.json`). Los productos sin hueco no llevan foto.
+- 63 fotos `.webp` ≤150 KB, una por hueco (16 principales de categoría + 47 de producto; `principal-bocadillos` y `principal-pancakes` no están en el PDF), `data/huecos-foto.json`): 41 son fotos reales del local (retocadas con la skill `editar-fotos`) y 22 recortes de tus PDFs (`scripts/extraer-fotos.py` + `scripts/recortes.json`). Los productos sin hueco no llevan foto.
 - QR e imprenta en `print/`: `qr-rio-martil.svg` y `.png` (2400 px, corrección de errores H), `tarjeta-mesa-A6.pdf` y `hoja-A4-imprenta.pdf` (ver «Instrucciones para la imprenta»). Se regeneran con `npm run qr`.
 
 ## Evidencia
@@ -75,7 +75,7 @@ Para cambiar la carta en el futuro: edita `data/carta.json`, haz commit y push; 
 - **TikTok**: falta el enlace (`info.tiktok` está vacío y oculto). Cuando lo tengan, rellenar con el usuario o la URL.
 - **WhatsApp y horario**: vacíos en `info`; se muestran solos al rellenarlos (dirección y teléfono ya están).
 - **Alérgenos**: los 125 productos tienen `alergenos: []`. Pedir la lista por plato (ids admitidos en `js/app.js`: gluten, crustaceos, huevos, pescado, cacahuetes, soja, lacteos, frutos-de-cascara, apio, mostaza, sesamo, sulfitos, altramuces, moluscos).
-- **Fotos propias** para los 23 huecos que aún usan recorte del PDF: desayunos marroquíes (2), croissants dulces (3), pancakes (5), tés (1), especial de la casa (2), copas (7), milkshakes (1), hamburguesas y tacos (1) y nuggets (1).
+- **Fotos propias** para los 22 huecos que aún usan recorte del PDF: desayunos marroquíes (2), croissants dulces (3), pancakes (5), especial de la casa (2), copas (7), milkshakes (1), hamburguesas y tacos (1) y nuggets (1).
 - **Dudas de precios/textos**: contrasté los precios de las 24 categorías con las imágenes de los PDFs y no vi discrepancias; no contrasté la página 3 antigua (sustituida por los PDFs de croissants). Para confirmar con el local: `nombre_ca` del JSON sin algunos acentos catalanes que sí salen en la carta impresa ("Crep Nutella" frente a "Crép Nutella").
 
 ## Revisión independiente: qué se corrigió y qué queda

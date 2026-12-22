@@ -1,7 +1,7 @@
 # SNAPSHOT (2026-12-22)
 
 ## Estado
-Tareas 1-27 hechas. Web publicada en https://cafeteriariomartil.com/ (GitHub Pages, sin `noindex`, QR con esa URL) con fotos reales y el QR de imprenta (commit 74b1cbd, verificado en producción; desde 2026-12-22 hay 40 de 63 huecos con foto real y 125 productos; cabecera con el logo de imagen). Lighthouse móvil: Performance 100, Accesibilidad 100 (SEO 63 por el `noindex`, a propósito). Pendiente: que Adam asigne las fotos que faltan en `fotos-local/asignar.html` y datos del local.
+Tareas 1-27 hechas. Web publicada en https://cafeteriariomartil.com/ (GitHub Pages, sin `noindex`, QR con esa URL) con fotos reales y el QR de imprenta (commit 74b1cbd, verificado en producción; desde 2026-12-22 hay 41 de 63 huecos con foto real y 125 productos; cabecera con el logo de imagen). Lighthouse móvil: Performance 100, Accesibilidad 100 (SEO 63 por el `noindex`, a propósito). Pendiente: que Adam asigne las fotos que faltan en `fotos-local/asignar.html` y datos del local.
 
 ## Archivos
 - `data/carta.json`: fuente de verdad (24 categorías, 125 productos).
@@ -9,7 +9,7 @@ Tareas 1-27 hechas. Web publicada en https://cafeteriariomartil.com/ (GitHub Pag
 - `.claude/skills/`: `design-taste-frontend`, `emil-design-eng`, `impeccable` (copiadas de xbuyer-web), `verificar` (vacía, tarea 8).
 - `tests/carta.spec.js`, `playwright.config.js`: test E2E (servidor en :8123).
 - `.venv/` + `requirements.txt`: PyMuPDF, Pillow.
-- `scripts/validar-carta.mjs`, `scripts/recortes.json`, `scripts/extraer-fotos.py`; `img/` (63 .webp de huecos: 40 reales + `logo-rio-martil(.@2x).png`, `apple-touch-icon.png` del local + recortes del PDF; `cat-*` = foto principal de categoría).
+- `scripts/validar-carta.mjs`, `scripts/recortes.json`, `scripts/extraer-fotos.py`; `img/` (63 .webp de huecos: 41 reales + `logo-rio-martil(.@2x).png`, `apple-touch-icon.png` del local + recortes del PDF; `cat-*` = foto principal de categoría).
 - `.claude/settings.json` + `.claude/hooks/*`: PostToolUse (carta.json), PreToolUse (`pre-bash.sh` → `pre-bash.py`: `git push` en cualquier segmento de la cadena, fuera de comillas), Stop (tests), SessionStart compact.
 - `index.html` (carcasa sin texto de producto), `css/estilos.css`, `css/fonts/*.woff2`, `js/app.js` (un solo archivo: render, buscador, nav activa), `data/secciones.json` (agrupación en 5 secciones).
 - Visor de fotos: `<dialog id="visor">` + `js/app.js`; `img/grande/` (`npm run fotos`; recorte a la comida, sin personas; `grande_caja` por hueco), campo `img_grande` en `carta.json`; `tests/visor.spec.js`.
