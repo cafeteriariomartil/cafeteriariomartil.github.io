@@ -117,7 +117,7 @@ test('enlace directo a una sección hace scroll tras pintar', async ({ page }) =
 test('fotos solo en los huecos: banner por categoría con foto principal y miniatura solo en productos con foto propia', async ({ page }) => {
   const carta = require('../data/carta.json');
   await page.goto('/');
-  await expect(page.locator('[data-categoria="cafes"] .banner')).toHaveCount(2); // dos óvalos de la carta impresa
+  await expect(page.locator('[data-categoria="cafes"] .banner')).toHaveCount(1); // solo la foto real del local
   await expect(page.locator('[data-categoria="cafes"] .foto')).toHaveCount(0);
   await expect(page.locator('[data-categoria="copas"] .banner')).toHaveCount(0);
   await expect(page.locator('[data-categoria="copas"] .foto')).toHaveCount(8);

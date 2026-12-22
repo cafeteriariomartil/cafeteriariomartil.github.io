@@ -128,15 +128,6 @@
     575
    ]
   },
-  "principal-cafes-2": {
-   "pagina": "p6",
-   "caja": [
-    535,
-    572,
-    855,
-    885
-   ]
-  },
   "principal-tes": {
    "pagina": "p6",
    "caja": [
@@ -162,15 +153,6 @@
     170,
     910,
     355
-   ]
-  },
-  "principal-zumos-smoothies": {
-   "pagina": "p10",
-   "caja": [
-    20,
-    320,
-    485,
-    875
    ]
   },
   "principal-hamburguesas-tacos": {
@@ -630,6 +612,24 @@
     560,
     905,
     850
+   ]
+  },
+  "principal-zumos": {
+   "pagina": "p10",
+   "caja": [
+    20,
+    320,
+    485,
+    875
+   ]
+  },
+  "principal-smoothies": {
+   "pagina": "p10",
+   "caja": [
+    20,
+    320,
+    485,
+    875
    ]
   }
  }

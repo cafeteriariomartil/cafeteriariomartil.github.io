@@ -1,19 +1,19 @@
 # Entrega · Carta digital Río Martil
 
-Estado a 2026-12-20 (entrega final). La carta está en https://cafeteriariomartil.com/ (dominio propio; `www` y `cafeteriariomartil.github.io` redirigen a él). `index.html` ya no lleva `noindex`; solo la página `/qr` sigue con `noindex`.
+Estado a 2026-12-22 (entrega final del 2026-12-20 más los cambios del dueño). La carta está en https://cafeteriariomartil.com/ (dominio propio; `www` y `cafeteriariomartil.github.io` redirigen a él). `index.html` ya no lleva `noindex`; solo la página `/qr` sigue con `noindex`.
 
 ## Resultado
-- Web estática en `index.html` (HTML + CSS + JS vanilla, sin build). Todo el contenido sale de `data/carta.json` (24 categorías, 134 productos, sin tocar nombres ni precios) y `data/secciones.json` (5 secciones).
+- Web estática en `index.html` (HTML + CSS + JS vanilla, sin build). Todo el contenido sale de `data/carta.json` (24 categorías, 125 productos; se quitaron 9 a petición del dueño, sin tocar nombres ni precios) y `data/secciones.json` (5 secciones).
 - Portada con el logo de imagen (`img/logo-rio-martil*.png`), lema e Instagram; navegación fija con sección activa; buscador (por nombre, categoría, descripción y opciones, sin tildes); chips, badges, "desde", notas de categoría, "Agotado"; leyenda de alérgenos preparada.
-- 69 fotos `.webp` ≤150 KB, una por hueco (16 principales de categoría + 53 de producto; `principal-bocadillos` y `principal-pancakes` no están en el PDF), `data/huecos-foto.json`): 37 son fotos reales del local (retocadas con la skill `editar-fotos`) y el resto recortes de tus PDFs (`scripts/extraer-fotos.py` + `scripts/recortes.json`). Los productos sin hueco no llevan foto.
+- 63 fotos `.webp` ≤150 KB, una por hueco (16 principales de categoría + 47 de producto; `principal-bocadillos` y `principal-pancakes` no están en el PDF), `data/huecos-foto.json`): 39 son fotos reales del local (retocadas con la skill `editar-fotos`) y 24 recortes de tus PDFs (`scripts/extraer-fotos.py` + `scripts/recortes.json`). Los productos sin hueco no llevan foto.
 - QR e imprenta en `print/`: `qr-rio-martil.svg` y `.png` (2400 px, corrección de errores H), `tarjeta-mesa-A6.pdf` y `hoja-A4-imprenta.pdf` (ver «Instrucciones para la imprenta»). Se regeneran con `npm run qr`.
 
 ## Evidencia
 | Comprobación | Resultado |
 |---|---|
-| `node scripts/validar-carta.mjs` | OK: 24 categorías, 134 productos |
-| `npx playwright test` | 50 tests pasan (consola limpia, 24 categorías, 134 productos, 0 fotos rotas, buscador, nav, Agotado, info condicional, reduced-motion, sin desbordamiento horizontal, barra compacta en móvil con y sin reduced-motion, 20 casos del hook de `git push`) |
-| Lighthouse móvil (`npm run lighthouse`) | Performance 100 · Accessibility 100 · Best practices 100 · SEO 100 sin `noindex` (LCP 0,8 s, CLS 0) |
+| `node scripts/validar-carta.mjs` | OK: 24 categorías, 125 productos |
+| `npx playwright test` | 50 tests pasan (consola limpia, 24 categorías, 125 productos, 0 fotos rotas, buscador, nav, Agotado, info condicional, reduced-motion, sin desbordamiento horizontal, barra compacta en móvil con y sin reduced-motion, 20 casos del hook de `git push`) |
+| Lighthouse móvil (`npm run lighthouse`) | Performance 98–100 · Accessibility 100 · Best practices 100 · SEO 100 sin `noindex` (LCP 1,8–2,5 s, CLS ≤0,005) |
 | QR | `node scripts/leer-qr.js` (jsQR) decodifica exactamente la URL de `config/url.json` (ahora `https://cafeteriariomartil.com/`; `npm run qr:comprobar`: 12 QR decodificados + 2 comprobaciones de que los PDF no llevan la URL escrita) en el PNG, el SVG, la tarjeta A6 (PNG y PDF) y las 4 tarjetas de la hoja (PNG y PDF) |
 | Revisión de un subagente sin contexto (móvil + escritorio) | 15 hallazgos; corregidos los de gravedad alta y la mayoría de media/baja (ver abajo) |
 
@@ -73,15 +73,14 @@ Para cambiar la carta en el futuro: edita `data/carta.json`, haz commit y push; 
 
 ## Pendientes para pedir al local
 - **TikTok**: falta el enlace (`info.tiktok` está vacío y oculto). Cuando lo tengan, rellenar con el usuario o la URL.
-- **Dirección, teléfono, WhatsApp y horario**: vacíos en `info`; se muestran solos al rellenarlos.
-- **Alérgenos**: los 134 productos tienen `alergenos: []`. Pedir la lista por plato (ids admitidos en `js/app.js`: gluten, crustaceos, huevos, pescado, cacahuetes, soja, lacteos, frutos-de-cascara, apio, mostaza, sesamo, sulfitos, altramuces, moluscos).
-- **Fotos propias** de bocadillos, tortillas, saludables, crepes, gofres, cafés, tés, zumos, smoothies, hamburguesas, tacos, nuggets, pizzas y Cap Salón: hoy usan una foto de categoría (banner único). Las fotos de la carta impresa son de ~1086 px de ancho, así que no admiten más resolución.
-- **Dudas de precios/textos**: contrasté los precios de las 24 categorías con las imágenes de los PDFs y no vi discrepancias; no contrasté la página 3 antigua (sustituida por los PDFs de croissants). Para confirmar con el local: `nombre_ca` del JSON sin algunos acentos catalanes que sí salen en la carta impresa ("Crep Nutella" frente a "Crép Nutella"); "Croque Monsieur" aparece como croissant salado y como tortilla.
+- **WhatsApp y horario**: vacíos en `info`; se muestran solos al rellenarlos (dirección y teléfono ya están).
+- **Alérgenos**: los 125 productos tienen `alergenos: []`. Pedir la lista por plato (ids admitidos en `js/app.js`: gluten, crustaceos, huevos, pescado, cacahuetes, soja, lacteos, frutos-de-cascara, apio, mostaza, sesamo, sulfitos, altramuces, moluscos).
+- **Fotos propias** para los 24 huecos que aún usan recorte del PDF: desayunos marroquíes (2), croissants dulces (3), pancakes (5), pastelería (1), tés (1), especial de la casa (2), copas (7), milkshakes (1), hamburguesas y tacos (1) y nuggets (1).
+- **Dudas de precios/textos**: contrasté los precios de las 24 categorías con las imágenes de los PDFs y no vi discrepancias; no contrasté la página 3 antigua (sustituida por los PDFs de croissants). Para confirmar con el local: `nombre_ca` del JSON sin algunos acentos catalanes que sí salen en la carta impresa ("Crep Nutella" frente a "Crép Nutella").
 
 ## Revisión independiente: qué se corrigió y qué queda
 Corregido: fotos de categoría repetidas (ahora un banner por categoría, sin 11 miniaturas iguales); recortes con rótulos o marcas (bola de helado, nuggets, hamburguesas, Bladi); búsqueda por "croissant"/"crepe"/"té" (ahora incluye categoría, descripción y opciones); enlace directo `/#bebidas`; barra opaca; objetivos táctiles de 44 px; badges más grandes; el buscador lleva a los resultados si estás más abajo.
 Después, a tu petición: la barra fija se compacta en móvil al bajar (una fila con los nombres de sección y una lupa que abre el buscador, 50 px ≈ 6 % de la pantalla; vuelve a su tamaño arriba del todo, respetando `prefers-reduced-motion`) y se quitó la descripción duplicada de Cuscús (queda la etiqueta "Solo viernes").
-Queda: Cap Salón es una foto de baja resolución (única que hay).
 
 ## Decisiones tomadas por la noche (detalle en `BACKLOG.md`)
 Servidor de pruebas en Node (el de Python daba errores intermitentes), puerto 8123 (el 8080 lo usa otro proceso tuyo); hook Stop activo solo cuando existe `index.html`; el hook de `git push` pide confirmación si hay un `git push` en cualquier segmento de la cadena de comandos (fuera de comillas); despliegue con GitHub Actions para no publicar los PDFs; solo una skill de Emil (`emil-design-eng`) y Scroll Craft no encontrado; no ejecuté el binario `impeccable` (descarga código).

@@ -926,35 +926,68 @@
    ]
   },
   {
-   "archivo": "65118a63-d3c2-45ee-ad84-3269dfa71541.JPG",
-   "hueco": "principal-zumos-smoothies",
-   "img": "img/cat-zumos-smoothies.webp",
+   "archivo": "PHOTO-2026-12-19-19-18-27.jpg",
+   "hueco": "principal-zumos",
+   "img": "img/cat-zumos.webp",
    "caja": [
-    0.25,
+    0.3,
     0.0,
-    0.68,
+    0.98,
     0.93
    ],
    "centro": [
-    0.47,
-    0.5
+    0.64,
+    0.465
    ],
-   "aspecto": "1:1",
+   "aspecto": "3:4",
    "zoom": 1.0,
    "ventana": [
-    0.189,
     0.0,
-    0.751,
+    0.0,
+    1.0,
     1.0
    ],
    "centro_en_recorte_pct": [
-    49.1,
+    64.0,
     46.5
    ],
    "ocupa_pct": 93,
-   "nota": "Los dos zumos de fresa con sus pajitas; el salón queda al fondo. ⚠ ocupa 93 % del encuadre (más del 75 %) porque las pajitas llegan al borde superior",
+   "nota": "Zumo de naranja con la pajita y la servilleta; el salón queda al fondo. ⚠ ocupa 93 % del encuadre (más del 75 %) porque no hay más foto alrededor",
    "recorte_px": [
-    941,
+    720,
+    960
+   ]
+  },
+  {
+   "archivo": "65118a63-d3c2-45ee-ad84-3269dfa71541.JPG",
+   "hueco": "principal-smoothies",
+   "img": "img/cat-smoothies.webp",
+   "caja": [
+    0.255,
+    0.0,
+    0.68,
+    0.92
+   ],
+   "centro": [
+    0.4615,
+    0.5
+   ],
+   "aspecto": "4:5",
+   "zoom": 1.0,
+   "ventana": [
+    0.236,
+    0.0,
+    0.687,
+    1.0
+   ],
+   "centro_en_recorte_pct": [
+    50.0,
+    46.0
+   ],
+   "ocupa_pct": 95,
+   "nota": "Los dos batidos de fresa con sus pajitas. ⚠ borde derecho ajustado al vaso para quitar el hombro de la persona de detrás (queda una franja fina); ocupa 95 % porque vasos y pajitas llegan a los bordes",
+   "recorte_px": [
+    752,
     941
    ]
   },

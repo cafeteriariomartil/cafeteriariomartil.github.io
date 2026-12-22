@@ -20,3 +20,6 @@ expect(huecos.filter((h) => h.tipo === 'producto')).toHaveLength(53);
 expect(conFotoProducto).toBe(53);
 # tests/funciones.spec.js, buscador 'croissant': 16 → 10 (6 croissants quitados); sustituido por toHaveCount(10).
 await expect(page.locator('[data-producto]:not([hidden])')).toHaveCount(16);
+# 2026-12-22: cafés se queda solo con la foto real (fuera principal-cafes-2). tests/funciones.spec.js: 2 banners → 1.
+# Sustituido por toHaveCount(1). Huecos: -1 (cafés) +1 (zumos/smoothies separados); 16 + 47 = 63, mismos recuentos en tests/imagenes.spec.js.
+await expect(page.locator('[data-categoria="cafes"] .banner')).toHaveCount(2); // dos óvalos de la carta impresa

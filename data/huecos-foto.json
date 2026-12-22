@@ -1,5 +1,5 @@
 {
- "comentario": "63 huecos: 16 principales + 47 de producto (14 principales salen en los PDFs; `principal-bocadillos` y `principal-pancakes` son fotos reales sin hueco en el PDF). foto_actual: real (foto del local), PDF (recorte de la carta impresa) o vacía. extraer-fotos.py sincroniza carta.json desde este archivo.",
+ "comentario": "63 huecos: 16 principales + 47 de producto (zumos y smoothies comparten ubicación en el PDF pero tienen hueco propio; `principal-bocadillos` y `principal-pancakes` son fotos reales sin hueco en el PDF). foto_actual: real (foto del local), PDF (recorte de la carta impresa) o vacía. extraer-fotos.py sincroniza carta.json desde este archivo.",
  "huecos": [
   {
    "id": "principal-milkshakes",
@@ -55,14 +55,6 @@
    "origen_real": "PHOTO-2026-12-19-19-19-20.jpg"
   },
   {
-   "id": "principal-cafes-2",
-   "tipo": "principal",
-   "categoria": "cafes",
-   "ubicacion_pdf": "Óvalo 2: café con nata (p. 6)",
-   "foto_actual": "PDF",
-   "img": "img/cat-cafes-2.webp"
-  },
-  {
    "id": "principal-tes",
    "tipo": "principal",
    "categoria": "tes",
@@ -98,15 +90,21 @@
    "origen_real": "98469064-59fc-467f-8ed0-167b52f2b99d.JPG"
   },
   {
-   "id": "principal-zumos-smoothies",
+   "id": "principal-zumos",
    "tipo": "principal",
    "categoria": "zumos",
-   "categorias_extra": [
-    "smoothies"
-   ],
    "ubicacion_pdf": "Bandeja de zumos y smoothies con hielo (p. 10)",
    "foto_actual": "real",
-   "img": "img/cat-zumos-smoothies.webp",
+   "img": "img/cat-zumos.webp",
+   "origen_real": "PHOTO-2026-12-19-19-18-27.jpg"
+  },
+  {
+   "id": "principal-smoothies",
+   "tipo": "principal",
+   "categoria": "smoothies",
+   "ubicacion_pdf": "Bandeja de zumos y smoothies con hielo (p. 10)",
+   "foto_actual": "real",
+   "img": "img/cat-smoothies.webp",
    "origen_real": "65118a63-d3c2-45ee-ad84-3269dfa71541.JPG"
   },
   {

@@ -646,12 +646,6 @@
       "img": "img/cat-cafes.webp",
       "img_ratio": 0.75,
       "img_pos": "47% 50.1%",
-      "img_extra": [
-        "img/cat-cafes-2.webp"
-      ],
-      "img_extra_ratio": [
-        1.02
-      ],
       "productos": [
         {
           "nombre": "Espresso",
@@ -759,9 +753,9 @@
       "id": "zumos",
       "nombre": "Zumos",
       "subtitulo": "Preparados al momento",
-      "img": "img/cat-zumos-smoothies.webp",
-      "img_ratio": 1.0,
-      "img_pos": "49.1% 46.5%",
+      "img": "img/cat-zumos.webp",
+      "img_ratio": 0.75,
+      "img_pos": "64% 46.5%",
       "productos": [
         {
           "nombre": "Zumo de naranja natural",
@@ -834,9 +828,9 @@
     {
       "id": "smoothies",
       "nombre": "Smoothies",
-      "img": "img/cat-zumos-smoothies.webp",
-      "img_ratio": 1.0,
-      "img_pos": "49.1% 46.5%",
+      "img": "img/cat-smoothies.webp",
+      "img_ratio": 0.8,
+      "img_pos": "50% 46%",
       "productos": [
         {
           "nombre": "Smoothie de plátano y fresa",
