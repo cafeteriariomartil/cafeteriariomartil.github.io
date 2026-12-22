@@ -625,7 +625,8 @@
           "precio": 1.8,
           "disponible": true,
           "img": "img/pasteleria-medio-polo.webp",
-          "img_ratio": 1.84,
+          "img_ratio": 1.33,
+          "img_pos": "48% 35%",
           "alergenos": []
         },
         {

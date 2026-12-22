@@ -458,8 +458,9 @@
    "producto": "Medio polo",
    "producto_id": "pasteleria-medio-polo",
    "ubicacion_pdf": "Foto junto a «Medio polo»",
-   "foto_actual": "PDF",
-   "img": "img/pasteleria-medio-polo.webp"
+   "foto_actual": "real",
+   "img": "img/pasteleria-medio-polo.webp",
+   "origen_real": "PHOTO-2026-12-18-16-04-08.jpg"
   },
   {
    "id": "producto-pasteleria-bolleria",
