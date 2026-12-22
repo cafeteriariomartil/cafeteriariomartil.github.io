@@ -209,7 +209,7 @@ _(vacío)_
 - `principal-pastella` = `7fea463c…JPG` (bandejas de pastelas, briwats y pastella) en lugar de la baklawa `77fa9ab7…`. Original completo (sin personas), `carta_recortada`, sin refuerzo de color (ya viene saturada).
 - `info.whatsapp` = 617 05 60 41 (cierra el pendiente): botón «WhatsApp …» con icono (Simple Icons, CC0) a `wa.me/34617056041`. Se quita el enlace `tel:`; `info.telefono` se conserva en el JSON sin mostrarse.
 - Test de portada ajustado (justificado en `sustituciones.txt`).
-- Aviso: Lighthouse marca `label-content-name-mismatch` (el nombre accesible pedido no contiene literalmente el texto visible); accesibilidad sigue en 100.
+- Nombre accesible del botón: «WhatsApp 617 05 60 41, abre un chat con el local» (empieza por el texto visible; corrige `label-content-name-mismatch`).
 - Aviso de `npm run fotos`: `croissants-salados-pollo-y-mostaza.jpg` usa una copia distinta del original (ya pasaba; imagen sin cambios).
 
 >RESUME HERE

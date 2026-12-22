@@ -33,3 +33,5 @@ await expect(page.locator('#enlaces a[href="tel:+34617056041"]')).toHaveText('Ll
 await expect(page.locator('#enlaces a[href*="wa.me"], #enlaces a[href*="tiktok"]')).toHaveCount(0);
 # whatsapp ya no está vacío: toBe('617 05 60 41') + tiktok y horario vacíos.
 expect(carta.info.whatsapp + carta.info.tiktok + carta.info.horario).toBe('');
+# 2026-12-22: Adam pide que el nombre accesible empiece por el texto visible (label-content-name-mismatch). Mismo expect con el texto nuevo.
+await expect(wa).toHaveAccessibleName('Escribir por WhatsApp al 617 05 60 41');

@@ -42,7 +42,7 @@ test('portada: WhatsApp y dirección reales (wa.me y Maps), sin tel:/TikTok/hora
   await page.goto('/');
   const wa = page.locator('#enlaces a[href="https://wa.me/34617056041"]');
   await expect(wa).toHaveText('WhatsApp 617 05 60 41');
-  await expect(wa).toHaveAccessibleName('Escribir por WhatsApp al 617 05 60 41');
+  await expect(wa).toHaveAccessibleName('WhatsApp 617 05 60 41, abre un chat con el local');
   await expect(wa).toHaveAttribute('target', '_blank');
   await expect(wa).toHaveAttribute('rel', 'noopener');
   await expect(wa.locator('svg[aria-hidden="true"]')).toBeVisible();

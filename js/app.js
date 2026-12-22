@@ -64,7 +64,7 @@
       // wa.me quiere el número con prefijo y sin «+»; móvil español sin prefijo → 34
       var num = wa.charAt(0) === '+' ? wa.slice(1) : '34' + wa;
       var boton = enlace('WhatsApp ' + info.whatsapp, 'https://wa.me/' + num);
-      boton.setAttribute('aria-label', 'Escribir por WhatsApp al ' + info.whatsapp);
+      boton.setAttribute('aria-label', 'WhatsApp ' + info.whatsapp + ', abre un chat con el local');
       boton.insertAdjacentHTML('afterbegin', ICONO_WHATSAPP);
     }
     if (info.direccion) {
