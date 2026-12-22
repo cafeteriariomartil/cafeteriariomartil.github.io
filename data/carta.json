@@ -37,6 +37,7 @@
           "disponible": true,
           "img": "img/desayunos-marroquies-desayuno-especial-de-casa.webp",
           "img_ratio": 1.59,
+          "img_grande": "img/grande/desayunos-marroquies-desayuno-especial-de-casa.webp",
           "img_pos": "51% 44%",
           "alergenos": []
         },
@@ -47,6 +48,7 @@
           "disponible": true,
           "img": "img/desayunos-marroquies-desayuno-bladi.webp",
           "img_ratio": 1.78,
+          "img_grande": "img/grande/desayunos-marroquies-desayuno-bladi.webp",
           "img_pos": "50% 50%",
           "alergenos": []
         },
@@ -57,6 +59,7 @@
           "disponible": true,
           "img": "img/desayunos-marroquies-desayuno-chamali.webp",
           "img_ratio": 1.5,
+          "img_grande": "img/grande/desayunos-marroquies-desayuno-chamali.webp",
           "img_pos": "50% 50%",
           "alergenos": []
         },
@@ -85,6 +88,7 @@
           "disponible": true,
           "img": "img/desayunos-marroquies-desayuno-fasi.webp",
           "img_ratio": 1.33,
+          "img_grande": "img/grande/desayunos-marroquies-desayuno-fasi.webp",
           "img_pos": "50.1% 55%",
           "alergenos": []
         }
@@ -101,6 +105,7 @@
           "disponible": true,
           "img": "img/desayunos-internacionales-desayuno-espanol.webp",
           "img_ratio": 0.75,
+          "img_grande": "img/grande/desayunos-internacionales-desayuno-espanol.webp",
           "img_pos": "51.5% 50.1%",
           "alergenos": []
         },
@@ -111,6 +116,7 @@
           "disponible": true,
           "img": "img/desayunos-internacionales-desayuno-frances.webp",
           "img_ratio": 1.5,
+          "img_grande": "img/grande/desayunos-internacionales-desayuno-frances.webp",
           "img_pos": "50% 50%",
           "alergenos": []
         },
@@ -121,6 +127,7 @@
           "disponible": true,
           "img": "img/desayunos-internacionales-desayuno-belga.webp",
           "img_ratio": 0.75,
+          "img_grande": "img/grande/desayunos-internacionales-desayuno-belga.webp",
           "img_pos": "50% 50%",
           "alergenos": []
         },
@@ -131,6 +138,7 @@
           "disponible": true,
           "img": "img/desayunos-internacionales-desayuno-turco.webp",
           "img_ratio": 1.0,
+          "img_grande": "img/grande/desayunos-internacionales-desayuno-turco.webp",
           "img_pos": "50% 50.4%",
           "alergenos": []
         },
@@ -141,6 +149,7 @@
           "disponible": true,
           "img": "img/desayunos-internacionales-desayuno-noruego.webp",
           "img_ratio": 1.0,
+          "img_grande": "img/grande/desayunos-internacionales-desayuno-noruego.webp",
           "img_pos": "50% 49.5%",
           "alergenos": []
         }
@@ -151,6 +160,7 @@
       "nombre": "Bocadillos",
       "img": "img/cat-bocadillos.webp",
       "img_ratio": 1.78,
+      "img_grande": "img/grande/cat-bocadillos.webp",
       "img_pos": "53% 46%",
       "productos": [
         {
@@ -185,6 +195,7 @@
           "disponible": true,
           "img": "img/croissants-salados-atun-y-aguacate.webp",
           "img_ratio": 1.33,
+          "img_grande": "img/grande/croissants-salados-atun-y-aguacate.webp",
           "img_pos": "50.1% 45%",
           "alergenos": []
         },
@@ -195,6 +206,7 @@
           "disponible": true,
           "img": "img/croissants-salados-pavo-y-queso.webp",
           "img_ratio": 1.34,
+          "img_grande": "img/grande/croissants-salados-pavo-y-queso.webp",
           "img_pos": "50% 50%",
           "alergenos": []
         },
@@ -205,6 +217,7 @@
           "disponible": true,
           "img": "img/croissants-salados-pollo-y-mostaza.webp",
           "img_ratio": 1.78,
+          "img_grande": "img/grande/croissants-salados-pollo-y-mostaza.webp",
           "img_pos": "56.5% 46.5%",
           "alergenos": []
         },
@@ -215,6 +228,7 @@
           "disponible": true,
           "img": "img/croissants-salados-pollo-bbq.webp",
           "img_ratio": 1.5,
+          "img_grande": "img/grande/croissants-salados-pollo-bbq.webp",
           "img_pos": "50% 50%",
           "alergenos": []
         },
@@ -225,6 +239,7 @@
           "disponible": true,
           "img": "img/croissants-salados-huevo-y-queso.webp",
           "img_ratio": 1.78,
+          "img_grande": "img/grande/croissants-salados-huevo-y-queso.webp",
           "img_pos": "50% 50%",
           "alergenos": []
         }
@@ -260,6 +275,7 @@
           "disponible": true,
           "img": "img/croissants-dulces-arandanos.webp",
           "img_ratio": 1.33,
+          "img_grande": "img/grande/croissants-dulces-arandanos.webp",
           "img_pos": "50.1% 53.5%",
           "alergenos": []
         },
@@ -270,6 +286,7 @@
           "disponible": true,
           "img": "img/croissants-dulces-lotus.webp",
           "img_ratio": 1.78,
+          "img_grande": "img/grande/croissants-dulces-lotus.webp",
           "img_pos": "50% 50%",
           "alergenos": []
         },
@@ -289,6 +306,7 @@
       "nombre": "Tortillas",
       "img": "img/cat-tortillas.webp",
       "img_ratio": 1.33,
+      "img_grande": "img/grande/cat-tortillas.webp",
       "img_pos": "50% 50%",
       "productos": [
         {
@@ -328,6 +346,7 @@
       "nombre": "Pastella y dulces árabes",
       "img": "img/cat-pastella.webp",
       "img_ratio": 1.78,
+      "img_grande": "img/grande/cat-pastella.webp",
       "img_pos": "50% 50%",
       "productos": [
         {
@@ -363,6 +382,7 @@
       "nombre": "Opciones saludables",
       "img": "img/cat-saludables.webp",
       "img_ratio": 1.33,
+      "img_grande": "img/grande/cat-saludables.webp",
       "img_pos": "48% 50.1%",
       "productos": [
         {
@@ -402,6 +422,7 @@
       "nombre": "Crepes",
       "img": "img/cat-crepes.webp",
       "img_ratio": 0.75,
+      "img_grande": "img/grande/cat-crepes.webp",
       "img_pos": "50% 42.6%",
       "productos": [
         {
@@ -483,6 +504,7 @@
       "nombre": "Gofres",
       "img": "img/cat-gofres.webp",
       "img_ratio": 1.33,
+      "img_grande": "img/grande/cat-gofres.webp",
       "img_pos": "50% 50%",
       "productos": [
         {
@@ -540,6 +562,7 @@
       "nombre": "Pancakes",
       "img": "img/cat-pancakes.webp",
       "img_ratio": 1.33,
+      "img_grande": "img/grande/cat-pancakes.webp",
       "img_pos": "50.1% 50%",
       "productos": [
         {
@@ -599,6 +622,7 @@
           "disponible": true,
           "img": "img/pasteleria-cheesecake.webp",
           "img_ratio": 0.75,
+          "img_grande": "img/grande/pasteleria-cheesecake.webp",
           "img_pos": "50.1% 50.1%",
           "alergenos": []
         },
@@ -608,6 +632,7 @@
           "disponible": true,
           "img": "img/pasteleria-pasteles-a-elegir.webp",
           "img_ratio": 0.75,
+          "img_grande": "img/grande/pasteleria-pasteles-a-elegir.webp",
           "img_pos": "50% 53.4%",
           "alergenos": []
         },
@@ -617,6 +642,7 @@
           "disponible": true,
           "img": "img/pasteleria-milhojas.webp",
           "img_ratio": 1.0,
+          "img_grande": "img/grande/pasteleria-milhojas.webp",
           "img_pos": "50% 50%",
           "alergenos": []
         },
@@ -626,6 +652,7 @@
           "disponible": true,
           "img": "img/pasteleria-medio-polo.webp",
           "img_ratio": 1.33,
+          "img_grande": "img/grande/pasteleria-medio-polo.webp",
           "img_pos": "48% 35%",
           "alergenos": []
         },
@@ -636,6 +663,7 @@
           "disponible": true,
           "img": "img/pasteleria-bolleria.webp",
           "img_ratio": 1.78,
+          "img_grande": "img/grande/pasteleria-bolleria.webp",
           "img_pos": "50% 51%",
           "alergenos": []
         }
@@ -646,6 +674,7 @@
       "nombre": "Cafés",
       "img": "img/cat-cafes.webp",
       "img_ratio": 0.75,
+      "img_grande": "img/grande/cat-cafes.webp",
       "img_pos": "47% 50.1%",
       "productos": [
         {
@@ -756,6 +785,7 @@
       "subtitulo": "Preparados al momento",
       "img": "img/cat-zumos.webp",
       "img_ratio": 0.75,
+      "img_grande": "img/grande/cat-zumos.webp",
       "img_pos": "64% 46.5%",
       "productos": [
         {
@@ -831,6 +861,7 @@
       "nombre": "Smoothies",
       "img": "img/cat-smoothies.webp",
       "img_ratio": 0.8,
+      "img_grande": "img/grande/cat-smoothies.webp",
       "img_pos": "50% 46%",
       "productos": [
         {
@@ -885,6 +916,7 @@
           "disponible": true,
           "img": "img/especial-casa-aguacate-mango-y-anacardos.webp",
           "img_ratio": 0.75,
+          "img_grande": "img/grande/especial-casa-aguacate-mango-y-anacardos.webp",
           "img_pos": "50% 50%",
           "alergenos": []
         },
@@ -894,6 +926,7 @@
           "disponible": true,
           "img": "img/especial-casa-zaazaa-pequeno.webp",
           "img_ratio": 0.75,
+          "img_grande": "img/grande/especial-casa-zaazaa-pequeno.webp",
           "img_pos": "50% 50%",
           "alergenos": []
         },
@@ -903,6 +936,7 @@
           "disponible": true,
           "img": "img/especial-casa-zaazaa-grande.webp",
           "img_ratio": 0.75,
+          "img_grande": "img/grande/especial-casa-zaazaa-grande.webp",
           "img_pos": "50% 50%",
           "alergenos": []
         }
@@ -956,6 +990,7 @@
           "disponible": true,
           "img": "img/copas-copa-tropical.webp",
           "img_ratio": 0.75,
+          "img_grande": "img/grande/copas-copa-tropical.webp",
           "img_pos": "50% 50%",
           "alergenos": []
         },
@@ -1017,6 +1052,7 @@
       "nombre": "Helados",
       "img": "img/cat-helados-bolas.webp",
       "img_ratio": 0.75,
+      "img_grande": "img/grande/cat-helados-bolas.webp",
       "img_pos": "50% 50%",
       "productos": [
         {
@@ -1026,6 +1062,7 @@
           "disponible": true,
           "img": "img/helados-cookie-con-helado.webp",
           "img_ratio": 1.33,
+          "img_grande": "img/grande/helados-cookie-con-helado.webp",
           "img_pos": "51% 50.1%",
           "alergenos": []
         },
@@ -1035,6 +1072,7 @@
           "disponible": true,
           "img": "img/helados-la-berlina-con-helado.webp",
           "img_ratio": 1.33,
+          "img_grande": "img/grande/helados-la-berlina-con-helado.webp",
           "img_pos": "60% 50.1%",
           "alergenos": []
         },
@@ -1142,6 +1180,7 @@
       "nombre": "Pizza",
       "img": "img/cat-pizza.webp",
       "img_ratio": 1.33,
+      "img_grande": "img/grande/cat-pizza.webp",
       "img_pos": "50.1% 50%",
       "productos": [
         {
@@ -1175,6 +1214,7 @@
       "nombre": "Cap Salón",
       "img": "img/cat-cap-salon.webp",
       "img_ratio": 1.78,
+      "img_grande": "img/grande/cat-cap-salon.webp",
       "img_pos": "53% 52.5%",
       "productos": [
         {

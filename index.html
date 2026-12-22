@@ -27,6 +27,13 @@
     <path d="M120 6.5l4 5.5-4 5.5-4-5.5z" fill="currentColor"/>
   </symbol>
 </svg>
+<dialog class="visor" id="visor" role="dialog" aria-modal="true" aria-labelledby="visor-nombre">
+  <button type="button" class="visor-cerrar" id="visor-cerrar" aria-label="Cerrar" autofocus>
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <div class="visor-escena" id="visor-escena"></div>
+  <div class="visor-pie"><h2 id="visor-nombre"></h2><p id="visor-precio"></p></div>
+</dialog>
 <a class="saltar" href="#carta">Saltar a la carta</a>
 <div class="hoja">
   <header class="portada">

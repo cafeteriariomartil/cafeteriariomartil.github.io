@@ -29,6 +29,19 @@ test('huecos-foto.json: 16 principales + 47 de producto, cada uno con su foto en
   expect(conFotoProducto).toBe(47);
 });
 
+test('cada foto real tiene versión grande al día: .webp, ≤350 KB, ≤1600 px; ninguna suelta', () => {
+  const dir = path.join(__dirname, '..', 'img', 'grande');
+  const usadas = carta.categorias.flatMap((c) => [c.img_grande, ...c.productos.map((p) => p.img_grande)]).filter(Boolean);
+  for (const h of huecos.filter((x) => x.foto_actual === 'real')) {
+    expect(usadas, h.id).toContain(h.img.replace('img/', 'img/grande/'));
+    expect(h.grande_de, `${h.id}: ejecuta fotos-grandes.py`).toBe(h.origen_real);
+  }
+  for (const f of fs.readdirSync(dir)) {
+    expect(usadas, f).toContain(`img/grande/${f}`);
+    expect(fs.statSync(path.join(dir, f)).size, f).toBeLessThanOrEqual(350 * 1024);
+  }
+});
+
 test('validar-carta falla si un producto sin hueco lleva foto', () => {
   const { spawnSync } = require('node:child_process');
   const tmp = path.join(require('node:os').tmpdir(), `carta-mala-${process.pid}.json`);

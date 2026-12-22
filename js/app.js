@@ -74,6 +74,130 @@
     if (info.valores) $('pie-lema').textContent = info.valores;
   }
 
+  /* ---------- Visor de fotos ---------- */
+  var abrirVisor = function () {};
+  function botonFoto(img, nombre, grande, precio, cls) {
+    var b = el('button', cls);
+    b.type = 'button';
+    b.setAttribute('aria-label', 'Ampliar foto de ' + nombre);
+    b.setAttribute('aria-haspopup', 'dialog');
+    b.appendChild(img);
+    b.addEventListener('click', function () {
+      abrirVisor(b, { src: grande || img.getAttribute('src'), reserva: img.getAttribute('src'), nombre: nombre, precio: precio });
+    });
+    return b;
+  }
+
+  function iniciarVisor() {
+    // la <img> solo está en el documento con el visor abierto (una <img> sin src cuenta como rota)
+    var foto = el('img');
+    foto.id = 'visor-foto';
+    foto.draggable = false;
+    var dlg = $('visor'), escena = $('visor-escena'), cerrarBtn = $('visor-cerrar');
+    var origen = null, volviendo = false, reserva = '';
+    var s = 1, x = 0, y = 0; // zoom y desplazamiento de la foto
+    var dedos = new Map(), gesto = null, movido = false;
+
+    function pintar() { foto.style.transform = s === 1 && !x && !y ? '' : 'translate(' + x + 'px,' + y + 'px) scale(' + s + ')'; }
+    function reiniciar() { s = 1; x = 0; y = 0; dedos.clear(); gesto = null; movido = false; pintar(); }
+    function limitar() {
+      var mx = Math.max(0, (foto.offsetWidth * s - escena.clientWidth) / 2);
+      var my = Math.max(0, (foto.offsetHeight * s - escena.clientHeight) / 2);
+      x = Math.min(mx, Math.max(-mx, x));
+      y = Math.min(my, Math.max(-my, y));
+    }
+    // un recargo con el visor abierto deja su entrada en el historial: se descarta
+    if (history.state && history.state.visor) history.back();
+
+    abrirVisor = function (boton, datos) {
+      if (dlg.open || volviendo) return;
+      origen = boton;
+      boton.focus({ preventScroll: true }); // Safari no enfoca los botones al pulsarlos
+      reiniciar();
+      reserva = datos.reserva;
+      foto.alt = datos.nombre;
+      foto.src = datos.src;
+      escena.appendChild(foto);
+      $('visor-nombre').textContent = datos.nombre;
+      $('visor-precio').textContent = datos.precio;
+      history.scrollRestoration = 'manual';
+      history.pushState({ visor: true }, '');
+      document.documentElement.classList.add('visor-abierto');
+      dlg.showModal();
+    };
+    foto.addEventListener('error', function () { if (reserva && foto.getAttribute('src') !== reserva) foto.src = reserva; });
+
+    // todas las formas de cerrar pasan por aquí (X, Esc, fuera, deslizar, atrás)
+    dlg.addEventListener('close', function () {
+      document.documentElement.classList.remove('visor-abierto');
+      foto.remove();
+      foto.removeAttribute('src');
+      reiniciar();
+      if (origen) origen.focus({ preventScroll: true });
+      if (history.state && history.state.visor) { volviendo = true; history.back(); }
+    });
+    addEventListener('popstate', function () {
+      volviendo = false;
+      if (dlg.open && !(history.state && history.state.visor)) dlg.close();
+    });
+    cerrarBtn.addEventListener('click', function () { dlg.close(); });
+    dlg.addEventListener('click', function (e) {
+      if (movido) { movido = false; return; }
+      if (e.target !== foto && !cerrarBtn.contains(e.target)) dlg.close();
+    });
+    dlg.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { e.preventDefault(); dlg.close(); }
+      if (e.key === 'Tab') { e.preventDefault(); cerrarBtn.focus(); } // único control del visor
+    });
+
+    // gestos: dos dedos = zoom; un dedo = mover (ampliada) o deslizar hacia abajo para cerrar
+    function medio() {
+      var p = Array.from(dedos.values()), a = p[0], b = p[1] || p[0];
+      var c = escena.getBoundingClientRect();
+      return { x: (a.x + b.x) / 2 - c.left - c.width / 2, y: (a.y + b.y) / 2 - c.top - c.height / 2, d: Math.hypot(a.x - b.x, a.y - b.y) };
+    }
+    function empezar() {
+      var m = medio();
+      gesto = { m: m, s: s, x: x, y: y, n: dedos.size };
+    }
+    dlg.addEventListener('pointerdown', function (e) {
+      if (cerrarBtn.contains(e.target)) return;
+      if (!dedos.size) movido = false;
+      dedos.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      empezar();
+    });
+    dlg.addEventListener('pointermove', function (e) {
+      if (!dedos.has(e.pointerId) || !gesto) return;
+      dedos.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      var m = medio(), dx = m.x - gesto.m.x, dy = m.y - gesto.m.y;
+      if (dedos.size > 1 || Math.hypot(dx, dy) > 8) movido = true;
+      if (!movido) return;
+      if (gesto.n > 1) {
+        s = Math.min(4, Math.max(1, gesto.s * m.d / (gesto.m.d || 1)));
+        x = m.x - (gesto.m.x - gesto.x) * (s / gesto.s);
+        y = m.y - (gesto.m.y - gesto.y) * (s / gesto.s);
+        limitar();
+      } else if (s > 1) {
+        x = gesto.x + dx; y = gesto.y + dy;
+        limitar();
+      } else {
+        x = 0; y = Math.max(0, dy);
+      }
+      pintar();
+    });
+    function soltar(e) {
+      if (!dedos.delete(e.pointerId)) return;
+      if (dedos.size) { empezar(); return; }
+      gesto = null;
+      if (s === 1) {
+        if (y > 90 && e.type === 'pointerup') { dlg.close(); return; }
+        x = 0; y = 0; pintar();
+      }
+    }
+    dlg.addEventListener('pointerup', soltar);
+    dlg.addEventListener('pointercancel', soltar);
+  }
+
   /* ---------- Carta ---------- */
   function esFoto(p) { return !!p.img; }
 
@@ -93,7 +217,7 @@
       img.decoding = 'async';
       if (p.img_pos) img.style.objectPosition = p.img_pos;
       img.src = p.img;
-      li.appendChild(img);
+      li.appendChild(botonFoto(img, p.nombre, p.img_grande, (p.desde ? 'desde ' : '') + moneda.format(p.precio), 'ver-foto'));
     }
 
     var cuerpo = el('div', 'cuerpo');
@@ -136,14 +260,15 @@
       // el banner tiene la proporción del recorte (img_ratio): la comida nunca se corta; las verticales se limitan en altura
       var r = Math.min(2.7, Math.max(0.75, (i === 0 ? c.img_ratio : (c.img_extra_ratio || [])[i - 1]) || 16 / 9));
       b.style.aspectRatio = String(r);
-      b.style.setProperty('--r', String(r));
-      if (r < 1.2) b.classList.add('alto');
       b.width = Math.round(480 * Math.max(r, 1)); b.height = Math.round(b.width / r);
       b.loading = 'lazy';
       b.decoding = 'async';
       if (c.img_pos && i === 0) b.style.objectPosition = c.img_pos;
       b.src = src;
-      s.appendChild(b);
+      var precio = 'desde ' + moneda.format(Math.min.apply(null, c.productos.map(function (p) { return p.precio; })));
+      var boton = botonFoto(b, c.nombre, i === 0 ? c.img_grande : '', precio, 'ver-banner' + (r < 1.2 ? ' alto' : ''));
+      boton.style.setProperty('--r', String(r));
+      s.appendChild(boton);
     });
     var ul = el('ul', 'productos');
     c.productos.forEach(function (p) { ul.appendChild(pintarProducto(p, c)); });
@@ -280,6 +405,7 @@
     pintarCarta(carta, secciones);
     pintarLeyenda();
     iniciarBuscador();
+    iniciarVisor();
     iniciarNavegacion();
     if (location.hash.length > 1) {
       var destino = document.getElementById(decodeURIComponent(location.hash.slice(1)));

@@ -7,6 +7,7 @@ const err = (donde, msg) => errores.push(`${donde}: ${msg}`);
 const esTexto = (v) => typeof v === 'string' && v.trim() !== '';
 const RAIZ = new URL('../', import.meta.url).pathname;
 const esImg = (v) => typeof v === 'string' && /^img\/[a-z0-9-]+\.webp$/.test(v);
+const esGrande = (v) => typeof v === 'string' && /^img\/grande\/[a-z0-9-]+\.webp$/.test(v);
 const esRatio = (v) => typeof v === 'number' && v >= 0.3 && v <= 4;
 const esPos = (v) => typeof v === 'string' && /^\d{1,3}(\.\d)?% \d{1,3}(\.\d)?%$/.test(v);
 const esNum = (v) => typeof v === 'number' && Number.isFinite(v) && v >= 0;
@@ -38,6 +39,7 @@ for (const [i, c] of (d.categorias || []).entries()) {
     else c.extras.forEach((x, j) => { if (!esTexto(x.nombre) || !esNum(x.precio)) err(`${dc}.extras[${j}]`, 'requiere nombre y precio'); });
   }
   if ('img' in c && !esImg(c.img)) err(dc, 'img debe ser img/<nombre>.webp');
+  if ('img_grande' in c && (!esGrande(c.img_grande) || !('img' in c) || !existsSync(RAIZ + c.img_grande))) err(dc, 'img_grande debe ser un img/grande/<nombre>.webp existente y requiere img');
   if ('img_extra' in c && (!('img' in c) || !Array.isArray(c.img_extra) || !c.img_extra.every(esImg))) err(dc, 'img_extra debe ser array de img/<nombre>.webp y requiere img');
   if ('img_extra_ratio' in c && (!Array.isArray(c.img_extra_ratio) || !Array.isArray(c.img_extra) || c.img_extra_ratio.length !== c.img_extra.length || !c.img_extra_ratio.every(esRatio))) err(dc, 'img_extra_ratio debe tener un número por cada img_extra');
   if ('img_pos' in c && (!esPos(c.img_pos) || !('img' in c))) err(dc, 'img_pos debe ser "x% y%" y requiere img');
@@ -52,6 +54,7 @@ for (const [i, c] of (d.categorias || []).entries()) {
     if ('desde' in p && typeof p.desde !== 'boolean') err(dp, 'desde debe ser booleano');
     if (typeof p.disponible !== 'boolean') err(dp, 'disponible debe ser booleano');
     if ('img' in p && !esImg(p.img)) err(dp, 'img (solo si tiene foto propia) debe ser img/<nombre>.webp');
+    if ('img_grande' in p && (!esGrande(p.img_grande) || !('img' in p) || !existsSync(RAIZ + p.img_grande))) err(dp, 'img_grande debe ser un img/grande/<nombre>.webp existente y requiere img');
     if ('img_ratio' in p && (!esRatio(p.img_ratio) || !('img' in p))) err(dp, 'img_ratio debe ser un número (ancho/alto) y requiere img');
     if ('img_pos' in p && (!esPos(p.img_pos) || !('img' in p))) err(dp, 'img_pos debe ser "x% y%" y requiere img');
     if (esImg(p.img) && !existsSync(RAIZ + p.img)) err(dp, `no existe ${p.img}`);

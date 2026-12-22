@@ -3,7 +3,9 @@
 - Todo el contenido sale de `data/carta.json`; nunca hay texto de productos en el HTML.
 - No cambiar nombres ni precios de `data/carta.json` sin que Adam lo pida.
 - HTML + CSS + JS vanilla. Sin frameworks ni build.
-- Imágenes en `.webp` ≤150 KB con `loading="lazy"`.
+- Imágenes en `.webp` ≤150 KB con `loading="lazy"` (excepción: `img/grande/`, ≤350 KB y ≤1600 px, solo la pide el visor).
+- Visor de fotos (`<dialog id="visor">` en `js/app.js`): foto entera, nombre y precio («desde X» en categorías); se cierra con X, Esc, tocar fuera, deslizar y «atrás» (pushState; todo pasa por el evento `close`). El zoom de dos dedos es propio (`touch-action:none`). La `<img>` solo existe en el DOM con el visor abierto. Tests: `tests/visor.spec.js`.
+- Fotos grandes: tras cambiar una foto real, `.venv/bin/python scripts/fotos-grandes.py` y luego `extraer-fotos.py` (rellena `img_grande`; el test falla si `grande_de` ≠ `origen_real`). `grande_recortada: true` en un hueco conserva el encuadre (smoothies: no sacar a la persona). Los recortes de PDF solo tienen grande si dan más de 720 px.
 - Precios con formato español: `4,50 €`.
 - `disponible=false` muestra el badge "Agotado".
 - Servidor local: `node scripts/servidor.mjs 8123` (o `npm run serve`).

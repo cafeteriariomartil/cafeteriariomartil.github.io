@@ -33,12 +33,13 @@ def renderizar(pdf, pagina):
     return Image.open(io.BytesIO(pm.tobytes("png"))).convert("RGB")
 
 
-def guardar_webp(im, ruta):
-    im.thumbnail((MAX_LADO, MAX_LADO), Image.LANCZOS)
+def guardar_webp(im, ruta, lado=MAX_LADO, limite=MAX_BYTES):
+    im = im.copy()
+    im.thumbnail((lado, lado), Image.LANCZOS)
     for q in (82, 76, 70, 64, 58, 50):
         buf = io.BytesIO()
         im.save(buf, "WEBP", quality=q, method=6)
-        if buf.tell() <= MAX_BYTES:
+        if buf.tell() <= limite:
             break
     ruta.write_bytes(buf.getvalue())
 
@@ -66,7 +67,15 @@ def main():
         im = paginas[key]
         fx, fy = im.width / pg["ref"][0], im.height / pg["ref"][1]
         x0, y0, x1, y1 = ref["caja"]
-        guardar_webp(im.crop((round(x0 * fx), round(y0 * fy), round(x1 * fx), round(y1 * fy))), RAIZ / destino)
+        trozo = im.crop((round(x0 * fx), round(y0 * fy), round(x1 * fx), round(y1 * fy)))
+        guardar_webp(trozo, RAIZ / destino)
+        # versión grande para el visor, solo si el recorte del PDF da más de lo que ya usa la carta
+        grande = RAIZ / "img/grande" / Path(destino).name
+        if max(trozo.size) > MAX_LADO:
+            grande.parent.mkdir(exist_ok=True)
+            guardar_webp(trozo, grande, 1600, 350 * 1024)
+        else:
+            grande.unlink(missing_ok=True)
 
     for h in huecos:
         if h["foto_actual"] == "real":
@@ -89,11 +98,15 @@ def main():
             if pos(h["id"]):
                 pos_prod[(h["categoria"], h["producto"])] = pos(h["id"])
 
+    def grande(img):
+        g = f"img/grande/{Path(img).name}"
+        return g if (RAIZ / g).exists() else None
+
     nuevas = []
     for c in carta["categorias"]:
         d = {}
         for k, v in c.items():
-            if k in ("img", "img_extra", "img_ratio", "img_pos", "img_vertical", "img_extra_ratio"):
+            if k in ("img", "img_extra", "img_ratio", "img_pos", "img_vertical", "img_extra_ratio", "img_grande"):
                 continue
             d[k] = v
             if k == "subtitulo" or (k == "nombre" and "subtitulo" not in c):
@@ -101,6 +114,8 @@ def main():
                 if fotos:
                     d["img"] = fotos[0]
                     d["img_ratio"] = ratio(fotos[0])
+                    if grande(fotos[0]):
+                        d["img_grande"] = grande(fotos[0])
                 if c["id"] in pos_cat:
                     d["img_pos"] = pos_cat[c["id"]]
                 if len(fotos) > 1:
@@ -110,11 +125,13 @@ def main():
         for p in c["productos"]:
             q = {}
             for k, v in p.items():
-                if k in ("img", "img_pos", "img_ratio"):
+                if k in ("img", "img_pos", "img_ratio", "img_grande"):
                     continue
                 if k == "alergenos" and (c["id"], p["nombre"]) in por_prod:
                     q["img"] = por_prod[(c["id"], p["nombre"])]
                     q["img_ratio"] = ratio(q["img"])
+                    if grande(q["img"]):
+                        q["img_grande"] = grande(q["img"])
                     if (c["id"], p["nombre"]) in pos_prod:
                         q["img_pos"] = pos_prod[(c["id"], p["nombre"])]
                 q[k] = v
@@ -129,6 +146,10 @@ def main():
         if f"img/{f.name}" not in usadas:
             f.unlink()
             print("borrada sin uso:", f.name)
+    for f in sorted((RAIZ / "img/grande").glob("*.webp")):
+        if f"img/{f.name}" not in usadas:
+            f.unlink()
+            print("borrada sin uso: grande/", f.name)
     print(f"{sum(1 for h in huecos if h['tipo']=='principal')} huecos principales, {sum(1 for h in huecos if h['tipo']=='producto')} de producto; reales: {sum(1 for h in huecos if h['foto_actual']=='real')}")
 
 
