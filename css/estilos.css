@@ -106,6 +106,7 @@ h1,h2,h3,h4,p{margin:0}
 .alergenos li{padding:0 .45rem;border:1px solid var(--choco-2);border-radius:4px;font-size:.7rem}
 .producto.sin-foto{grid-template-columns:1fr auto}
 .banner{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;border:1px solid var(--oro);box-shadow:0 2px 8px rgba(58,34,18,.22);background:var(--pergamino-2)}
+.foto.entera,.banner.entera{object-fit:contain}
 .ver-banner,.ver-foto{display:block;padding:0;border:0;background:none;font:inherit;cursor:zoom-in}
 .ver-banner{width:100%;margin:1rem 0 .2rem;border-radius:12px}
 .ver-banner.alto{width:min(100%,calc(min(20rem,60vh) * var(--r)));margin-inline:auto}

@@ -206,8 +206,16 @@ _(vacío)_
 - Push de cdb609d (logo en cabecera, fotos) hecho; workflow OK. Certificado HTTPS: `https_certificate.state = approved` (dominios `cafeteriariomartil.com` y `www`), `https_enforced` sigue `false`.
 
 >RESUME HERE
-Pendiente: Adam crea el CNAME `www` y espera/fuerza el certificado (Settings → Pages: quitar y volver a poner el dominio) y marca «Enforce HTTPS». Luego repetir en producción: https en los tres dominios (redirigen a la carta), `/qr` carga y su QR decodifica la URL nueva, 4 descargas 200. Después: reimprimir tarjetas; que Adam asigne los 22 huecos con recorte del PDF (41 de 63 con foto real); decidir si el logo de imagen va también en la tarjeta/`/qr` (hoy no); WhatsApp, @ de TikTok y horario.
+Pendiente: Adam crea el CNAME `www` y espera/fuerza el certificado (Settings → Pages: quitar y volver a poner el dominio) y marca «Enforce HTTPS». Luego repetir en producción: https en los tres dominios (redirigen a la carta), `/qr` carga y su QR decodifica la URL nueva, 4 descargas 200. Después: reimprimir tarjetas; que Adam asigne los 23 huecos con recorte del PDF (40 de 63 con foto real); decidir si el logo de imagen va también en la tarjeta/`/qr` (hoy no); WhatsApp, @ de TikTok y horario.
+**Repetir foto** (sin gente al fondo; el recorte para quitarla se come parte del plato o de la bebida):
+- Desayuno Francés (parte de arriba del croissant).
+- Pollo BBQ (parte de arriba del croissant).
+- Bocadillos, foto principal (parte de arriba del pan).
+- Cafés, foto principal (sin asa ni bordes del plato).
+- Smoothies, foto principal (solo queda un vaso).
+- Zaazaa pequeño (bordes de la fruta; foto muy estrecha).
+Hecho 2026-12-22: fotos de la carta sin personas; Copa Tropical vuelve al recorte del PDF (decisión de Adam: de momento no se pide foto real; el recorte mide 144×108 px).
 Hecho 2026-12-22: foto nueva de Bollería (resuelve su ⚠ de encuadre sin fondo) y foto real de Tés. La tetera refleja la silueta (sin cara) de quien hizo la foto.
-Hecho 2026-12-22 (visor sin clientes): grandes recortadas a la comida, `npm run fotos`. Pendiente de decidir: las fotos de la carta (miniaturas y banners) aún muestran personas al fondo en algunas.
+Hecho 2026-12-22 (visor sin clientes): grandes recortadas a la comida, `npm run fotos`. Las fotos de la carta también quedaron sin personas.
 Hecho 2026-12-22 (visor): tocar una foto la abre en grande (40 versiones en `img/grande/`). Pendiente: probar en un iPhone y un Android reales (pellizco, deslizar, «atrás»).
 Hecho 2026-12-22 (cambios del dueño): 9 productos fuera (125 productos, 63 huecos); cheesecake de pistacho; zumos (naranja) y smoothies (batidos de fresa) con hueco propio; cafés solo con la foto real; Desayuno Noruego con foto real.

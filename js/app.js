@@ -212,6 +212,7 @@
       // la miniatura tiene la proporción del recorte (entre 3:4 y 3:2), así la comida no se corta
       var r = Math.min(1.5, Math.max(0.75, p.img_ratio || 1));
       img.style.aspectRatio = String(r);
+      if (p.img_ratio < 0.74) img.classList.add('entera');
       img.width = 88; img.height = Math.round(88 / r);
       img.loading = 'lazy';
       img.decoding = 'async';
@@ -264,6 +265,7 @@
       b.loading = 'lazy';
       b.decoding = 'async';
       if (c.img_pos && i === 0) b.style.objectPosition = c.img_pos;
+      if ((i === 0 ? c.img_ratio : (c.img_extra_ratio || [])[i - 1]) < 0.74) b.classList.add('entera');
       b.src = src;
       var boton = botonFoto(b, c.nombre, i === 0 ? c.img_grande : '', '', 'ver-banner' + (r < 1.2 ? ' alto' : ''));
       boton.style.setProperty('--r', String(r));

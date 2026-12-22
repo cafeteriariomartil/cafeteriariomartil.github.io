@@ -84,7 +84,8 @@ def main():
             recorte(cfg["huecos"][h["id"]], h["img"])
 
     focos = {f["hueco"]: f for f in json.loads((RAIZ / "data/foco-fotos.json").read_text())["fotos"]}
-    pos = lambda hid: "%g%% %g%%" % tuple(focos[hid]["centro_en_recorte_pct"]) if hid in focos else None
+    recortadas = {h["id"] for h in huecos if h.get("carta_recortada")}
+    pos = lambda hid: "%g%% %g%%" % tuple(focos[hid]["centro_en_recorte_pct"]) if hid in focos and hid not in recortadas else None
     por_cat, por_prod, pos_cat, pos_prod = {}, {}, {}, {}
     for h in huecos:
         if h["tipo"] == "principal":

@@ -43,7 +43,8 @@
     0.19,
     1.0,
     0.88
-   ]
+   ],
+   "carta_recortada": true
   },
   {
    "id": "principal-saludables",
@@ -69,7 +70,8 @@
     0.2,
     0.695,
     0.76
-   ]
+   ],
+   "carta_recortada": true
   },
   {
    "id": "principal-tes",
@@ -125,7 +127,8 @@
     0.0,
     0.85,
     0.95
-   ]
+   ],
+   "carta_recortada": true
   },
   {
    "id": "principal-smoothies",
@@ -141,7 +144,8 @@
     0.0,
     0.5,
     1.0
-   ]
+   ],
+   "carta_recortada": true
   },
   {
    "id": "principal-hamburguesas-tacos",
@@ -271,7 +275,14 @@
    "foto_actual": "real",
    "img": "img/desayunos-internacionales-desayuno-frances.webp",
    "origen_real": "62bff760-ba1e-40a0-9172-b2c8d0c8b66d.JPG",
-   "grande_de": "62bff760-ba1e-40a0-9172-b2c8d0c8b66d.JPG"
+   "grande_de": "62bff760-ba1e-40a0-9172-b2c8d0c8b66d.JPG",
+   "grande_caja": [
+    0.15,
+    0.235,
+    0.9,
+    0.9
+   ],
+   "carta_recortada": true
   },
   {
    "id": "producto-desayunos-internacionales-desayuno-belga",
@@ -351,7 +362,8 @@
    "foto_actual": "real",
    "img": "img/croissants-dulces-lotus.webp",
    "origen_real": "33ecbc5c-9534-427c-92f9-86ecc682fe33.JPG",
-   "grande_de": "33ecbc5c-9534-427c-92f9-86ecc682fe33.JPG"
+   "grande_de": "33ecbc5c-9534-427c-92f9-86ecc682fe33.JPG",
+   "carta_recortada": true
   },
   {
    "id": "producto-croissants-dulces-kinder",
@@ -415,7 +427,8 @@
     0.235,
     0.945,
     0.79
-   ]
+   ],
+   "carta_recortada": true
   },
   {
    "id": "producto-croissants-salados-huevo-y-queso",
@@ -433,7 +446,8 @@
     0.155,
     0.875,
     0.773
-   ]
+   ],
+   "carta_recortada": true
   },
   {
    "id": "producto-pancakes-pancake-nutella",
@@ -501,7 +515,8 @@
     0.255,
     0.89,
     0.81
-   ]
+   ],
+   "carta_recortada": true
   },
   {
    "id": "producto-pasteleria-pasteles-a-elegir",
@@ -519,7 +534,8 @@
     0.3,
     1.0,
     1.0
-   ]
+   ],
+   "carta_recortada": true
   },
   {
    "id": "producto-pasteleria-milhojas",
@@ -604,10 +620,8 @@
    "producto": "Copa Tropical",
    "producto_id": "copas-copa-tropical",
    "ubicacion_pdf": "Foto junto a «Copa Tropical»",
-   "foto_actual": "real",
-   "img": "img/copas-copa-tropical.webp",
-   "origen_real": "12e7cc5e-f6a4-4144-9f63-dfe324a1bfee.JPG",
-   "grande_de": "12e7cc5e-f6a4-4144-9f63-dfe324a1bfee.JPG"
+   "foto_actual": "PDF",
+   "img": "img/copas-copa-tropical.webp"
   },
   {
    "id": "producto-copas-copa-speculoos",
@@ -687,7 +701,8 @@
     0.14,
     0.715,
     0.93
-   ]
+   ],
+   "carta_recortada": true
   },
   {
    "id": "producto-especial-casa-zaazaa-grande",

@@ -117,7 +117,6 @@
           "img": "img/desayunos-internacionales-desayuno-frances.webp",
           "img_ratio": 1.5,
           "img_grande": "img/grande/desayunos-internacionales-desayuno-frances.webp",
-          "img_pos": "50% 50%",
           "alergenos": []
         },
         {
@@ -159,9 +158,8 @@
       "id": "bocadillos",
       "nombre": "Bocadillos",
       "img": "img/cat-bocadillos.webp",
-      "img_ratio": 1.78,
+      "img_ratio": 2.46,
       "img_grande": "img/grande/cat-bocadillos.webp",
-      "img_pos": "53% 46%",
       "productos": [
         {
           "nombre": "Bocadillo de atún",
@@ -229,7 +227,6 @@
           "img": "img/croissants-salados-pollo-bbq.webp",
           "img_ratio": 1.5,
           "img_grande": "img/grande/croissants-salados-pollo-bbq.webp",
-          "img_pos": "50% 50%",
           "alergenos": []
         },
         {
@@ -238,9 +235,8 @@
           "descripcion": "Huevo revuelto y queso fundido.",
           "disponible": true,
           "img": "img/croissants-salados-huevo-y-queso.webp",
-          "img_ratio": 1.78,
+          "img_ratio": 1.5,
           "img_grande": "img/grande/croissants-salados-huevo-y-queso.webp",
-          "img_pos": "50% 50%",
           "alergenos": []
         }
       ]
@@ -285,9 +281,8 @@
           "descripcion": "Crema de Lotus y galleta Lotus triturada.",
           "disponible": true,
           "img": "img/croissants-dulces-lotus.webp",
-          "img_ratio": 1.78,
+          "img_ratio": 1.5,
           "img_grande": "img/grande/croissants-dulces-lotus.webp",
-          "img_pos": "50% 50%",
           "alergenos": []
         },
         {
@@ -621,9 +616,8 @@
           "precio": 4.0,
           "disponible": true,
           "img": "img/pasteleria-cheesecake.webp",
-          "img_ratio": 0.75,
+          "img_ratio": 0.92,
           "img_grande": "img/grande/pasteleria-cheesecake.webp",
-          "img_pos": "50.1% 50.1%",
           "alergenos": []
         },
         {
@@ -631,9 +625,8 @@
           "precio": 3.0,
           "disponible": true,
           "img": "img/pasteleria-pasteles-a-elegir.webp",
-          "img_ratio": 0.75,
+          "img_ratio": 0.8,
           "img_grande": "img/grande/pasteleria-pasteles-a-elegir.webp",
-          "img_pos": "50% 53.4%",
           "alergenos": []
         },
         {
@@ -673,9 +666,8 @@
       "id": "cafes",
       "nombre": "Cafés",
       "img": "img/cat-cafes.webp",
-      "img_ratio": 0.75,
+      "img_ratio": 0.51,
       "img_grande": "img/grande/cat-cafes.webp",
-      "img_pos": "47% 50.1%",
       "productos": [
         {
           "nombre": "Espresso",
@@ -786,9 +778,8 @@
       "nombre": "Zumos",
       "subtitulo": "Preparados al momento",
       "img": "img/cat-zumos.webp",
-      "img_ratio": 0.75,
+      "img_ratio": 0.5,
       "img_grande": "img/grande/cat-zumos.webp",
-      "img_pos": "64% 46.5%",
       "productos": [
         {
           "nombre": "Zumo de naranja natural",
@@ -862,9 +853,8 @@
       "id": "smoothies",
       "nombre": "Smoothies",
       "img": "img/cat-smoothies.webp",
-      "img_ratio": 0.8,
+      "img_ratio": 0.46,
       "img_grande": "img/grande/cat-smoothies.webp",
-      "img_pos": "50% 46%",
       "productos": [
         {
           "nombre": "Smoothie de plátano y fresa",
@@ -927,9 +917,8 @@
           "precio": 5.0,
           "disponible": true,
           "img": "img/especial-casa-zaazaa-pequeno.webp",
-          "img_ratio": 0.75,
+          "img_ratio": 0.33,
           "img_grande": "img/grande/especial-casa-zaazaa-pequeno.webp",
-          "img_pos": "50% 50%",
           "alergenos": []
         },
         {
@@ -991,9 +980,7 @@
           "descripcion": "Helado tropical con frutas variadas y sirope.",
           "disponible": true,
           "img": "img/copas-copa-tropical.webp",
-          "img_ratio": 0.75,
-          "img_grande": "img/grande/copas-copa-tropical.webp",
-          "img_pos": "50% 50%",
+          "img_ratio": 1.33,
           "alergenos": []
         },
         {

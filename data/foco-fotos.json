@@ -629,39 +629,6 @@
    ]
   },
   {
-   "archivo": "12e7cc5e-f6a4-4144-9f63-dfe324a1bfee.JPG",
-   "hueco": "producto-copas-copa-tropical",
-   "img": "img/copas-copa-tropical.webp",
-   "caja": [
-    0.19,
-    0.21,
-    0.76,
-    0.91
-   ],
-   "centro": [
-    0.475,
-    0.56
-   ],
-   "aspecto": "original",
-   "zoom": 1.136,
-   "ventana": [
-    0.035,
-    0.12,
-    0.915,
-    1.0
-   ],
-   "centro_en_recorte_pct": [
-    50.0,
-    50.0
-   ],
-   "ocupa_pct": 80,
-   "nota": "Batido con la fruta del dragón y el mango; la cuchara y el plato fuera. ⚠ ocupa 80 % del encuadre (más del 75 %) porque no hay más foto alrededor",
-   "recorte_px": [
-    720,
-    960
-   ]
-  },
-  {
    "archivo": "PHOTO-2026-12-19-19-00-48.jpg",
    "hueco": "principal-saludables",
    "img": "img/cat-saludables.webp",
